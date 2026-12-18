@@ -250,7 +250,7 @@
  "https://www.tourisme-tarnetgaronne.fr/producteur/jean-christophe-vidal/": {
   "name": "Jean-Christophe Vidal",
   "hash": "7d5f767557c4",
-  "category": "Fruit & vegetables",
+  "category": "Farm shop",
   "products": [
    "apples",
    "prunes",
@@ -1006,7 +1006,7 @@
  "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-guillau/": {
   "name": "Domaine de Guillau",
   "hash": "a9536fd326c3",
-  "category": "Wine",
+  "category": "Farm shop",
   "products": [
    "wine",
    "prunes",
@@ -1415,7 +1415,7 @@
  "https://www.tourisme-tarnetgaronne.fr/producteur/le-petit-maraicher-bio/": {
   "name": "Le Petit Maraîcher Bio",
   "hash": "0bdac35454fe",
-  "category": "Fruit & vegetables",
+  "category": "Farm shop",
   "products": [
    "fruit",
    "vegetables",
@@ -1700,7 +1700,7 @@
  "https://www.tourisme-tarnetgaronne.fr/producteur/label-ferme/": {
   "name": "Label ferme",
   "hash": "5bdf659d5ec1",
-  "category": "Fruit & vegetables",
+  "category": "Farm shop",
   "products": [
    "vegetables",
    "strawberries",
@@ -1761,7 +1761,7 @@
  "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-des-ganapes/": {
   "name": "Domaine des Ganapes",
   "hash": "31f6dc6f2acd",
-  "category": "Wine",
+  "category": "Farm shop",
   "products": [
    "wine",
    "fruit",
@@ -2462,7 +2462,7 @@
  "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-des-bretous/": {
   "name": "Ferme des Bretous",
   "hash": "278c33f9910c",
-  "category": "Fruit & vegetables",
+  "category": "Farm shop",
   "products": [
    "apples",
    "asparagus",
@@ -2501,7 +2501,7 @@
  "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-des-feugasses/": {
   "name": "La Ferme des Feugasses",
   "hash": "c78267c7a294",
-  "category": "Fruit & vegetables",
+  "category": "Farm shop",
   "products": [
    "fruit",
    "vegetables",
@@ -2973,7 +2973,7 @@
  "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-parry/": {
   "name": "Ferme de Parry",
   "hash": "3d31f6055cba",
-  "category": "Fruit & vegetables",
+  "category": "Farm shop",
   "products": [
    "apples",
    "kiwis",
