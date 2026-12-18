@@ -58,7 +58,7 @@ PRODUCTS = {
     "meat": MEAT_FISH, "beef": MEAT_FISH, "veal": MEAT_FISH, "lamb": MEAT_FISH, "pork": MEAT_FISH, "charcuterie": MEAT_FISH,
     "poultry": MEAT_FISH, "chicken": MEAT_FISH, "guinea fowl": MEAT_FISH, "turkey": MEAT_FISH,
     "goose": MEAT_FISH, "duck": MEAT_FISH, "duck confit": MEAT_FISH, "foie gras": MEAT_FISH,
-    "rabbit": MEAT_FISH, "game": MEAT_FISH, "fish": MEAT_FISH, "snails": MEAT_FISH, "meat preserves": MEAT_FISH,
+    "rabbit": MEAT_FISH, "game": MEAT_FISH, "fish": MEAT_FISH, "oysters": MEAT_FISH, "snails": MEAT_FISH, "meat preserves": MEAT_FISH,
 }
 
 
@@ -185,14 +185,11 @@ LOT = "https://www.tourisme-lot.com"
 
 def lot_markets(get):
     """Market records from the Lot tourism agenda; its opening periods are dated windows from today onwards."""
-    links, n = {}, 1
-    while True:
-        page = get(f"{LOT}/agenda/marches/" + (f"?listpage={n}" if n > 1 else ""))
-        new = [u for u in re.findall(rf'href="({LOT}/offres/[^"/]+/)"', page) if u not in links]
-        if not new:
-            break
-        links.update(dict.fromkeys(new))
-        n += 1
+    listing = f"{LOT}/agenda/marches/"
+    pages = [get(listing)]
+    while f"?listpage={len(pages) + 1}" in pages[-1]:  # each page links the next; past the last is a 404
+        pages.append(get(f"{listing}?listpage={len(pages) + 1}"))
+    links = dict.fromkeys(u for p in pages for u in re.findall(rf'href="({LOT}/offres/[^"/]+/)"', p))
     decode = json.JSONDecoder().raw_decode
     records = []
     for url in links:
@@ -204,14 +201,15 @@ def lot_markets(get):
             continue
         i = page.find('"openingPeriods":')
         periods = decode(page, i + len('"openingPeriods":'))[0]["periods"] if i >= 0 else []
-        # Weekly periods give the days; one-off dates only count when there is no weekly period.
+        # Weekly periods give the days; one-off dates (often holiday shifts) only when there is no weekly period.
+        # The season spans all periods.
         weekly = [p for p in periods if not p["_isOneDay"]] or periods
         schedule = {}
         for p in weekly:
             for d in p["_formated_days"]:
                 h = {f'{s["startTime"][:5]}–{s["endTime"][:5]}' for s in d["schedules"]}
                 schedule[(int(d["day"][-2:]) - 2) % 7] = ", ".join(sorted(h)) or None  # 09.02.01 is Sunday
-        dates = [datetime.date.fromisoformat(p[k]) for p in weekly for k in ("_startDate", "_endDate")]
+        dates = [datetime.date.fromisoformat(p[k]) for p in periods for k in ("_startDate", "_endDate")]
         records.append({
             "source_url": url,
             "name": clean(ld["name"]),
