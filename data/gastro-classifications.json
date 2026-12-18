@@ -3147,5 +3147,916 @@
    "spirits"
   ],
   "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/grand-marche-hebdomadaire/": {
+  "name": "Grand marché hebdomadaire",
+  "hash": "0a753bb494b0",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "truffles",
+   "saffron"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-montricoux/": {
+  "name": "Marché de Montricoux",
+  "hash": "3cc213ed621d",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-moissac/": {
+  "name": "Marché de Moissac",
+  "hash": "9c229e49b52c",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/les-marches-de-valence-dagen/": {
+  "name": "Les marchés de Valence d'Agen",
+  "hash": "59e0244a6ec5",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "poultry",
+   "charcuterie",
+   "cheese",
+   "confectionery"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-monclar-de-quercy/": {
+  "name": "Marché de Monclar de Quercy",
+  "hash": "ba95deaba901",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-castelsarrasin/": {
+  "name": "Marché de Castelsarrasin",
+  "hash": "093bc0ca7745",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-dangeville/": {
+  "name": "Marché d'Angeville",
+  "hash": "e80891cfe1ad",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "chicken",
+   "charcuterie",
+   "goat cheese",
+   "oysters",
+   "bread",
+   "pastries",
+   "chestnuts",
+   "honey",
+   "beer",
+   "wine"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-du-dimanche-a-negrepelisse/": {
+  "name": "Marché du dimanche à Nègrepelisse",
+  "hash": "8100ad268c01",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "wine",
+   "poultry"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/groupement-dachat-citoyen-gac-monclar/": {
+  "name": "Groupement d'Achat Citoyen GAC Monclar",
+  "hash": "5461d9b15b4e",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-plein-vent-de-lauzerte/": {
+  "name": "Marché de plein vent de Lauzerte",
+  "hash": "57ca79082b6d",
+  "category": "Market",
+  "products": [
+   "wine",
+   "oysters",
+   "bread"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-hebdomadaire/": {
+  "name": "Marché hebdomadaire",
+  "hash": "52fe2835ea33",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-a-la-truffe-et-au-safran/": {
+  "name": "Marché à la truffe et au safran",
+  "hash": "575211f8250f",
+  "category": "Market",
+  "products": [
+   "truffles",
+   "saffron"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-a-laguepie/": {
+  "name": "Marché à Laguépie",
+  "hash": "a42de0fff857",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-negrepelisse/": {
+  "name": "Marché de Nègrepelisse",
+  "hash": "8df199ec3b0f",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "meat",
+   "fish",
+   "bread",
+   "pastries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-bruniquel/": {
+  "name": "Marché de Bruniquel",
+  "hash": "93652be811f1",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-saint-antonin-noble-val/": {
+  "name": "Marché de Saint-Antonin-Noble-Val",
+  "hash": "60a7430d02b6",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-saint-nicolas-de-la-grave/": {
+  "name": "Marché de Saint Nicolas de la Grave",
+  "hash": "32a66303e020",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-st-antonin/": {
+  "name": "Marché de St Antonin",
+  "hash": "a63bf9dba91b",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "cheese",
+   "charcuterie",
+   "bread",
+   "jam",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/le-petit-marche-bio-de-st-antonin/": {
+  "name": "Le petit marché bio de St Antonin",
+  "hash": "02feb175f92e",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-plein-vent-2/": {
+  "name": "Marché de plein vent",
+  "hash": "e781a17fc551",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "cheese",
+   "poultry"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-producteurs/": {
+  "name": "Marché de producteurs",
+  "hash": "b3729a0a5e5f",
+  "category": "Market",
+  "products": [
+   "vegetables",
+   "fish",
+   "sheep cheese",
+   "melon",
+   "strawberries",
+   "charcuterie",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-plein-vent-de-cazes-mondenard/": {
+  "name": "Marché de plein vent de Cazes Mondenard",
+  "hash": "3a6ec708c94f",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "cheese",
+   "meat"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-plein-vent-de-montaigu-de-quercy/": {
+  "name": "Marché de plein vent de Montaigu de Quercy",
+  "hash": "9586ef00d7c7",
+  "category": "Market",
+  "products": [
+   "melon",
+   "cheese",
+   "poultry",
+   "fruit",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-plein-vent-de-roquecor/": {
+  "name": "Marché de plein vent de Roquecor",
+  "hash": "005e2732a189",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "cheese",
+   "honey",
+   "poultry",
+   "charcuterie"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-plein-vent-de-bourg-de-visa/": {
+  "name": "Marché de plein vent de Bourg de Visa",
+  "hash": "7d0d910ab410",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "cheese",
+   "poultry"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-producteurs-et-bio-grisolles/": {
+  "name": "Marché de producteurs et bio Grisolles",
+  "hash": "4f8b9f3e657f",
+  "category": "Market",
+  "products": [
+   "bread",
+   "milk",
+   "poultry",
+   "foie gras",
+   "vegetables",
+   "fruit",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-hebdomadaire-en-soiree/": {
+  "name": "Marché hebdomadaire en soirée",
+  "hash": "0a71ecc33822",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "cheese",
+   "meat",
+   "fish",
+   "bread",
+   "ice cream",
+   "honey",
+   "wine"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-plein-vent-de-touffailles/": {
+  "name": "Marché de plein vent de Touffailles",
+  "hash": "2ee173ae09c5",
+  "category": "Market",
+  "products": [
+   "melon",
+   "cheese",
+   "poultry",
+   "fruit",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-producteurs-de-montaigu-de-quercy/": {
+  "name": "Marché de producteurs de Montaigu de Quercy",
+  "hash": "495a9a42c01f",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "eggs",
+   "cheese",
+   "meat",
+   "charcuterie"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-varen-le-samedi-matin/": {
+  "name": "Marché de Varen le samedi matin",
+  "hash": "ff577e821b50",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marches-au-gras-de-castelsarrasin/": {
+  "name": "Marchés au gras de Castelsarrasin",
+  "hash": "9c649b1e33b2",
+  "category": "Market",
+  "products": [
+   "poultry",
+   "duck",
+   "foie gras"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-saint-germain-du-bel-air-saint-germain-du-bel-air-fr-3905553/": {
+  "name": "Marché à Saint-Germain-du-Bel-Air",
+  "hash": "dc08ef627c36",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-cabrerets-cabrerets-fr-2663111/": {
+  "name": "Marché à Cabrerets",
+  "hash": "d4eee18f7524",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-douelle-douelle-fr-3785614/": {
+  "name": "Marché à Douelle",
+  "hash": "97190cc7c7aa",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-prayssac-prayssac-fr-687275/": {
+  "name": "Marché à Prayssac",
+  "hash": "f5fe5cb935de",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-saint-cirq-madelon-saint-cirq-madelon-fr-6559200/": {
+  "name": "Marché à Saint-Cirq-Madelon",
+  "hash": "54551b47fdd6",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-varaire-varaire-fr-4600739/": {
+  "name": "Marché à Varaire",
+  "hash": "c064af58fd0b",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-de-saint-cirq-souillaguet-saint-cirq-souillaguet-fr-3905554/": {
+  "name": "Marché de Saint Cirq Souillaguet",
+  "hash": "175f8b04c1ec",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "bread"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-souillac-souillac-fr-3418105/": {
+  "name": "Marché à Souillac",
+  "hash": "c97b06238aae",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-gramat-gramat-fr-3418107/": {
+  "name": "Marché à Gramat",
+  "hash": "1ba3dab28f22",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-cressensac-cressensac-sarrazac-fr-2222864/": {
+  "name": "Marché à Cressensac",
+  "hash": "03c5fccc1549",
+  "category": "Market",
+  "products": [
+   "vegetables",
+   "bread",
+   "meat",
+   "cheese",
+   "beer",
+   "pastries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-de-montfaucon-montfaucon-fr-4624613/": {
+  "name": "Marché de Montfaucon",
+  "hash": "61896402b9ed",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-albas-albas-fr-6333424/": {
+  "name": "Marché à Albas",
+  "hash": "9b3ff750f0bc",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-de-lamagdelaine-lamagdelaine-fr-4359458/": {
+  "name": "Marché de Lamagdelaine",
+  "hash": "b7cf3edccf40",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-duravel-duravel-fr-1036348/": {
+  "name": "Marché à Duravel",
+  "hash": "21d33ffb70b1",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-lalbenque-lalbenque-fr-2718451/": {
+  "name": "Marché à Lalbenque",
+  "hash": "8e6f424379e3",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-figeac-figeac-fr-1036357/": {
+  "name": "Marché à Figeac",
+  "hash": "dc67f40291f3",
+  "category": "Market",
+  "products": [
+   "walnuts"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-de-floressas-floressas-fr-3110417/": {
+  "name": "Marché de Floressas",
+  "hash": "812b5cc3dacb",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-cahors-cahors-fr-3457366/": {
+  "name": "Marché à Cahors",
+  "hash": "7233e6a1ce62",
+  "category": "Market",
+  "products": [
+   "meat",
+   "charcuterie",
+   "fruit",
+   "vegetables",
+   "foie gras",
+   "goat cheese",
+   "lamb",
+   "pastries"
+  ],
+  "speciality": "Rocamadour cheese (AOP), Agneau fermier du Quercy (IGP)"
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-vayrac-vayrac-fr-3418103/": {
+  "name": "Marché à Vayrac",
+  "hash": "0f516a8cf0be",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-gourdon-gourdon-fr-881081/": {
+  "name": "Marché à Gourdon",
+  "hash": "a03c2582009f",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/petit-marche-du-causse-gramat-fr-3140763/": {
+  "name": "Petit marché du Causse",
+  "hash": "4e08ff4ac191",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-martel-martel-fr-3418104/": {
+  "name": "Marché à Martel",
+  "hash": "e68c4ff4c50a",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-bretenoux-bretenoux-fr-838913/": {
+  "name": "Marché à Bretenoux",
+  "hash": "f250c121e811",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/petit-marche-de-producteurs-sous-la-halle-saint-cere-fr-4925458/": {
+  "name": "Petit marché de producteurs \" sous la halle \"",
+  "hash": "95ed78077c74",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-cajarc-cajarc-fr-1036340/": {
+  "name": "Marché à Cajarc",
+  "hash": "7f7211f9393c",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-concots-concots-fr-687262/": {
+  "name": "Marché à Concots",
+  "hash": "f80604c73336",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-castelnau-montratier-castelnau-montratier-sainte-alauzie-fr-1036343/": {
+  "name": "Marché à Castelnau-Montratier",
+  "hash": "3d7775d5aa61",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-espere-espere-fr-1036354/": {
+  "name": "Marché à Espère",
+  "hash": "e40fe2a68f1a",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-saint-gery-saint-gery-vers-fr-826535/": {
+  "name": "Marché à Saint-Géry",
+  "hash": "e3800c7bd2cc",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "chicken",
+   "eggs",
+   "duck",
+   "duck confit",
+   "foie gras",
+   "charcuterie",
+   "cheese",
+   "meat",
+   "wine",
+   "goat cheese",
+   "honey",
+   "pastries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-montcuq-montcuq-en-quercy-blanc-fr-1036315/": {
+  "name": "Marché à Montcuq",
+  "hash": "bb8d673966bd",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-limogne-en-quercy-limogne-en-quercy-fr-5998958/": {
+  "name": "Marché à Limogne-En-Quercy",
+  "hash": "9b6f7ee9559b",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/petit-marche-a-puybrun-puybrun-fr-2222867/": {
+  "name": "Petit marché à Puybrun",
+  "hash": "a93cf45f277f",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-saint-cere-saint-cere-fr-3418165/": {
+  "name": "Marché à Saint-Céré",
+  "hash": "6e9029b43d6f",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "walnut oil",
+   "goat cheese"
+  ],
+  "speciality": "Rocamadour cheese (AOP)"
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-cazals-cazals-fr-5183735/": {
+  "name": "Marché à Cazals",
+  "hash": "821d087f84d8",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-assier-assier-fr-1036335/": {
+  "name": "Marché à Assier",
+  "hash": "13e3069cb56e",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-de-castelfranc-castelfranc-fr-4214447/": {
+  "name": "Marché de Castelfranc",
+  "hash": "97358eab05f7",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-lacapelle-cabanac-lacapelle-cabanac-fr-3894754/": {
+  "name": "Marché à Lacapelle-Cabanac",
+  "hash": "357185a6b71c",
+  "category": "Market",
+  "products": [
+   "bread",
+   "pastries",
+   "vegetables",
+   "eggs",
+   "charcuterie",
+   "wine",
+   "cheese",
+   "herbal tea"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-rural-de-saint-cernin-les-pechs-du-vers-fr-4097854/": {
+  "name": "Marché Rural de Saint-Cernin",
+  "hash": "bc3e1eafb4b2",
+  "category": "Market",
+  "products": [
+   "vegetables",
+   "fruit",
+   "bread"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-puy-leveque-puy-leveque-fr-1036327/": {
+  "name": "Marché à Puy-l'Evêque",
+  "hash": "d0809d174e3f",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-saint-clair-saint-clair-fr-6038121/": {
+  "name": "Marché à Saint-Clair",
+  "hash": "5197540b9e9c",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "bread"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-bio-a-saint-laurent-lolmie-lendou-en-quercy-fr-4919391/": {
+  "name": "Marché bio à Saint-Laurent-Lolmie",
+  "hash": "8d83752091f7",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "bread",
+   "pastries",
+   "eggs",
+   "cheese",
+   "lamb",
+   "pork",
+   "pulses",
+   "flour",
+   "jam",
+   "fruit preserves",
+   "herbal tea",
+   "syrup",
+   "fruit juice",
+   "honey",
+   "wine",
+   "beer",
+   "spirits",
+   "prunes",
+   "walnuts",
+   "saffron"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-catus-catus-fr-1036361/": {
+  "name": "Marché à Catus",
+  "hash": "ddeb2ce4258c",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-beauregard-beauregard-fr-2719965/": {
+  "name": "Marché à Beauregard",
+  "hash": "bfc26c02e30f",
+  "category": "Market",
+  "products": [
+   "meat",
+   "fruit",
+   "vegetables",
+   "cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-marcilhac-sur-cele-marcilhac-sur-cele-fr-1036322/": {
+  "name": "Marché à Marcilhac-sur-Célé",
+  "hash": "f0c567915258",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-bagnac-sur-cele-bagnac-sur-cele-fr-1407828/": {
+  "name": "Marché à Bagnac-sur-Célé",
+  "hash": "ca83882ae67b",
+  "category": "Market",
+  "products": [
+   "charcuterie",
+   "cheese",
+   "meat",
+   "poultry",
+   "fish",
+   "bread",
+   "fruit",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-salviac-salviac-fr-2978491/": {
+  "name": "Marché à Salviac",
+  "hash": "8dbcd025d3d1",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-luzech-luzech-fr-687258/": {
+  "name": "Marché à Luzech",
+  "hash": "dd9e82d885a5",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-de-sousceyrac-sousceyrac-en-quercy-fr-3418158/": {
+  "name": "Marché de Sousceyrac",
+  "hash": "32afa5a627a9",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-mercues-mercues-fr-1036319/": {
+  "name": "Marché à Mercuès",
+  "hash": "a4175dc92773",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-dhiver-de-payrac-payrac-fr-6864477/": {
+  "name": "Marché d'hiver de Payrac",
+  "hash": "fd819eb032bc",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/foire-de-labastide-murat-coeur-de-causse-fr-2705388/": {
+  "name": "Foire de Labastide-Murat",
+  "hash": "e8ea554b7986",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-lacapelle-marival-lacapelle-marival-fr-687272/": {
+  "name": "Marché à Lacapelle-Marival",
+  "hash": "817238a88ee7",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "meat"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-maxou-maxou-fr-5837773/": {
+  "name": "Marché à Maxou",
+  "hash": "ebb1955dbc13",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-des-saveurs-a-vers-saint-gery-vers-fr-4600740/": {
+  "name": "Marché des Saveurs à Vers",
+  "hash": "345cbcfc3425",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-dominical-a-souillac-souillac-fr-3653100/": {
+  "name": "Marché dominical à Souillac",
+  "hash": "c9634a77ca8d",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-de-saison-de-payrac-payrac-fr-5692842/": {
+  "name": "Marché de saison de Payrac",
+  "hash": "a980c99b2371",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-estival-a-montcuq-montcuq-en-quercy-blanc-fr-6001616/": {
+  "name": "Marché estival à Montcuq",
+  "hash": "5682567939be",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-des-producteurs-de-pays-a-degagnac-degagnac-fr-3101793/": {
+  "name": "Marché des \"Producteurs de Pays\" à Dégagnac",
+  "hash": "f8e3db0b4d76",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-de-producteurs-a-catus-catus-fr-3239507/": {
+  "name": "Marché de Producteurs à Catus",
+  "hash": "7bcbd83780b6",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-dete-a-fajoles-fajoles-fr-1023689/": {
+  "name": "Marché d'été à Fajoles",
+  "hash": "7ebd2c7e28fe",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/le-marche-dominical-des-lavoirs-a-aujols-aujols-fr-2570933/": {
+  "name": "Le Marché dominical des Lavoirs à Aujols",
+  "hash": "dc06cacb6622",
+  "category": "Market",
+  "products": [
+   "vegetables",
+   "jam",
+   "chicken",
+   "biscuits",
+   "cereals",
+   "wine",
+   "meat preserves",
+   "foie gras",
+   "bread",
+   "pastries",
+   "fruit",
+   "saffron"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-estival-a-tour-de-faure-tour-de-faure-fr-1840962/": {
+  "name": "Marché Estival à Tour-de-Faure",
+  "hash": "df1bdf62b231",
+  "category": "Market",
+  "products": [
+   "fruit",
+   "vegetables",
+   "bread",
+   "pastries",
+   "cheese",
+   "meat",
+   "charcuterie",
+   "chicken",
+   "wine"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/bienvenue-a-la-ferme/": {
+  "name": "Bienvenue à la ferme",
+  "hash": "a92b64c81fef",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
  }
 }

@@ -11,6 +11,7 @@ looked up in the classifications file, which Claude fills in a Claude Code sessi
 matching entry, or classified "unclassified" (no usable product description), get category "unclassified" and are
 listed on stderr; they are never dropped.
 Dietary fit is derived from the products here, never classified by hand.
+Market records also carry {"market": {days, hours, season}}, each None when the source doesn't give it.
 
 Usage: python scrapers/gastro.py > overlays/gastro-lot-tarn-et-garonne.geojson
        python scrapers/overlay.py overlays/gastro-lot-tarn-et-garonne.geojson category > overlays/gastro-lot-tarn-et-garonne.kml
@@ -62,7 +63,7 @@ PRODUCTS = {
     "meat": MEAT_FISH, "beef": MEAT_FISH, "veal": MEAT_FISH, "lamb": MEAT_FISH, "pork": MEAT_FISH, "charcuterie": MEAT_FISH,
     "poultry": MEAT_FISH, "chicken": MEAT_FISH, "guinea fowl": MEAT_FISH, "turkey": MEAT_FISH,
     "goose": MEAT_FISH, "duck": MEAT_FISH, "duck confit": MEAT_FISH, "foie gras": MEAT_FISH,
-    "rabbit": MEAT_FISH, "game": MEAT_FISH, "fish": MEAT_FISH, "snails": MEAT_FISH, "meat preserves": MEAT_FISH,
+    "rabbit": MEAT_FISH, "game": MEAT_FISH, "fish": MEAT_FISH, "oysters": MEAT_FISH, "snails": MEAT_FISH, "meat preserves": MEAT_FISH,
 }
 
 
@@ -149,9 +150,122 @@ def occitanie(get):
     return records
 
 
-# Tarn-et-Garonne first: when a place is in both, its record (with product-type hints) is the one kept.
-# #6 adds markets.
-SOURCES = [tarn_et_garonne, occitanie]
+WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+FR_WEEKDAYS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+          "November", "December"]
+FR_MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
+             "novembre", "décembre"]
+
+
+def market(schedule, start, end):
+    """Market properties from {weekday index: hours or None} and the first/last date it runs.
+    Any of days, hours, season is None when the source doesn't give it."""
+    if not schedule:
+        return {"days": None, "hours": None, "season": None}
+    days = sorted(schedule)
+    known = {d: h for d, h in schedule.items() if h}
+    if len(set(known.values())) == 1 and len(known) == len(days):
+        hours = next(iter(known.values()))
+    else:
+        hours = ", ".join(f"{WEEKDAYS[d]} {h}" for d, h in sorted(known.items())) or None
+    if end - start >= datetime.timedelta(days=364):
+        season = "all year"
+    else:
+        season = " – ".join(dict.fromkeys(f"{d.day} {MONTHS[d.month - 1]}" for d in (start, end)))
+    return {"days": [WEEKDAYS[d] for d in days], "hours": hours, "season": season}
+
+
+def tarn_et_garonne_markets(get):
+    """Market records from the Tarn-et-Garonne tourism listing; its hours table repeats every year."""
+    listing = f"{TG}/deguster/nos-marches/"
+    first = get(listing)
+    last = max(map(int, re.findall(r"/nos-marches/page/(\d+)/", first)), default=1)
+    pages = [first] + [get(f"{listing}page/{n}/") for n in range(2, last + 1)]
+    links = dict.fromkeys(u for p in pages for u in re.findall(rf'href="({TG}/fete-manifestation/[^"/]+/)"', p))
+    records = []
+    for url in links:
+        page = get(url)
+        ld = json.loads(re.search(r'<script type="application/ld\+json">'
+                                  r'(\{"@context":"https://schema.org","@type":"Event".*?)</script>', page, re.S).group(1))
+        geo = re.search(r'"coordinates":\{"latitude":"([\d.-]+)","longitude":"([\d.-]+)"\}', page)
+        if not geo:
+            print(f"WARN no coordinates: {url}", file=sys.stderr)
+            continue
+        hours = page[page.find('id="toutes-les-dates-et-horaires"'):]
+        schedule, start, end = {}, None, None
+        for d1, m1, d2, m2, rows in re.findall(
+                r"Horaires d&#039;ouverture du (\d+) (\S+) (?:\d{4} )?au (\d+) (\S+)(.*?)</table>", hours, re.S):
+            # ponytail: one period per market in practice; with several, the last one sets the season.
+            start = datetime.date(2001, FR_MONTHS.index(html.unescape(m1)) + 1, int(d1))
+            end = datetime.date(2001, FR_MONTHS.index(html.unescape(m2)) + 1, int(d2))
+            if end < start:
+                end = end.replace(year=2002)
+            for day, text in re.findall(r'<th scope="row"[^>]*>(\w+)</th><td[^>]*>(.*?)</td>', rows):
+                # "Ouvert de 08h à 12h30", "Ouvre à 16h" or just "Ouvert"
+                times = [f"{int(h):02}:{m or '00'}" for h, m in re.findall(r"(\d+)h(\d*)", clean(text))]
+                schedule[FR_WEEKDAYS.index(day.lower())] = \
+                    "–".join(times) if len(times) == 2 else f"from {times[0]}" if times else None
+        records.append({
+            "source_url": url,
+            "name": clean(ld["name"]),
+            "lng": float(geo[2]),
+            "lat": float(geo[1]),
+            "description": "\n\n".join(clean(p) for p in re.findall(r'data-element="wpet-text">(.*?)</p>', page, re.S)),
+            "hints": [],
+            "market": market(schedule, start, end),
+        })
+    print(f"tarn-et-garonne: {len(records)} markets", file=sys.stderr)
+    return records
+
+
+LOT = "https://www.tourisme-lot.com"
+
+
+def lot_markets(get):
+    """Market records from the Lot tourism agenda; its opening periods are dated windows from today onwards."""
+    listing = f"{LOT}/agenda/marches/"
+    pages = [get(listing)]
+    while f"?listpage={len(pages) + 1}" in pages[-1]:  # each page links the next; past the last is a 404
+        pages.append(get(f"{listing}?listpage={len(pages) + 1}"))
+    links = dict.fromkeys(u for p in pages for u in re.findall(rf'href="({LOT}/offres/[^"/]+/)"', p))
+    decode = json.JSONDecoder().raw_decode
+    records = []
+    for url in links:
+        page = get(url)
+        ld = decode(page, page.index('"microDataJSON":') + len('"microDataJSON":'))[0]
+        geo = ld.get("location", {}).get("geo")
+        if not geo:
+            print(f"WARN no coordinates: {url}", file=sys.stderr)
+            continue
+        i = page.find('"openingPeriods":')
+        periods = decode(page, i + len('"openingPeriods":'))[0]["periods"] if i >= 0 else []
+        # Weekly periods give the days; one-off dates (often holiday shifts) only when there is no weekly period.
+        # The season spans all periods.
+        weekly = [p for p in periods if not p["_isOneDay"]] or periods
+        schedule = {}
+        for p in weekly:
+            for d in p["_formated_days"]:
+                h = {f'{s["startTime"][:5]}–{s["endTime"][:5]}' for s in d["schedules"]}
+                schedule[(int(d["day"][-2:]) - 2) % 7] = ", ".join(sorted(h)) or None  # 09.02.01 is Sunday
+        dates = [datetime.date.fromisoformat(p[k]) for p in periods for k in ("_startDate", "_endDate")]
+        records.append({
+            "source_url": url,
+            "name": clean(ld["name"]),
+            "lng": float(geo["longitude"]),
+            "lat": float(geo["latitude"]),
+            "description": "\n\n".join(filter(None, map(clean, re.findall(
+                r"<p>(.*?)</p>", re.search(r'<div class="description">(.*?)</div>', page, re.S)[1], re.S)))),
+            "hints": [],
+            "market": market(schedule, min(dates, default=None), max(dates, default=None)),
+        })
+    print(f"lot: {len(records)} markets", file=sys.stderr)
+    return records
+
+
+# Tarn-et-Garonne producers before Occitanie: when a place is in both, its record (with product-type hints) is kept.
+SOURCES = [tarn_et_garonne, occitanie, tarn_et_garonne_markets, lot_markets]
+
 
 MERGE_METRES = 300
 
@@ -207,11 +321,12 @@ def build(get=fetch, classifications=None, as_of=None):
             products=c["products"],
             dietary_fit=dietary_fit(c["products"]),
             speciality=c["speciality"],
+            **record.get("market", {}),
         ))
     for r in unclassified:
         print(f"unclassified: {r['source_url']} {r['name']} hash={place_hash(r)}", file=sys.stderr)
     print(f"gastro: {len(features)} places, {len(unclassified)} unclassified", file=sys.stderr)
-    return overlay.collection("Gastro places – Lot and Tarn-et-Garonne", features,
+    return overlay.collection("Gastro places – Lot, Tarn-et-Garonne", features,
                               as_of or datetime.date.today().isoformat())
 
 

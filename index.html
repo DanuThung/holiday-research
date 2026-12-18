@@ -77,8 +77,10 @@ const CATEGORIES = {
   "unclassified": ["#757575", "?"],
 };
 const FITS = { vegan: "Vegan options", vegetarian: "Vegetarian options", meat_fish: "Meat & fish only",
-               null: "No dietary fit (drinks only)" };
+               null: "No dietary fit (drinks only or unknown)" };
 const hidden = new Set();  // "cat:<category>" and "fit:<dietary fit>" switched off in the filters
+const WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+let weekday = "";          // markets shown only if on this day ("" = any day)
 const loaded = [];         // {geo, layer} per overlay
 
 const map = L.map("map").setView([44.4, 1.5], 9);
@@ -100,7 +102,9 @@ function showDetails(feature) {
     ${p.category ? `<p><span class="swatch" style="background:${CATEGORIES[p.category][0]}">${CATEGORIES[p.category][1]}</span>
       ${esc(p.category)}</p>
       ${p.products.length ? `<p>Products: ${esc(p.products.join(", "))}</p>` : ""}
-      <p>Dietary fit: ${esc(FITS[p.dietary_fit])}</p>
+      <p>Dietary fit: ${esc(p.days !== undefined && !p.products.length ? "unknown" : FITS[p.dietary_fit])}</p>
+      ${p.days !== undefined ? `<p>Days: ${esc(p.days ? p.days.join(", ") : "unknown")}<br>
+        Hours: ${esc(p.hours ?? "unknown")}<br>Season: ${esc(p.season ?? "unknown")}</p>` : ""}
       ${p.speciality ? `<p>Speciality: ${esc(p.speciality)}</p>` : ""}` : ""}
     <p style="white-space: pre-line">${esc(p.description)}</p>
     ${p.types ? `<p>Type: ${esc(p.types.join(", "))}</p>` : ""}
@@ -114,7 +118,8 @@ async function loadOverlay(file) {
   const geo = await (await fetch(file)).json();
   const layer = L.geoJSON(geo, {
     filter: f => !f.properties.category ||
-      !(hidden.has("cat:" + f.properties.category) || hidden.has("fit:" + f.properties.dietary_fit)),
+      !(hidden.has("cat:" + f.properties.category) || hidden.has("fit:" + f.properties.dietary_fit) ||
+        (weekday && f.properties.days !== undefined && !f.properties.days?.includes(weekday))),
     pointToLayer: (f, latlng) => {
       const cat = CATEGORIES[f.properties.category];
       if (!cat) return L.marker(latlng, { title: f.properties.name });
@@ -151,8 +156,12 @@ function buildFilters() {
   filters.innerHTML =
     group("Gastro categories", "category", Object.entries(CATEGORIES).map(([c, [color, icon]]) =>
       [c, `<span class="swatch" style="background:${color}">${icon}</span>${esc(c)}`])) +
-    group("Dietary fit", "dietary_fit", Object.entries(FITS).map(([v, label]) => [v, esc(label)]));
+    group("Dietary fit", "dietary_fit", Object.entries(FITS).map(([v, label]) => [v, esc(label)])) +
+    (gastro.some(p => p.days !== undefined) ? `<h2>Market day</h2><label>Markets on
+      <select id="weekday"><option value="">any day</option>${WEEKDAYS.map(d => `<option>${d}</option>`).join("")}</select>
+      </label>` : "");
   filters.onchange = e => {
+    if (e.target.id === "weekday") { weekday = e.target.value; refilter(); return; }
     const key = e.target.dataset.filter;
     e.target.checked ? hidden.delete(key) : hidden.add(key);
     refilter();

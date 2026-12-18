@@ -38,7 +38,7 @@ Then open <http://localhost:8000/>. Add a new overlay's `.geojson` to `OVERLAY_F
 | File | Source | Contents |
 |------|--------|----------|
 | `overlays/swimming-lot-tarn-et-garonne.geojson` / `.kml` | [spot-de-baignade.fr](https://www.spot-de-baignade.fr/) | 46 swimming spots (Lot 37, Tarn-et-Garonne 9) |
-| `overlays/gastro-lot-tarn-et-garonne.geojson` / `.kml` | [Tarn-et-Garonne Tourisme, nos producteurs](https://www.tourisme-tarnetgaronne.fr/deguster/nos-producteurs/) | 281 producers, one KML layer per category |
+| `overlays/gastro-lot-tarn-et-garonne.geojson` / `.kml` | [Tourisme Occitanie, les producteurs](https://www.tourisme-occitanie.com/loisirs/local-et-gourmand/agritourisme-en-occitanie/les-producteurs/); [Tarn-et-Garonne Tourisme, nos producteurs](https://www.tourisme-tarnetgaronne.fr/deguster/nos-producteurs/) and [nos marchés](https://www.tourisme-tarnetgaronne.fr/deguster/nos-marches/); [Lot Tourisme, marchés](https://www.tourisme-lot.com/agenda/marches/) | PRODUCERS, 92 markets (Lot 62, Tarn-et-Garonne 30), one KML layer per category |
 
 Regenerate:
 
@@ -69,7 +69,9 @@ Claude fills it in a Claude Code session from the description and the listing's 
 script. An entry only counts while its `hash` matches the page, so the build lists new or changed places on
 stderr as `unclassified:` (they stay on the map as "unclassified"). Ask Claude to classify those, then rerun.
 Category `unclassified` marks a place Claude looked at whose description names no products; it stays reported.
-Category `excluded` drops a non-food place. Products must come from `PRODUCTS` in `scrapers/gastro.py`;
+Category `excluded` drops a non-food place. Markets get category `Market`; their days, hours and season come from the
+listing's opening times (null, shown as unknown, when it gives none). The Lot lists dated weeks ahead, so a
+weekly market listed for a year or more counts as "all year". Products must come from `PRODUCTS` in `scrapers/gastro.py`;
 dietary fit is derived from them.
 
 ## Tests

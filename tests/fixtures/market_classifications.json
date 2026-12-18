@@ -1,0 +1,74 @@
+{
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-moissac/": {
+  "hash": "9c229e49b52c",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-bruniquel/": {
+  "hash": "93652be811f1",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/le-petit-marche-bio-de-st-antonin/": {
+  "hash": "02feb175f92e",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-monclar-de-quercy/": {
+  "hash": "ba95deaba901",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-cahors-cahors-fr-3457366/": {
+  "hash": "7233e6a1ce62",
+  "category": "Market",
+  "products": [
+   "meat",
+   "charcuterie",
+   "fruit",
+   "vegetables",
+   "foie gras",
+   "goat cheese",
+   "lamb",
+   "pastries"
+  ],
+  "speciality": "Rocamadour cheese (AOP), Agneau fermier du Quercy (IGP)"
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-maxou-maxou-fr-5837773/": {
+  "hash": "ebb1955dbc13",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-lacapelle-cabanac-lacapelle-cabanac-fr-3894754/": {
+  "hash": "357185a6b71c",
+  "category": "Market",
+  "products": [
+   "bread",
+   "pastries",
+   "vegetables",
+   "eggs",
+   "charcuterie",
+   "wine",
+   "cheese",
+   "herbal tea"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-dhiver-de-payrac-payrac-fr-6864477/": {
+  "hash": "fd819eb032bc",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-lot.com/offres/marche-a-saint-germain-du-bel-air-saint-germain-du-bel-air-fr-3905553/": {
+  "hash": "dc08ef627c36",
+  "category": "Market",
+  "products": [],
+  "speciality": null
+ }
+}

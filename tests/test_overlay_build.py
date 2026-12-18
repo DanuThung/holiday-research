@@ -7,6 +7,8 @@ Tarn-et-Garonne producer pages are trimmed to their JSON-LD, description and "Pr
 Domaine de Montels has its coordinates removed. Occitanie listings are trimmed to their result list and fiches
 to their name, description and directions link; the Ferme de Peyret fiche is moved ~33 km north to stand in for
 a same-named place far away. gastro_classifications.json is a small classifications file.
+Market pages (markets.json) are trimmed to their event data, description and opening hours; the Saint-Germain
+page has its opening hours removed. market_classifications.json classifies those markets.
 """
 import contextlib
 import io
@@ -27,6 +29,14 @@ OC = "https://www.tourisme-occitanie.com"
 
 def fixture(name):
     return json.loads((HERE / "fixtures" / name).read_text(encoding="utf-8"))
+
+
+def gastro_pages():
+    return {**fixture("tarn_et_garonne.json"), **fixture("occitanie.json"), **fixture("markets.json")}
+
+
+def gastro_classifications():
+    return {**fixture("gastro_classifications.json"), **fixture("market_classifications.json")}
 
 
 def test_swimming_overlay():
@@ -67,25 +77,21 @@ def test_swimming_overlay():
     assert '<a href="https://www.spot-de-baignade.fr/feneyrols/">' in desc
 
 
-def gastro_pages():
-    return {**fixture("tarn_et_garonne.json"), **fixture("occitanie.json")}
-
-
 def test_gastro_overlay():
     pages = gastro_pages()
     log = io.StringIO()
     with contextlib.redirect_stderr(log):
-        geo = gastro.build(get=pages.__getitem__, classifications=fixture("gastro_classifications.json"),
-                           as_of="2026-12-18")
+        geo = gastro.build(get=pages.__getitem__, classifications=gastro_classifications(), as_of="2026-12-18")
     log = log.getvalue()
     assert geo["type"] == "FeatureCollection"
     assert geo["data_as_of"] == "2026-12-18"
-    by_name = {f["properties"]["name"]: f for f in geo["features"]}
+    producers = [f for f in geo["features"] if f["properties"]["category"] != "Market"]
+    by_name = {f["properties"]["name"]: f for f in producers}
 
     # Both listing pages are read; no coordinates -> skipped, non-food -> excluded.
     assert "Domaine de Montels" not in by_name
     assert "Les Rosiers de Richard" not in by_name
-    assert len(geo["features"]) == 12
+    assert len(producers) == 12
 
     f = by_name["La Ferme Pezetis"]
     assert f["geometry"] == {"type": "Point", "coordinates": [0.952155, 43.971885]}
@@ -101,7 +107,7 @@ def test_gastro_overlay():
     # Category and dietary fit per place; fit derived from products (any plant-only food -> vegan,
     # else any meat- and fish-free food -> vegetarian, else meat_fish; drinks only -> none).
     fits = sorted((f["properties"]["name"], f["properties"]["category"], f["properties"]["dietary_fit"])
-                  for f in geo["features"])
+                  for f in producers)
     assert fits == sorted([
         ("Domaine de Thermes", "Wine", None),
         ("Brasserie Oc'Ale", "Beer, cider & spirits", None),
@@ -150,17 +156,63 @@ def test_gastro_overlay():
     folders = {x.findtext(f"{KML}name"): x for x in root.findall(f"{KML}Document/{KML}Folder")}
     assert sorted(folders) == sorted(["Wine", "Beer, cider & spirits", "Duck & foie gras", "Fruit & vegetables",
                                       "Cheese & dairy", "Farm shop", "Truffles, saffron & fine pantry",
-                                      "unclassified"])
+                                      "Market", "unclassified"])
     pin = folders["Duck & foie gras"].find(f"{KML}Placemark")
     desc = pin.findtext(f"{KML}description")
     assert "Products: foie gras, duck, duck confit" in desc
     assert "Dietary fit: meat_fish" in desc
 
 
+def test_markets():
+    pages = gastro_pages()
+    with contextlib.redirect_stderr(io.StringIO()):
+        geo = gastro.build(get=pages.__getitem__, classifications=gastro_classifications(), as_of="2026-12-18")
+    markets = {f["properties"]["name"]: f for f in geo["features"] if f["properties"]["category"] == "Market"}
+
+    # Weekday(s), hours and season as the source gives them; missing values are None (unknown), never guessed.
+    # Lot pages give rolling date windows: a weekly market listed for a year or more runs all year.
+    expected = {
+        # Tarn-et-Garonne (both listing pages)
+        "Marché de Moissac": (["Saturday", "Sunday"], "07:00–13:00", "all year"),
+        "Marché de Bruniquel": (["Saturday"], "08:00–13:00", "1 June – 28 October"),
+        "Le petit marché bio de St Antonin": (["Thursday"], "from 16:00", "all year"),
+        "Marché de Monclar de Quercy": (["Thursday"], None, "all year"),
+        # Lot (listing pages until one has no markets)
+        "Marché à Cahors": (["Wednesday", "Saturday"], "08:00–13:00", "all year"),
+        "Marché à Maxou": (["Wednesday"], "18:00–20:00", "14 April – 29 September"),
+        "Marché à Lacapelle-Cabanac": (["Monday", "Thursday"], "Monday 17:00–20:00, Thursday 16:30–19:00", "all year"),
+        "Marché d'hiver de Payrac": (["Sunday"], "08:00–14:00", "27 December – 30 May"),
+        "Marché à Saint-Germain-du-Bel-Air": (None, None, None),
+    }
+    assert {n: (f["properties"]["days"], f["properties"]["hours"], f["properties"]["season"])
+            for n, f in markets.items()} == expected
+
+    f = markets["Marché à Cahors"]
+    assert f["geometry"]["coordinates"] == [1.4397665, 44.4447508]
+    p = f["properties"]
+    assert p["overlay"] == "gastro"
+    assert p["source_url"] == "https://www.tourisme-lot.com/offres/marche-a-cahors-cahors-fr-3457366/"
+    assert p["description"].startswith("Pendant la durée des travaux sur la Place Chapou")
+    assert p["dietary_fit"] == "vegan"
+    assert "Rocamadour" in p["speciality"]
+    assert markets["Marché de Moissac"]["geometry"]["coordinates"] == [1.085925, 44.10382]
+    # No products named in the listing -> no dietary fit.
+    assert markets["Marché à Maxou"]["properties"]["dietary_fit"] is None
+
+    # Producers carry no market properties.
+    assert all("days" not in f["properties"] for f in geo["features"] if f["properties"]["category"] != "Market")
+
+    # KML pin lists the market days.
+    root = ET.fromstring(overlay.kml(geo, folder="category"))
+    pins = {pm.findtext(f"{KML}name"): pm for pm in root.iter(f"{KML}Placemark")}
+    desc = pins["Marché de Moissac"].findtext(f"{KML}description")
+    assert "Days: Saturday, Sunday<br>Hours: 07:00–13:00<br>Season: all year" in desc
+
+
 def test_classification_is_reused():
     # Rerun with no source changes: every classified place matches its hash, nothing to reclassify.
     pages = gastro_pages()
-    classes = fixture("gastro_classifications.json")
+    classes = gastro_classifications()
     first = gastro.build(get=pages.__getitem__, classifications=classes, as_of="2026-12-18")
     log = io.StringIO()
     with contextlib.redirect_stderr(log):
@@ -172,5 +224,6 @@ def test_classification_is_reused():
 if __name__ == "__main__":
     test_swimming_overlay()
     test_gastro_overlay()
+    test_markets()
     test_classification_is_reused()
     print("ok")
