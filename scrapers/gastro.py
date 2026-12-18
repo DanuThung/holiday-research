@@ -11,7 +11,8 @@ looked up in the classifications file, which Claude fills in a Claude Code sessi
 matching entry, or classified "unclassified" (no usable product description), get category "unclassified" and are
 listed on stderr; they are never dropped.
 Dietary fit is derived from the products here, never classified by hand.
-Market records also carry {"market": {days, hours, season}}, each None when the source doesn't give it.
+Market records also carry {"market": {days, hours, season}}, each None when the source doesn't give it; a season
+bound the source doesn't give is "unknown".
 
 Usage: python scrapers/gastro.py > overlays/gastro-lot-tarn-et-garonne.geojson
        python scrapers/overlay.py overlays/gastro-lot-tarn-et-garonne.geojson category > overlays/gastro-lot-tarn-et-garonne.kml
@@ -28,7 +29,6 @@ import urllib.parse
 from pathlib import Path
 
 import overlay
-from spot_de_baignade import fetch
 
 CLASSIFICATIONS = Path(__file__).parent.parent / "data" / "gastro-classifications.json"
 
@@ -82,36 +82,53 @@ def clean(fragment):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", fragment))).strip()
 
 
+def record(url, name, lng, lat, description, hints=(), **extra):
+    """A place record as the sources yield it (see module docstring)."""
+    return {"source_url": url, "name": clean(name), "lng": float(lng), "lat": float(lat),
+            "description": description, "hints": list(hints), **extra}
+
+
 TG = "https://www.tourisme-tarnetgaronne.fr"
+
+
+def tg_links(get, listing, link_path):
+    """Detail-page links from every page of a Tarn-et-Garonne listing."""
+    first = get(f"{TG}/deguster/{listing}/")
+    last = max(map(int, re.findall(rf"/{listing}/page/(\d+)/", first)), default=1)
+    pages = [first] + [get(f"{TG}/deguster/{listing}/page/{n}/") for n in range(2, last + 1)]
+    return dict.fromkeys(u for p in pages for u in re.findall(rf'href="({TG}/{link_path}/[^"/]+/)"', p))
+
+
+def tg_page(get, url, ld_type):
+    """(page, JSON-LD of `ld_type`) or None, with a warning, when the page has none."""
+    page = get(url)
+    ld = re.search(r'<script type="application/ld\+json">'
+                   rf'(\{{"@context":"https://schema.org","@type":"{ld_type}".*?)</script>', page, re.S)
+    if not ld:
+        print(f"WARN no JSON-LD: {url}", file=sys.stderr)
+        return None
+    return page, json.loads(ld.group(1))
+
+
+def tg_description(page):
+    return "\n\n".join(clean(p) for p in re.findall(r'data-element="wpet-text">(.*?)</p>', page, re.S))
 
 
 def tarn_et_garonne(get):
     """Producer records from the Tarn-et-Garonne tourism listing; hints are its "Produits" types."""
-    listing = f"{TG}/deguster/nos-producteurs/"
-    first = get(listing)
-    last = max(map(int, re.findall(r"/nos-producteurs/page/(\d+)/", first)), default=1)
-    pages = [first] + [get(f"{listing}page/{n}/") for n in range(2, last + 1)]
-    links = dict.fromkeys(u for p in pages for u in re.findall(rf'href="({TG}/producteur/[^"/]+/)"', p))
     records = []
-    for url in links:
-        page = get(url)
-        ld = json.loads(re.search(r'<script type="application/ld\+json">'
-                                  r'(\{"@context":"https://schema.org","@type":"LocalBusiness".*?)</script>',
-                                  page, re.S).group(1))
+    for url in tg_links(get, "nos-producteurs", "producteur"):
+        if not (found := tg_page(get, url, "LocalBusiness")):
+            continue
+        page, ld = found
         geo = ld.get("geo")
         if not geo:
             print(f"WARN no coordinates: {url}", file=sys.stderr)
             continue
         produits = page.find('<h3 class="h4">Produits</h3>')
         hints = re.findall(r"<li[^>]*>(.*?)</li>", page[produits:page.find("</ul>", produits)]) if produits >= 0 else []
-        records.append({
-            "source_url": url,
-            "name": clean(ld["name"]),
-            "lng": float(geo["longitude"]),
-            "lat": float(geo["latitude"]),
-            "description": "\n\n".join(clean(p) for p in re.findall(r'data-element="wpet-text">(.*?)</p>', page, re.S)),
-            "hints": [clean(h) for h in hints],
-        })
+        records.append(record(url, ld["name"], geo["longitude"], geo["latitude"], tg_description(page),
+                              map(clean, hints)))
     print(f"tarn-et-garonne: {len(records)} producers", file=sys.stderr)
     return records
 
@@ -138,14 +155,10 @@ def occitanie(get):
                 print(f"WARN no coordinates: {url}", file=sys.stderr)
                 continue
             about = page[page.find("<!--chapo-->"):page.find("<!--labels-->")]
-            records.append({
-                "source_url": url,
-                "name": clean(re.search(r'<h1 class="title-font">(.*?)(?:<span|</h1>)', page, re.S).group(1)),
-                "lng": float(coords.group(2)),
-                "lat": float(coords.group(1)),
-                "description": "\n\n".join(filter(None, (clean(p) for p in re.findall(r"<p>(.*?)</p>", about, re.S)))),
-                "hints": [],
-            })
+            records.append(record(
+                url, re.search(r'<h1 class="title-font">(.*?)(?:<span|</h1>)', page, re.S).group(1),
+                coords.group(2), coords.group(1),
+                "\n\n".join(filter(None, (clean(p) for p in re.findall(r"<p>(.*?)</p>", about, re.S))))))
         print(f"occitanie {dept}: {len(records)} producers so far", file=sys.stderr)
     return records
 
@@ -159,35 +172,30 @@ FR_MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "
 
 
 def market(schedule, start, end):
-    """Market properties from {weekday index: hours or None} and the first/last date it runs.
-    Any of days, hours, season is None when the source doesn't give it."""
-    if not schedule:
-        return {"days": None, "hours": None, "season": None}
+    """Market properties from {weekday index: hours or None} and the first/last date it runs (None: unknown).
+    Any of days, hours, season is None when the source doesn't give it; so is an unknown season bound."""
     days = sorted(schedule)
     known = {d: h for d, h in schedule.items() if h}
     if len(set(known.values())) == 1 and len(known) == len(days):
         hours = next(iter(known.values()))
     else:
         hours = ", ".join(f"{WEEKDAYS[d]} {h}" for d, h in sorted(known.items())) or None
-    if end - start >= datetime.timedelta(days=364):
+    if start and end and end - start >= datetime.timedelta(days=364):
         season = "all year"
+    elif start or end:
+        season = " – ".join(dict.fromkeys(f"{d.day} {MONTHS[d.month - 1]}" if d else "unknown" for d in (start, end)))
     else:
-        season = " – ".join(dict.fromkeys(f"{d.day} {MONTHS[d.month - 1]}" for d in (start, end)))
-    return {"days": [WEEKDAYS[d] for d in days], "hours": hours, "season": season}
+        season = None
+    return {"days": [WEEKDAYS[d] for d in days] or None, "hours": hours, "season": season}
 
 
 def tarn_et_garonne_markets(get):
     """Market records from the Tarn-et-Garonne tourism listing; its hours table repeats every year."""
-    listing = f"{TG}/deguster/nos-marches/"
-    first = get(listing)
-    last = max(map(int, re.findall(r"/nos-marches/page/(\d+)/", first)), default=1)
-    pages = [first] + [get(f"{listing}page/{n}/") for n in range(2, last + 1)]
-    links = dict.fromkeys(u for p in pages for u in re.findall(rf'href="({TG}/fete-manifestation/[^"/]+/)"', p))
     records = []
-    for url in links:
-        page = get(url)
-        ld = json.loads(re.search(r'<script type="application/ld\+json">'
-                                  r'(\{"@context":"https://schema.org","@type":"Event".*?)</script>', page, re.S).group(1))
+    for url in tg_links(get, "nos-marches", "fete-manifestation"):
+        if not (found := tg_page(get, url, "Event")):
+            continue
+        page, ld = found
         geo = re.search(r'"coordinates":\{"latitude":"([\d.-]+)","longitude":"([\d.-]+)"\}', page)
         if not geo:
             print(f"WARN no coordinates: {url}", file=sys.stderr)
@@ -195,7 +203,7 @@ def tarn_et_garonne_markets(get):
         hours = page[page.find('id="toutes-les-dates-et-horaires"'):]
         schedule, start, end = {}, None, None
         for d1, m1, d2, m2, rows in re.findall(
-                r"Horaires d&#039;ouverture du (\d+) (\S+) (?:\d{4} )?au (\d+) (\S+)(.*?)</table>", hours, re.S):
+                r"Horaires d&#039;ouverture du (\d+)(?:er)? (\S+) (?:\d{4} )?au (\d+)(?:er)? (\S+)(.*?)</table>", hours, re.S):
             # ponytail: one period per market in practice; with several, the last one sets the season.
             start = datetime.date(2001, FR_MONTHS.index(html.unescape(m1)) + 1, int(d1))
             end = datetime.date(2001, FR_MONTHS.index(html.unescape(m2)) + 1, int(d2))
@@ -206,31 +214,27 @@ def tarn_et_garonne_markets(get):
                 times = [f"{int(h):02}:{m or '00'}" for h, m in re.findall(r"(\d+)h(\d*)", clean(text))]
                 schedule[FR_WEEKDAYS.index(day.lower())] = \
                     "–".join(times) if len(times) == 2 else f"from {times[0]}" if times else None
-        records.append({
-            "source_url": url,
-            "name": clean(ld["name"]),
-            "lng": float(geo[2]),
-            "lat": float(geo[1]),
-            "description": "\n\n".join(clean(p) for p in re.findall(r'data-element="wpet-text">(.*?)</p>', page, re.S)),
-            "hints": [],
-            "market": market(schedule, start, end),
-        })
+        records.append(record(url, ld["name"], geo[2], geo[1], tg_description(page),
+                              market=market(schedule, start, end)))
     print(f"tarn-et-garonne: {len(records)} markets", file=sys.stderr)
     return records
 
 
 LOT = "https://www.tourisme-lot.com"
+EDGE = datetime.timedelta(days=7)
 
 
 def lot_markets(get):
-    """Market records from the Lot tourism agenda; its opening periods are dated windows from today onwards."""
+    """Market records from the Lot tourism agenda. Its opening periods are dated, within a listing window of about
+    a year from today: a weekly market listed for 364 days or more runs all year; otherwise a first or last date
+    within a week of the window's edge says only where the listing stops, so that season bound is unknown."""
     listing = f"{LOT}/agenda/marches/"
     pages = [get(listing)]
     while f"?listpage={len(pages) + 1}" in pages[-1]:  # each page links the next; past the last is a 404
         pages.append(get(f"{listing}?listpage={len(pages) + 1}"))
     links = dict.fromkeys(u for p in pages for u in re.findall(rf'href="({LOT}/offres/[^"/]+/)"', p))
     decode = json.JSONDecoder().raw_decode
-    records = []
+    records, spans = [], []
     for url in links:
         page = get(url)
         ld = decode(page, page.index('"microDataJSON":') + len('"microDataJSON":'))[0]
@@ -242,23 +246,26 @@ def lot_markets(get):
         periods = decode(page, i + len('"openingPeriods":'))[0]["periods"] if i >= 0 else []
         # Weekly periods give the days; one-off dates (often holiday shifts) only when there is no weekly period.
         # The season spans all periods.
-        weekly = [p for p in periods if not p["_isOneDay"]] or periods
-        schedule = {}
-        for p in weekly:
+        weekly = [p for p in periods if not p["_isOneDay"]]
+        hours = {}  # several periods may cover the same weekday: keep all their hours
+        for p in weekly or periods:
             for d in p["_formated_days"]:
-                h = {f'{s["startTime"][:5]}–{s["endTime"][:5]}' for s in d["schedules"]}
-                schedule[(int(d["day"][-2:]) - 2) % 7] = ", ".join(sorted(h)) or None  # 09.02.01 is Sunday
+                hours.setdefault((int(d["day"][-2:]) - 2) % 7, set()).update(  # 09.02.01 is Sunday
+                    f'{s["startTime"][:5]}–{s["endTime"][:5]}' for s in d["schedules"])
+        schedule = {d: ", ".join(sorted(h)) or None for d, h in hours.items()}
         dates = [datetime.date.fromisoformat(p[k]) for p in periods for k in ("_startDate", "_endDate")]
-        records.append({
-            "source_url": url,
-            "name": clean(ld["name"]),
-            "lng": float(geo["longitude"]),
-            "lat": float(geo["latitude"]),
-            "description": "\n\n".join(filter(None, map(clean, re.findall(
-                r"<p>(.*?)</p>", re.search(r'<div class="description">(.*?)</div>', page, re.S)[1], re.S)))),
-            "hints": [],
-            "market": market(schedule, min(dates, default=None), max(dates, default=None)),
-        })
+        spans.append((min(dates, default=None), max(dates, default=None), bool(weekly)))
+        records.append(record(url, ld["name"], geo["longitude"], geo["latitude"], "\n\n".join(filter(None, map(
+            clean, re.findall(r"<p>(.*?)</p>", re.search(r'<div class="description">(.*?)</div>', page, re.S)[1],
+                              re.S)))), market=schedule))
+    # ponytail: the window is read off the listing itself (earliest/latest date of any market).
+    window_start = min((s for s, _, _ in spans if s), default=None)
+    window_end = max((e for _, e, _ in spans if e), default=None)
+    for r, (start, end, weekly) in zip(records, spans):
+        if not (weekly and start and end - start >= datetime.timedelta(days=364)):
+            start = start if start and start >= window_start + EDGE else None
+            end = end if end and end <= window_end - EDGE else None
+        r["market"] = market(r["market"], start, end)
     print(f"lot: {len(records)} markets", file=sys.stderr)
     return records
 
@@ -295,7 +302,7 @@ def merge_duplicates(records):
     return kept
 
 
-def build(get=fetch, classifications=None, as_of=None):
+def build(get=overlay.fetch, classifications=None, as_of=None):
     """Gastro overlay. `get(url) -> str` fetches a page; `classifications` as in the module docstring."""
     if classifications is None:
         classifications = json.loads(CLASSIFICATIONS.read_text(encoding="utf-8"))

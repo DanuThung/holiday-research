@@ -8,7 +8,9 @@ Domaine de Montels has its coordinates removed. Occitanie listings are trimmed t
 to their name, description and directions link; the Ferme de Peyret fiche is moved ~33 km north to stand in for
 a same-named place far away. gastro_classifications.json is a small classifications file.
 Market pages (markets.json) are trimmed to their event data, description and opening hours; the Saint-Germain
-page has its opening hours removed. market_classifications.json classifies those markets.
+page has its weekdays and hours removed (one dated period left), Maxou has a second summer-morning Wednesday period
+added, and Bruniquel's period starts on "1er juin". The Lauzerte producer and Caussade market pages are blanked
+to stand in for pages without JSON-LD. market_classifications.json classifies those markets.
 """
 import contextlib
 import io
@@ -76,6 +78,22 @@ def test_swimming_overlay():
     assert "Type: Rivière, Source chaude" in desc
     assert '<a href="https://www.spot-de-baignade.fr/feneyrols/">' in desc
 
+    # Unknown department: an error, not an exit, so callers can handle it.
+    get = lambda url: "[]" if "slug=atlantis" in url else pages[url]
+    try:
+        spot_de_baignade.build(["atlantis"], get=get)
+    except ValueError as e:
+        assert "atlantis" in str(e)
+    else:
+        raise AssertionError("unknown slug accepted")
+
+
+def test_kml_description_cannot_break_out_of_cdata():
+    geo = overlay.collection("x", [overlay.feature(1, 2, name="a", overlay="o", source_url="https://x/",
+                                                   description="tricky ]]> <b>text</b>", department="d")], "2026-12-18")
+    desc = ET.fromstring(overlay.kml(geo, folder="department")).findtext(f"{KML}Document/{KML}Folder/{KML}Placemark/{KML}description")
+    assert desc.startswith("tricky ]]> <b>text</b>")
+
 
 def test_gastro_overlay():
     pages = gastro_pages()
@@ -89,6 +107,9 @@ def test_gastro_overlay():
     by_name = {f["properties"]["name"]: f for f in producers}
 
     # Both listing pages are read; no coordinates -> skipped, non-food -> excluded.
+    # A page without JSON-LD is skipped with a warning; the build goes on.
+    assert "WARN no JSON-LD: https://www.tourisme-tarnetgaronne.fr/producteur/la-cave-de-lauzerte/" in log
+    assert "WARN no JSON-LD: https://www.tourisme-tarnetgaronne.fr/fete-manifestation/marche-de-caussade/" in log
     assert "Domaine de Montels" not in by_name
     assert "Les Rosiers de Richard" not in by_name
     assert len(producers) == 12
@@ -151,12 +172,16 @@ def test_gastro_overlay():
     peyret = [f for f in geo["features"] if f["properties"]["name"] == "Ferme de Peyret"]
     assert len(peyret) == 2
 
-    # KML: one folder (My Maps layer) per category; pin lists category, products, dietary fit.
-    root = ET.fromstring(overlay.kml(geo, folder="category"))
+    # KML: one folder (My Maps layer) per category, at most 10; unclassified places are left out of the KML
+    # (they stay in the GeoJSON and web map) and listed on stderr.
+    log = io.StringIO()
+    with contextlib.redirect_stderr(log):
+        root = ET.fromstring(overlay.kml(geo, folder="category"))
     folders = {x.findtext(f"{KML}name"): x for x in root.findall(f"{KML}Document/{KML}Folder")}
     assert sorted(folders) == sorted(["Wine", "Beer, cider & spirits", "Duck & foie gras", "Fruit & vegetables",
-                                      "Cheese & dairy", "Farm shop", "Truffles, saffron & fine pantry",
-                                      "Market", "unclassified"])
+                                      "Cheese & dairy", "Farm shop", "Truffles, saffron & fine pantry", "Market"])
+    assert "Ferme des Jumeaux" not in {pm.findtext(f"{KML}name") for pm in root.iter(f"{KML}Placemark")}
+    assert "not in KML (unclassified): https://www.tourisme-tarnetgaronne.fr/producteur/ferme-des-jumeaux/" in log.getvalue()
     pin = folders["Duck & foie gras"].find(f"{KML}Placemark")
     desc = pin.findtext(f"{KML}description")
     assert "Products: foie gras, duck, duck confit" in desc
@@ -170,7 +195,8 @@ def test_markets():
     markets = {f["properties"]["name"]: f for f in geo["features"] if f["properties"]["category"] == "Market"}
 
     # Weekday(s), hours and season as the source gives them; missing values are None (unknown), never guessed.
-    # Lot pages give rolling date windows: a weekly market listed for a year or more runs all year.
+    # Lot pages give rolling date windows: a weekly market listed for a year or more runs all year; a season
+    # bound that is only the edge of the listing window is unknown; real end dates are kept.
     expected = {
         # Tarn-et-Garonne (both listing pages)
         "Marché de Moissac": (["Saturday", "Sunday"], "07:00–13:00", "all year"),
@@ -179,10 +205,10 @@ def test_markets():
         "Marché de Monclar de Quercy": (["Thursday"], None, "all year"),
         # Lot (listing pages until one has no markets)
         "Marché à Cahors": (["Wednesday", "Saturday"], "08:00–13:00", "all year"),
-        "Marché à Maxou": (["Wednesday"], "18:00–20:00", "14 April – 29 September"),
+        "Marché à Maxou": (["Wednesday"], "09:00–12:00, 18:00–20:00", "14 April – 29 September"),
         "Marché à Lacapelle-Cabanac": (["Monday", "Thursday"], "Monday 17:00–20:00, Thursday 16:30–19:00", "all year"),
         "Marché d'hiver de Payrac": (["Sunday"], "08:00–14:00", "27 December – 30 May"),
-        "Marché à Saint-Germain-du-Bel-Air": (None, None, None),
+        "Marché à Saint-Germain-du-Bel-Air": (None, None, "unknown – 26 March"),
     }
     assert {n: (f["properties"]["days"], f["properties"]["hours"], f["properties"]["season"])
             for n, f in markets.items()} == expected
@@ -223,6 +249,7 @@ def test_classification_is_reused():
 
 if __name__ == "__main__":
     test_swimming_overlay()
+    test_kml_description_cannot_break_out_of_cdata()
     test_gastro_overlay()
     test_markets()
     test_classification_is_reused()

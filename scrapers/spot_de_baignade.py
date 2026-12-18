@@ -10,30 +10,21 @@ import html
 import json
 import re
 import sys
-import time
 import urllib.parse
-import urllib.request
 
 import overlay
 
 API = "https://www.spot-de-baignade.fr/wp-json/wp/v2"
-UA = {"User-Agent": "holiday-research-scraper/0.1"}
 COORDS = re.compile(r"google\.com/maps\?q=(-?\d+\.\d+),(-?\d+\.\d+)")
 # Source-data typos, fixed by hand. Site shows q=44739,1.3705 (missing decimal; Lamothe-Capdeville is ~44.07N).
 OVERRIDES = {"https://www.spot-de-baignade.fr/plage-dardus/": ("44.0739", "1.3705")}
-
-
-def fetch(url):
-    time.sleep(0.5)  # be polite
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-        return r.read().decode("utf-8")
 
 
 def text(rendered):
     return html.unescape(re.sub(r"<[^>]+>", "", rendered)).strip()
 
 
-def build(dept_slugs, get=fetch, as_of=None):
+def build(dept_slugs, get=overlay.fetch, as_of=None):
     """Swimming overlay for the given department slugs. `get(url) -> str` fetches a page."""
     def api(path, **params):
         return json.loads(get(f"{API}/{path}?{urllib.parse.urlencode(params)}"))
@@ -43,7 +34,7 @@ def build(dept_slugs, get=fetch, as_of=None):
     for slug in dept_slugs:
         cat = api("product_cat", slug=slug)
         if not cat:
-            sys.exit(f"unknown department slug: {slug}")
+            raise ValueError(f"unknown department slug: {slug}")
         dept = cat[0]["name"].removeprefix("Baignade ")
         depts.append(dept)
         # ponytail: single page of 100, paginate if a department ever exceeds that
@@ -74,4 +65,8 @@ def build(dept_slugs, get=fetch, as_of=None):
 if __name__ == "__main__":
     depts = sys.argv[1:] or sys.exit(__doc__)
     sys.stdout.reconfigure(encoding="utf-8")
-    print(json.dumps(build(depts), ensure_ascii=False, indent=1))
+    try:
+        geo = build(depts)
+    except ValueError as e:
+        sys.exit(str(e))
+    print(json.dumps(geo, ensure_ascii=False, indent=1))

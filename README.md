@@ -5,8 +5,9 @@ Research holiday destinations and what there is to do nearby, as Google Maps ove
 
 ## Layout
 
-- `scrapers/` — one script per source. Python stdlib only, each writes a GeoJSON overlay to stdout.
-  `scrapers/overlay.py` holds the shared overlay format and turns a GeoJSON overlay into KML.
+- `scrapers/` — one script per overlay, one function per source within it. Python stdlib only, each writes a
+  GeoJSON overlay to stdout. `scrapers/overlay.py` holds the shared overlay format and page fetching, and turns a
+  GeoJSON overlay into KML.
 - `overlays/` — generated overlays, one per category + region: `.geojson` (the data, with a
   `data_as_of` date) and `.kml` (generated from it, for Google My Maps).
 - `tests/` — the overlay-build test, run on saved source pages in `tests/fixtures/`.
@@ -67,11 +68,13 @@ identifying user agent.
 Each place's category, products and speciality come from `data/gastro-classifications.json`, keyed by source URL.
 Claude fills it in a Claude Code session from the description and the listing's product types; there is no API
 script. An entry only counts while its `hash` matches the page, so the build lists new or changed places on
-stderr as `unclassified:` (they stay on the map as "unclassified"). Ask Claude to classify those, then rerun.
+stderr as `unclassified:` (they stay in the GeoJSON and web map as "unclassified"; the KML, limited to 10 My Maps
+layers, leaves them out and lists them on stderr). Ask Claude to classify those, then rerun.
 Category `unclassified` marks a place Claude looked at whose description names no products; it stays reported.
 Category `excluded` drops a non-food place. Markets get category `Market`; their days, hours and season come from the
 listing's opening times (null, shown as unknown, when it gives none). The Lot lists dated weeks ahead, so a
-weekly market listed for a year or more counts as "all year". Products must come from `PRODUCTS` in `scrapers/gastro.py`;
+weekly market listed for a year or more counts as "all year", and a first or last date that is only the edge of
+that listing window is shown as unknown. Products must come from `PRODUCTS` in `scrapers/gastro.py`;
 dietary fit is derived from them.
 
 ## Tests

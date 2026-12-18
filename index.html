@@ -102,8 +102,8 @@ function showDetails(feature) {
     ${p.category ? `<p><span class="swatch" style="background:${CATEGORIES[p.category][0]}">${CATEGORIES[p.category][1]}</span>
       ${esc(p.category)}</p>
       ${p.products.length ? `<p>Products: ${esc(p.products.join(", "))}</p>` : ""}
-      <p>Dietary fit: ${esc(p.days !== undefined && !p.products.length ? "unknown" : FITS[p.dietary_fit])}</p>
-      ${p.days !== undefined ? `<p>Days: ${esc(p.days ? p.days.join(", ") : "unknown")}<br>
+      <p>Dietary fit: ${esc(p.category === "Market" && !p.products.length ? "unknown" : FITS[p.dietary_fit])}</p>
+      ${p.category === "Market" ? `<p>Days: ${esc(p.days ? p.days.join(", ") : "unknown")}<br>
         Hours: ${esc(p.hours ?? "unknown")}<br>Season: ${esc(p.season ?? "unknown")}</p>` : ""}
       ${p.speciality ? `<p>Speciality: ${esc(p.speciality)}</p>` : ""}` : ""}
     <p style="white-space: pre-line">${esc(p.description)}</p>
@@ -119,7 +119,7 @@ async function loadOverlay(file) {
   const layer = L.geoJSON(geo, {
     filter: f => !f.properties.category ||
       !(hidden.has("cat:" + f.properties.category) || hidden.has("fit:" + f.properties.dietary_fit) ||
-        (weekday && f.properties.days !== undefined && !f.properties.days?.includes(weekday))),
+        (weekday && f.properties.category === "Market" && !f.properties.days?.includes(weekday))),
     pointToLayer: (f, latlng) => {
       const cat = CATEGORIES[f.properties.category];
       if (!cat) return L.marker(latlng, { title: f.properties.name });
@@ -157,7 +157,7 @@ function buildFilters() {
     group("Gastro categories", "category", Object.entries(CATEGORIES).map(([c, [color, icon]]) =>
       [c, `<span class="swatch" style="background:${color}">${icon}</span>${esc(c)}`])) +
     group("Dietary fit", "dietary_fit", Object.entries(FITS).map(([v, label]) => [v, esc(label)])) +
-    (gastro.some(p => p.days !== undefined) ? `<h2>Market day</h2><label>Markets on
+    (gastro.some(p => p.category === "Market") ? `<h2>Market day</h2><label>Markets on
       <select id="weekday"><option value="">any day</option>${WEEKDAYS.map(d => `<option>${d}</option>`).join("")}</select>
       </label>` : "");
   filters.onchange = e => {
