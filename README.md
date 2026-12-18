@@ -34,6 +34,7 @@ Then open <http://localhost:8000/>. Add a new overlay's `.geojson` to `OVERLAY_F
 | File | Source | Contents |
 |------|--------|----------|
 | `overlays/swimming-lot-tarn-et-garonne.geojson` / `.kml` | [spot-de-baignade.fr](https://www.spot-de-baignade.fr/) | 46 swimming spots (Lot 37, Tarn-et-Garonne 9) |
+| `overlays/gastro-tarn-et-garonne.geojson` / `.kml` | [Tarn-et-Garonne Tourisme, nos producteurs](https://www.tourisme-tarnetgaronne.fr/deguster/nos-producteurs/) | 281 producers, one KML layer per category |
 
 Regenerate:
 
@@ -46,6 +47,20 @@ The second argument of `overlay.py` is the feature property that becomes the KML
 
 Any department slug from the site works (e.g. `dordogne`, `aveyron`). Spots whose page has
 no valid coordinates are skipped with a warning; fix known source typos in `OVERRIDES`.
+
+### Gastro overlay
+
+```
+python scrapers/gastro.py > overlays/gastro-tarn-et-garonne.geojson
+python scrapers/overlay.py overlays/gastro-tarn-et-garonne.geojson category > overlays/gastro-tarn-et-garonne.kml
+```
+
+Each place's category, products and speciality come from `data/gastro-classifications.json`, keyed by source URL.
+Claude fills it in a Claude Code session from the description and the listing's product types; there is no API
+script. An entry only counts while its `hash` matches the page, so the build lists new or changed places on
+stderr as `unclassified:` (they stay on the map as "unclassified"). Ask Claude to classify those, then rerun.
+Category `excluded` drops a non-food place. Products must come from `PRODUCTS` in `scrapers/gastro.py`;
+dietary fit is derived from them.
 
 ## Tests
 

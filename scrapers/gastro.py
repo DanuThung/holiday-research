@@ -3,7 +3,7 @@
 Pipeline: each source yields place records {source_url, name, lng, lat, description, hints}; each record is
 looked up in the classifications file, which Claude fills in a Claude Code session (no API script):
 
-    {"<source_url>": {"hash": "<place_hash>", "category": "<one of CATEGORIES or 'excluded'>",
+    {"<source_url>": {"name": "<for humans>", "hash": "<place_hash>", "category": "<one of CATEGORIES or 'excluded'>",
                       "products": ["<keys of PRODUCTS>"], "speciality": "<text>" or null}}
 
 `hash` covers the description and hints, so only new or changed places need (re)classifying. Places with no
@@ -36,7 +36,7 @@ PRODUCTS = {
     # drinks
     "wine": DRINK, "sweet wine": DRINK, "sparkling wine": DRINK, "beer": DRINK, "cider": DRINK,
     "spirits": DRINK, "liqueur": DRINK, "aperitif": DRINK, "fruit juice": DRINK, "grape juice": DRINK,
-    "lemonade": DRINK, "herbal tea": DRINK, "syrup": DRINK, "kombucha": DRINK, "coffee": DRINK,
+    "lemonade": DRINK, "herbal tea": DRINK, "syrup": DRINK, "mead": DRINK,
     # plant-only food
     "fruit": VEGAN, "vegetables": VEGAN, "melon": VEGAN, "table grapes": VEGAN, "chasselas grapes": VEGAN,
     "plums": VEGAN, "prunes": VEGAN, "apples": VEGAN, "pears": VEGAN, "cherries": VEGAN, "apricots": VEGAN,
@@ -52,9 +52,9 @@ PRODUCTS = {
     "cheese": VEGETARIAN, "goat cheese": VEGETARIAN, "sheep cheese": VEGETARIAN, "milk": VEGETARIAN,
     "yoghurt": VEGETARIAN, "cream desserts": VEGETARIAN, "butter": VEGETARIAN, "ice cream": VEGETARIAN,
     "eggs": VEGETARIAN, "honey": VEGETARIAN, "bee products": VEGETARIAN, "biscuits": VEGETARIAN,
-    "pastries": VEGETARIAN, "confectionery": VEGETARIAN, "fresh pasta": VEGETARIAN, "ready meals": VEGETARIAN,
+    "pastries": VEGETARIAN, "confectionery": VEGETARIAN, "fresh pasta": VEGETARIAN,
     # meat and fish
-    "beef": MEAT_FISH, "veal": MEAT_FISH, "lamb": MEAT_FISH, "pork": MEAT_FISH, "charcuterie": MEAT_FISH,
+    "meat": MEAT_FISH, "beef": MEAT_FISH, "veal": MEAT_FISH, "lamb": MEAT_FISH, "pork": MEAT_FISH, "charcuterie": MEAT_FISH,
     "poultry": MEAT_FISH, "chicken": MEAT_FISH, "guinea fowl": MEAT_FISH, "turkey": MEAT_FISH,
     "goose": MEAT_FISH, "duck": MEAT_FISH, "duck confit": MEAT_FISH, "foie gras": MEAT_FISH,
     "rabbit": MEAT_FISH, "game": MEAT_FISH, "fish": MEAT_FISH, "snails": MEAT_FISH, "meat preserves": MEAT_FISH,

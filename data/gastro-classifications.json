@@ -1,0 +1,3151 @@
+{
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-rosiers-de-richard/": {
+  "name": "Les Rosiers de Richard",
+  "hash": "855873ff072d",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/a-la-bordette/": {
+  "name": "A la Bordette",
+  "hash": "48f6299de958",
+  "category": "Farm shop",
+  "products": [
+   "fruit",
+   "vegetables",
+   "strawberries",
+   "melon",
+   "eggs",
+   "chicken",
+   "foie gras",
+   "jam",
+   "bread",
+   "wine",
+   "beer",
+   "spirits",
+   "charcuterie",
+   "honey",
+   "pork",
+   "duck",
+   "cheese",
+   "prunes",
+   "spirulina",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-clos-ferrie/": {
+  "name": "Le Clos Ferrié",
+  "hash": "9f9e4e10971e",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "saffron",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-du-ramier/": {
+  "name": "La Ferme du Ramier",
+  "hash": "4f064f54aece",
+  "category": "Cheese & dairy",
+  "products": [
+   "cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/brasserie-ocale/": {
+  "name": "Brasserie Oc'Ale",
+  "hash": "7fde0a898ba5",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-la-mude/": {
+  "name": "Ferme de la Mude",
+  "hash": "9b7f131ba421",
+  "category": "Farm shop",
+  "products": [
+   "garlic",
+   "onions",
+   "shallots",
+   "oil",
+   "flour",
+   "pulses",
+   "dried pasta",
+   "vegetable preserves"
+  ],
+  "speciality": "Ail blanc de Lomagne IGP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-scea-benac/": {
+  "name": "Ferme \"SCEA Bénac\"",
+  "hash": "f0c49314dd0f",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables",
+   "melon",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-la-gariere/": {
+  "name": "Ferme de la Garière",
+  "hash": "91edb485d1e3",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "pulses",
+   "cereals",
+   "vegetable preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-pezetis/": {
+  "name": "La Ferme Pezetis",
+  "hash": "0b8188028782",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "duck confit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-madame/": {
+  "name": "Ferme de Madame",
+  "hash": "4d3de65d6ca3",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "duck confit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-des-jumeaux/": {
+  "name": "Ferme des Jumeaux",
+  "hash": "b97fe616e768",
+  "category": "Fruit & vegetables",
+  "products": [
+   "garlic",
+   "shallots"
+  ],
+  "speciality": "Ail blanc de Lomagne IGP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-la-grand-borde/": {
+  "name": "Ferme \" la Grand Borde\"",
+  "hash": "2bf8d4226c3d",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "duck confit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-mounet/": {
+  "name": "Ferme de Mounet",
+  "hash": "263479de537a",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "duck confit",
+   "chicken",
+   "guinea fowl",
+   "meat preserves",
+   "charcuterie"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-earl-du-carrelot/": {
+  "name": "Ferme \"EARL du Carrelot\"",
+  "hash": "16d91263a46a",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "pears",
+   "cherries",
+   "apricots",
+   "plums",
+   "prunes",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-earl-de-la-craste/": {
+  "name": "Ferme \"EARL de la Craste\"",
+  "hash": "4530b3b22f31",
+  "category": "Fruit & vegetables",
+  "products": [
+   "garlic",
+   "pulses",
+   "foie gras",
+   "duck confit"
+  ],
+  "speciality": "Ail blanc de Lomagne IGP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-den-meric/": {
+  "name": "Ferme d'En Méric",
+  "hash": "9533b69c7c56",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck confit",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-peyret/": {
+  "name": "Ferme de Peyret",
+  "hash": "bb33d2ab3300",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-earl-du-bourg/": {
+  "name": "Ferme \"EARL du Bourg\"",
+  "hash": "0bb0e23e1cd6",
+  "category": "Fruit & vegetables",
+  "products": [
+   "strawberries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-earl-den-suis/": {
+  "name": "Ferme \"EARL d'en Suis\"",
+  "hash": "a8a29728475b",
+  "category": "Fruit & vegetables",
+  "products": [
+   "pulses",
+   "garlic",
+   "hazelnuts"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/conserverie-maison-micouleau/": {
+  "name": "Conserverie \"Maison Micouleau\"",
+  "hash": "e72d2c51f896",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck confit",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/miel-de-joseph-borgnis/": {
+  "name": "Miel de Joseph Borgnis",
+  "hash": "aad256a13ef5",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/jean-christophe-vidal/": {
+  "name": "Jean-Christophe Vidal",
+  "hash": "7d5f767557c4",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "prunes",
+   "fruit juice",
+   "honey",
+   "vegetables",
+   "potatoes",
+   "cereals"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-lasplaces/": {
+  "name": "Ferme de Lasplaces",
+  "hash": "71c4bec7b011",
+  "category": "Fruit & vegetables",
+  "products": [
+   "chasselas grapes",
+   "table grapes",
+   "plums",
+   "apricots",
+   "cherries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-lacontal-lavande-du-quercy/": {
+  "name": "Ferme de Lacontal - Lavande du Quercy",
+  "hash": "95b1ebb3b356",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "lavender"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-les-chevres-de-lacoste/": {
+  "name": "GAEC Les Chèvres de Lacoste",
+  "hash": "3985dc9f35fa",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "yoghurt",
+   "milk"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-verger-demma/": {
+  "name": "Le Verger d’Emma",
+  "hash": "0e268fcb21cf",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "peaches",
+   "pears",
+   "fruit juice",
+   "vinegar"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-du-chemin-de-compostelle/": {
+  "name": "GAEC du Chemin de Compostelle",
+  "hash": "b9a98b6c665d",
+  "category": "Fruit & vegetables",
+  "products": [
+   "melon"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-riviere-de-roquebrune/": {
+  "name": "Ferme Rivière de Roquebrune",
+  "hash": "067ee0ffc718",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck confit",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-riviere/": {
+  "name": "Earl Rivière",
+  "hash": "18615585e65f",
+  "category": "Fruit & vegetables",
+  "products": [
+   "melon",
+   "apricots"
+  ],
+  "speciality": "Melon du Quercy IGP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-roland-den-bakker/": {
+  "name": "Ferme de Roland Den Bakker",
+  "hash": "7c52f2a7c940",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "pulses"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-cadurques/": {
+  "name": "Les Cadurques",
+  "hash": "1e2a58906974",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "duck confit",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-borde-basse/": {
+  "name": "Ferme de Borde Basse",
+  "hash": "dd93b29ceed2",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/maison-delon/": {
+  "name": "Maison Delon",
+  "hash": "f35348db3927",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras",
+   "goose",
+   "chicken"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-laval-haut/": {
+  "name": "Ferme de Laval Haut",
+  "hash": "b34570cffd94",
+  "category": "Farm shop",
+  "products": [
+   "fruit",
+   "chasselas grapes",
+   "berries",
+   "flour",
+   "oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-didier-bouyssieres/": {
+  "name": "Ferme de Didier Bouyssieres",
+  "hash": "f594c4b953c8",
+  "category": "Fruit & vegetables",
+  "products": [
+   "melon"
+  ],
+  "speciality": "Melon du Quercy IGP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/maison-sicard/": {
+  "name": "Maison Sicard",
+  "hash": "1ceaaa3a6edd",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "duck",
+   "eggs",
+   "goose"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-de-la-terre-a-lassiette/": {
+  "name": "Gaec de la Terre à l'Assiette",
+  "hash": "b06773ffeea7",
+  "category": "Farm shop",
+  "products": [
+   "cereals",
+   "jam",
+   "aperitif",
+   "fruit",
+   "vegetables",
+   "chasselas grapes",
+   "melon",
+   "chicken",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-des-ramades/": {
+  "name": "Gaec des Ramades",
+  "hash": "a3bbe30200a8",
+  "category": "Farm shop",
+  "products": [
+   "vegetables",
+   "pulses",
+   "flour",
+   "oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-stephane-busin/": {
+  "name": "Ferme de Stéphane Busin",
+  "hash": "0dc9de5f670d",
+  "category": "Fruit & vegetables",
+  "products": [
+   "cherries",
+   "plums",
+   "apricots",
+   "flour",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/pervillac/": {
+  "name": "Pervillac",
+  "hash": "1ca3d8aff0cc",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-benoit-lasguignes/": {
+  "name": "Ferme de Benoit Lasguignes",
+  "hash": "db0f3a4de5cd",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apricots",
+   "peaches",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-du-lendou/": {
+  "name": "GAEC du Lendou",
+  "hash": "11cceb620c53",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "bread",
+   "flour",
+   "cereals",
+   "fruit",
+   "fruit juice",
+   "pulses"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-paniers-de-la-bruguede/": {
+  "name": "Les paniers de la Bruguede",
+  "hash": "d5b0bf242b0b",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-de-paradou-mme-moles/": {
+  "name": "Earl de Paradou - Mme Moles",
+  "hash": "6611f38f5cd1",
+  "category": "Fruit & vegetables",
+  "products": [
+   "chasselas grapes"
+  ],
+  "speciality": "Chasselas de Moissac AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-samuel-fabiau/": {
+  "name": "Ferme de Samuel Fabiau",
+  "hash": "11006aaa7611",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "pork",
+   "charcuterie",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-bonneval/": {
+  "name": "Ferme de Bonneval",
+  "hash": "3e7047d69d64",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "condiments",
+   "garlic",
+   "oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/rucher-du-haut-castel/": {
+  "name": "Rucher Du Haut Castel",
+  "hash": "7566196c0e25",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey",
+   "confectionery",
+   "biscuits"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-de-larroque/": {
+  "name": "Earl de Larroque",
+  "hash": "a0eb235c3d8d",
+  "category": "Fruit & vegetables",
+  "products": [
+   "asparagus",
+   "plums",
+   "prunes"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/jade-metou/": {
+  "name": "Jade Métou",
+  "hash": "6e6c2f813bbe",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables",
+   "fruit juice",
+   "pulses",
+   "chasselas grapes",
+   "table grapes",
+   "garlic",
+   "onions"
+  ],
+  "speciality": "Chasselas de Moissac AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-pech-des-cedres/": {
+  "name": "Earl Pech des Cèdres",
+  "hash": "bd329bee3264",
+  "category": "Fruit & vegetables",
+  "products": [
+   "chasselas grapes",
+   "table grapes"
+  ],
+  "speciality": "Chasselas de Moissac AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/maison-reversat/": {
+  "name": "Maison Reversat",
+  "hash": "f0cf65b6e925",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "beef",
+   "veal",
+   "duck",
+   "foie gras",
+   "duck confit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-biquettes-de-broucelle/": {
+  "name": "Les Biquettes de Broucelle",
+  "hash": "6ee589faf2c0",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "lamb"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-du-guel/": {
+  "name": "Ferme du Guel",
+  "hash": "3e2aa7d21fc5",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "bread",
+   "flour",
+   "cereals"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-du-chamoy-cecile-maurel/": {
+  "name": "Earl du Chamoy - Cécile Maurel",
+  "hash": "9c7a2e016aaa",
+  "category": "Fruit & vegetables",
+  "products": [
+   "plums",
+   "chasselas grapes",
+   "table grapes",
+   "apples"
+  ],
+  "speciality": "Chasselas de Moissac AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/fromagerie-au-clair-de-la-brune/": {
+  "name": "Fromagerie Au Clair de la Brune",
+  "hash": "7ce6072b601f",
+  "category": "Cheese & dairy",
+  "products": [
+   "milk",
+   "yoghurt",
+   "cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gilbert-ghislaine-et-loic-lavilledieu/": {
+  "name": "Gilbert, Ghislaine et Loïc Lavilledieu",
+  "hash": "350e2a1ec770",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apricots",
+   "chasselas grapes"
+  ],
+  "speciality": "Chasselas de Moissac AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/linstant-fruit/": {
+  "name": "L'Instant Fruit",
+  "hash": "b10833d574ce",
+  "category": "Fruit & vegetables",
+  "products": [
+   "cherries",
+   "plums",
+   "table grapes",
+   "fruit juice",
+   "jam"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-vergers-de-saint-pierre/": {
+  "name": "Les vergers de Saint Pierre",
+  "hash": "711977d329c4",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables",
+   "foie gras"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/bio-des-coteaux/": {
+  "name": "Bio des Coteaux",
+  "hash": "499c3a0d22d1",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables",
+   "aromatic herbs",
+   "fruit preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-fraises-de-christine/": {
+  "name": "Les fraises de Christine",
+  "hash": "0432df7154b4",
+  "category": "Fruit & vegetables",
+  "products": [
+   "strawberries",
+   "vegetables",
+   "fruit",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-villemur/": {
+  "name": "EARL Villemur",
+  "hash": "651c48aa9430",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/rucher-saint-francois/": {
+  "name": "Rucher Saint François",
+  "hash": "9b840d843c18",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/bouzerand-philippe/": {
+  "name": "Bouzerand Philippe",
+  "hash": "82addbac103e",
+  "category": "Fruit & vegetables",
+  "products": [
+   "onions",
+   "potatoes",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/pruneaux-cabos/": {
+  "name": "Pruneaux Cabos",
+  "hash": "01470e6fbc88",
+  "category": "Fruit & vegetables",
+  "products": [
+   "prunes",
+   "spirits",
+   "confectionery"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-du-mas-de-perry/": {
+  "name": "La Ferme du Mas de Perry",
+  "hash": "8334db13ce8f",
+  "category": "Farm shop",
+  "products": [
+   "eggs",
+   "jam",
+   "flour"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-du-causse-haut/": {
+  "name": "La Ferme du Causse Haut",
+  "hash": "3f85c2e004c1",
+  "category": "Fruit & vegetables",
+  "products": [
+   "melon",
+   "peaches",
+   "cherries",
+   "apricots",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/legumes-de-bel-air/": {
+  "name": "Légumes de Bel Air",
+  "hash": "85726a6d83aa",
+  "category": "Fruit & vegetables",
+  "products": [
+   "melon",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-cantepoul/": {
+  "name": "Ferme de Cantepoul",
+  "hash": "d957ef2292d4",
+  "category": "Cheese & dairy",
+  "products": [
+   "ice cream",
+   "sorbet",
+   "pastries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/lonjou-fruits/": {
+  "name": "Lonjou Fruits",
+  "hash": "d04b21d33f3a",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apricots",
+   "cherries",
+   "plums",
+   "table grapes",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-nadalin/": {
+  "name": "EARL Nadalin",
+  "hash": "2c3500c0118e",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "veal",
+   "melon",
+   "apricots"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-vergers-de-moulet/": {
+  "name": "Les Vergers de Moulet",
+  "hash": "004eb18d298c",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "peaches",
+   "apricots",
+   "plums",
+   "melon",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-pecharman-del-boscla/": {
+  "name": "Gaec Pecharman del Boscla",
+  "hash": "4f262644111b",
+  "category": "Fruit & vegetables",
+  "products": [
+   "cherries",
+   "apricots",
+   "peaches",
+   "plums",
+   "table grapes",
+   "figs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/vignoble-kevin-barbet/": {
+  "name": "Vignoble Kévin Barbet",
+  "hash": "8df6cf4cec4a",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Coteaux du Quercy AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-elevage-de-la-forge/": {
+  "name": "Ferme élevage de la Forge",
+  "hash": "93db1b19cf03",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "lamb"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-de-capelo/": {
+  "name": "La Ferme de Capelo",
+  "hash": "d66f2e7d58d0",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "poultry",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-jardins-dernestine/": {
+  "name": "Les jardins d'Ernestine",
+  "hash": "ca21f9de6bdc",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/saint-amans-gin/": {
+  "name": "Saint Amans Gin",
+  "hash": "1cd683247d37",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "spirits"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/chez-joelle/": {
+  "name": "Chez Joëlle",
+  "hash": "93ea12f8465e",
+  "category": "Fruit & vegetables",
+  "products": [
+   "asparagus",
+   "strawberries",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-la-souleille/": {
+  "name": "Ferme de la Souleille",
+  "hash": "bd03308915e4",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras",
+   "lamb"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-laffitte/": {
+  "name": "Domaine de Laffitte",
+  "hash": "554228297c53",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit juice",
+   "vinegar"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-de-loubejac/": {
+  "name": "La Ferme de Loubéjac",
+  "hash": "7067f392044f",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "guinea fowl"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-cave-des-vignerons-du-quercy/": {
+  "name": "La Cave des Vignerons du Quercy",
+  "hash": "30850be9bc1e",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Coteaux du Quercy AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/sarl-ferme-de-calvignac/": {
+  "name": "SARL Ferme de Calvignac",
+  "hash": "ba3457b3948a",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "pork",
+   "charcuterie"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/pascale-cournede/": {
+  "name": "Pascale Cournède",
+  "hash": "a71471a346be",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "eggs",
+   "flour"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-du-vieux-hameau/": {
+  "name": "La Ferme du Vieux Hameau",
+  "hash": "9c1d8bd632f6",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "guinea fowl",
+   "duck"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-du-gabachou/": {
+  "name": "Domaine du Gabachou",
+  "hash": "a5eb49b3cfa6",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Coteaux du Quercy AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-de-la-maurinie/": {
+  "name": "Gaec de la Maurinie",
+  "hash": "fa46712ca871",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "bread",
+   "flour",
+   "pulses"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-legumes-de-chateau-vieux/": {
+  "name": "Les légumes de Château Vieux",
+  "hash": "c7390ab73e8f",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "melon"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-volailles-de-molieres/": {
+  "name": "Les Volailles de Molières",
+  "hash": "915fb15dba28",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "guinea fowl",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-guillau/": {
+  "name": "Domaine de Guillau",
+  "hash": "a9536fd326c3",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "prunes",
+   "cereals"
+  ],
+  "speciality": "Coteaux du Quercy AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-thermes/": {
+  "name": "Domaine de Thermes",
+  "hash": "49f366285137",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Brulhois AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/miellerie-necty/": {
+  "name": "Miellerie Necty",
+  "hash": "0c0015c76fb2",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey",
+   "confectionery",
+   "dried fruit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/jardinerie-pepiniere-les-4-saisons-du-jardin/": {
+  "name": "Jardinerie - pépinière Les 4 saisons du jardin",
+  "hash": "5ea18b3bbfbc",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/clos-de-ladrex/": {
+  "name": "Clos de Ladrex",
+  "hash": "a7efa8d4ef40",
+  "category": "Fruit & vegetables",
+  "products": [
+   "chasselas grapes",
+   "jam",
+   "confectionery",
+   "aperitif"
+  ],
+  "speciality": "Chasselas de Moissac AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-cave-des-vignerons-du-brulhois/": {
+  "name": "La cave des Vignerons du Brulhois",
+  "hash": "d27faf3211a9",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Brulhois AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-guyraudelle/": {
+  "name": "Ferme de Guyraudelle",
+  "hash": "a53a3f48ccda",
+  "category": "Fruit & vegetables",
+  "products": [
+   "chasselas grapes",
+   "table grapes",
+   "cherries",
+   "apricots",
+   "plums"
+  ],
+  "speciality": "Chasselas de Moissac AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-maraudeur/": {
+  "name": "Le Maraudeur",
+  "hash": "7a6eac276700",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "poultry"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-mas-de-monille/": {
+  "name": "Le Mas de Monille",
+  "hash": "5491dd371128",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "pork",
+   "charcuterie",
+   "chicken"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-du-gazania-vente-de-fleurs-et-vin/": {
+  "name": "Gaec du Gazania : Vente de fleurs et vin",
+  "hash": "ee9a3d8959a9",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "grape juice",
+   "fruit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-massougne/": {
+  "name": "Domaine de Massougné",
+  "hash": "7871576184b4",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "sweet wine",
+   "grape juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-lacassagne/": {
+  "name": "Ferme de Lacassagne",
+  "hash": "ddc14746f82d",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "guinea fowl",
+   "lamb",
+   "pork",
+   "charcuterie"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/lou-ranquet-ferme-lafrancaise/": {
+  "name": "Lou Ranquet - Ferme Lafrançaise",
+  "hash": "a93c219d2366",
+  "category": "Fruit & vegetables",
+  "products": [
+   "table grapes",
+   "plums",
+   "apricots",
+   "melon",
+   "apples",
+   "fruit juice",
+   "veal",
+   "lamb",
+   "beef"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-borde-blanche/": {
+  "name": "Ferme de Borde Blanche",
+  "hash": "93f914b5c3e0",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "beef"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-ferme-du-mourie/": {
+  "name": "GAEC Ferme du Mourié",
+  "hash": "4440ce89af1d",
+  "category": "Cheese & dairy",
+  "products": [
+   "sheep cheese",
+   "yoghurt",
+   "cream desserts",
+   "pork"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/au-chalet/": {
+  "name": "Au Chalet",
+  "hash": "7dc44b4abc14",
+  "category": "Farm shop",
+  "products": [
+   "fruit",
+   "vegetables",
+   "charcuterie",
+   "cheese",
+   "yoghurt",
+   "bread"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-la-guillote/": {
+  "name": "Ferme de la Guillote",
+  "hash": "393327f92c81",
+  "category": "Fruit & vegetables",
+  "products": [
+   "plums",
+   "apples",
+   "chasselas grapes",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/chateau-bouissel/": {
+  "name": "Château Bouissel",
+  "hash": "98f60ffc11da",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Fronton AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/maison-raspide/": {
+  "name": "Maison Raspide",
+  "hash": "cbf985decb41",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras",
+   "duck confit",
+   "meat preserves",
+   "poultry"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-cave-du-berger/": {
+  "name": "La cave du Berger",
+  "hash": "0536c8c8537c",
+  "category": "Cheese & dairy",
+  "products": [
+   "sheep cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/chateau-coutinel-vignobles-arbeau/": {
+  "name": "Château Coutinel Vignobles Arbeau",
+  "hash": "a6e0c2247bec",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "spirits"
+  ],
+  "speciality": "Fronton AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/chateau-saint-louis/": {
+  "name": "Château Saint-Louis",
+  "hash": "32d78e58d81c",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "sparkling wine"
+  ],
+  "speciality": "Fronton AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/chateau-fayet/": {
+  "name": "Château Fayet",
+  "hash": "df9629afd079",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "sweet wine",
+   "fruit juice",
+   "cherries",
+   "peaches",
+   "table grapes"
+  ],
+  "speciality": "Fronton AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-et-atelier-de-la-tucayne/": {
+  "name": "Domaine et Atelier de la Tucayne",
+  "hash": "450d6cae0a69",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "grape juice",
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/chateau-boujac/": {
+  "name": "Château Boujac",
+  "hash": "7ab80c2aa915",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Fronton AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/chateau-viguerie-de-beulaygue/": {
+  "name": "Château Viguerie de Beulaygue",
+  "hash": "199d3c416be5",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "sweet wine"
+  ],
+  "speciality": "Fronton AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/chateau-de-belaygues/": {
+  "name": "Château de Belaygues",
+  "hash": "9eaca0ba75b7",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Fronton AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-des-merlis-raujol-freres-gaec/": {
+  "name": "Ferme des Merlis - Raujol frères GAEC",
+  "hash": "84497bb91020",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "pears",
+   "plums",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-fruitiere-les-rives-de-laveyron/": {
+  "name": "Ferme Fruitière Les Rives de l'Aveyron",
+  "hash": "002bf9e26cf7",
+  "category": "Fruit & vegetables",
+  "products": [
+   "pears",
+   "apples",
+   "fruit juice",
+   "liqueur"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-las-planes/": {
+  "name": "Ferme de Las Planes",
+  "hash": "aa0b7b6df7d1",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "guinea fowl",
+   "duck",
+   "foie gras",
+   "veal"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-maillac/": {
+  "name": "Domaine de Maillac",
+  "hash": "bb39a40d2033",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Coteaux du Quercy AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-rastelat/": {
+  "name": "Domaine de Rastelat",
+  "hash": "941750009140",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Coteaux du Quercy AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-vergers-de-celine/": {
+  "name": "Les Vergers de Céline",
+  "hash": "5c3d479fb32d",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "plums",
+   "peaches",
+   "cherries",
+   "figs",
+   "fruit juice",
+   "jam"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-jardins-de-tutal/": {
+  "name": "Les jardins de Tutal",
+  "hash": "a2c082b2d881",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "oil",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-malbrel/": {
+  "name": "GAEC Malbrel",
+  "hash": "a816c8901a44",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-montels/": {
+  "name": "Domaine de Montels",
+  "hash": "37b9c08a5c8e",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "grape juice"
+  ],
+  "speciality": "Coteaux et Terrasses de Montauban IGP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-lembucaire/": {
+  "name": "Ferme de l'Embucaïre",
+  "hash": "20a4a40a47fd",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "duck confit",
+   "chestnuts",
+   "fruit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-petit-maraicher-bio/": {
+  "name": "Le Petit Maraîcher Bio",
+  "hash": "0bdac35454fe",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables",
+   "seedlings",
+   "beer",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-antocyame/": {
+  "name": "Domaine Antocyâme",
+  "hash": "ab4df9734dd6",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-revel/": {
+  "name": "Domaine de Revel",
+  "hash": "1746339d29ec",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Coteaux du Quercy AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-de-pechevy/": {
+  "name": "La ferme de Pechevy",
+  "hash": "8682f90fe914",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-berteille/": {
+  "name": "Ferme de Berteillé",
+  "hash": "edaaa11a9468",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "fruit juice",
+   "jam",
+   "fruit preserves",
+   "lamb"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-tissedre/": {
+  "name": "Earl Tissedre",
+  "hash": "af5658e6c15f",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "guinea fowl",
+   "duck"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/boutique-du-musee-du-miel/": {
+  "name": "Boutique du musée du Miel",
+  "hash": "b448cad93e43",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey",
+   "confectionery",
+   "biscuits"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-rucher-de-lauriol/": {
+  "name": "Le Rucher de Lauriol",
+  "hash": "bd6545d68422",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey",
+   "bee products",
+   "vinegar",
+   "biscuits"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-labastidum/": {
+  "name": "Domaine Labastidum",
+  "hash": "460313ba2ef3",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Fronton AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-du-madu/": {
+  "name": "Ferme du madu",
+  "hash": "33132c752798",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "seedlings",
+   "aromatic herbs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-grange-aux-legumes/": {
+  "name": "La grange aux légumes",
+  "hash": "096d37f1805f",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "potatoes",
+   "onions"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-jardins-de-la-lupte/": {
+  "name": "Les jardins de la Lupte",
+  "hash": "8b6627921c89",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables",
+   "seedlings"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/pierre-masserey-milhfruits/": {
+  "name": "Pierre Masserey MILHFRUITS",
+  "hash": "65798d58b71b",
+  "category": "Fruit & vegetables",
+  "products": [
+   "cherries",
+   "peaches"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-chevre-de-mathilde/": {
+  "name": "La Chèvre de Mathilde",
+  "hash": "257007cf8feb",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "yoghurt"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-pain-rustique/": {
+  "name": "Le pain rustique",
+  "hash": "d193db68b35e",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "bread",
+   "flour"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/societe-meuniere-de-montricoux/": {
+  "name": "Société Meunière de Montricoux",
+  "hash": "d10310ad565a",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "flour"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/inspiru/": {
+  "name": "In'Spiru",
+  "hash": "8413c2548072",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "spirulina"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-de-fontanie/": {
+  "name": "EARL de Fontanié",
+  "hash": "c774a8fed1ff",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-jardin-de-pauline/": {
+  "name": "Le Jardin de Pauline",
+  "hash": "0aae267bca92",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/cremes-adiou-et-zaza-bitter/": {
+  "name": "Crèmes Adiou et Zaza Bitter",
+  "hash": "d72a28f7d7ec",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "liqueur"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/o-ble-dici/": {
+  "name": "Ô blé d'ici",
+  "hash": "9b0b604390a6",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "bread",
+   "flour",
+   "dried pasta"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-rucher-lafittois/": {
+  "name": "Le Rucher Lafittois",
+  "hash": "91e2c54d8063",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey",
+   "biscuits"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/bararuches/": {
+  "name": "Bararuches",
+  "hash": "c2adccf9d7ad",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-baret/": {
+  "name": "Ferme Baret",
+  "hash": "ff726e2a68e8",
+  "category": "Farm shop",
+  "products": [
+   "cheese",
+   "bread",
+   "plums",
+   "table grapes",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-de-sigoulene/": {
+  "name": "La Ferme de Sigoulène",
+  "hash": "2ecf52ca060a",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "melon",
+   "kiwis",
+   "pastries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-giacometto-fruits-et-legumes/": {
+  "name": "Earl Giacometto Fruits et légumes",
+  "hash": "19a606c00426",
+  "category": "Fruit & vegetables",
+  "products": [
+   "strawberries",
+   "plums",
+   "vegetables",
+   "melon",
+   "aromatic herbs",
+   "cereals"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/brasserie-escumosa/": {
+  "name": "Brasserie Escumosa",
+  "hash": "9bb0d16dd9e0",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/label-ferme/": {
+  "name": "Label ferme",
+  "hash": "5bdf659d5ec1",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "strawberries",
+   "peaches",
+   "melon",
+   "honey",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-de-marcelino/": {
+  "name": "La Ferme de Marcelino",
+  "hash": "acf0632219f4",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-la-felicita/": {
+  "name": "Ferme de la Felicita",
+  "hash": "f0d0a4d492f8",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey",
+   "mead",
+   "confectionery",
+   "biscuits",
+   "fruit",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-fromail-rie-de-lomagne/": {
+  "name": "La From'ail-rie de Lomagne",
+  "hash": "f5156c829a6c",
+  "category": "Cheese & dairy",
+  "products": [
+   "cheese",
+   "butter",
+   "charcuterie"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/herba-robert/": {
+  "name": "Herba Robert",
+  "hash": "a28960e0f15e",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "aromatic herbs",
+   "syrup",
+   "condiments",
+   "herbal tea"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-des-ganapes/": {
+  "name": "Domaine des Ganapes",
+  "hash": "31f6dc6f2acd",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "fruit",
+   "vegetables",
+   "jam",
+   "fruit juice",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-chevrerie-de-biadet/": {
+  "name": "La Chèvrerie de Biadet",
+  "hash": "e7b5ab19f4e4",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-de-moussou/": {
+  "name": "EARL de Moussou",
+  "hash": "0b54d3f901f3",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "pork",
+   "lamb"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-bordevieille/": {
+  "name": "Ferme de Bordevieille",
+  "hash": "6b6d72021b89",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "fruit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/au-segalou/": {
+  "name": "Au segalou",
+  "hash": "942b1d76bbfe",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "fruit",
+   "vegetable preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-bouffe-vent/": {
+  "name": "Ferme de Bouffe Vent",
+  "hash": "855142235e92",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "bread",
+   "flour",
+   "fresh pasta"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/bieres-la-novice/": {
+  "name": "Bières \"La Novice\"",
+  "hash": "ea376ec8faf5",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-sun-microbrasserie/": {
+  "name": "La Sun Microbrasserie",
+  "hash": "498155c2e7f2",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer",
+   "mead"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/conserverie-maison-larroque/": {
+  "name": "Conserverie Maison Larroque",
+  "hash": "13c613208439",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "charcuterie",
+   "meat preserves",
+   "pork"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/iron-brasserie-et-distillerie/": {
+  "name": "Iron Brasserie et Distillerie",
+  "hash": "dd6804a143d1",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer",
+   "spirits",
+   "liqueur"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-jardins-de-cerissac/": {
+  "name": "Les Jardins de Cérissac",
+  "hash": "9816129f3457",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-maison-monceret-boulangerie/": {
+  "name": "La Maison Monceret / Boulangerie",
+  "hash": "a000853ce1f2",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "bread"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/antocyame/": {
+  "name": "AntocyAme",
+  "hash": "c5ba5b5da00c",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "spirits"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/casiers-a-la-ferme-auberge-des-trouilles/": {
+  "name": "Casiers à la Ferme Auberge des Trouilles",
+  "hash": "71e69a4b71c0",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck confit",
+   "charcuterie",
+   "meat preserves",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/justune-gourmandise/": {
+  "name": "Just'une gourmandise",
+  "hash": "97c5438c41c5",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "biscuits"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-epis-de-ritouret/": {
+  "name": "Les épis de Ritouret",
+  "hash": "05a6844075c5",
+  "category": "Fruit & vegetables",
+  "products": [
+   "garlic"
+  ],
+  "speciality": "Ail blanc de Lomagne IGP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-garlin/": {
+  "name": "Domaine de Garlin",
+  "hash": "47dbe594c87b",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "table grapes"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/potager-de-la-musiquette/": {
+  "name": "Potager de la Musiquette",
+  "hash": "c4557298bf1e",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-nature-pour-lamour-du-vivant/": {
+  "name": "La Ferme Nature, pour l'Amour du Vivant",
+  "hash": "c67e29dbb809",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/fernand-menou/": {
+  "name": "Fernand MENOU",
+  "hash": "1857487df728",
+  "category": "Fruit & vegetables",
+  "products": [
+   "garlic",
+   "onions",
+   "shallots"
+  ],
+  "speciality": "Ail blanc de Lomagne IGP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/chateau-labastide-orliac/": {
+  "name": "Château Labastide-Orliac",
+  "hash": "f02cbb7d1e98",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Brulhois AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/apijo/": {
+  "name": "Apijo",
+  "hash": "50c3ac45c0df",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-pautaget/": {
+  "name": "Ferme de Pautaget",
+  "hash": "305d6c3b72d4",
+  "category": "Fruit & vegetables",
+  "products": [
+   "chasselas grapes",
+   "table grapes",
+   "cherries",
+   "apricots",
+   "plums"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/cabanon-lou-cantagrel/": {
+  "name": "Cabanon Lou Cantagrel",
+  "hash": "3e3e7d766952",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-vergers-de-touticaut/": {
+  "name": "Les Vergers de Touticaut",
+  "hash": "80e7f28b7c42",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "pears",
+   "cherries",
+   "plums",
+   "aromatic herbs",
+   "edible flowers",
+   "condiments",
+   "herbal tea"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-soussis/": {
+  "name": "Ferme de Soussis",
+  "hash": "108ac21969c2",
+  "category": "Farm shop",
+  "products": [
+   "oil",
+   "beer",
+   "cereals",
+   "vegetables",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-de-meric/": {
+  "name": "La Ferme de Méric",
+  "hash": "d9141dcf63f2",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "eggs",
+   "poultry"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/fromagerie-gaec-de-vigne-barade/": {
+  "name": "Fromagerie GAEC de Vigne Barade",
+  "hash": "e1e4db2bb302",
+  "category": "Cheese & dairy",
+  "products": [
+   "cheese",
+   "yoghurt",
+   "milk",
+   "butter",
+   "beef",
+   "veal"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-quercy-blonde-teulier-earl/": {
+  "name": "Ferme Quercy Blonde Teulier (EARL)",
+  "hash": "7db6fa1028a6",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "veal",
+   "beef"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/couloussac/": {
+  "name": "Couloussac",
+  "hash": "5d9a004038ee",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "guinea fowl",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-delices-de-nos-vergers/": {
+  "name": "Les Délices de nos Vergers",
+  "hash": "59f6e6d3fe44",
+  "category": "Fruit & vegetables",
+  "products": [
+   "cherries",
+   "apricots",
+   "peaches",
+   "apples"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/fermiers-des-3-rivieres/": {
+  "name": "Fermiers des 3 rivières",
+  "hash": "77214dc3b3b1",
+  "category": "Farm shop",
+  "products": [
+   "vegetables",
+   "meat",
+   "charcuterie",
+   "honey",
+   "fruit juice",
+   "oil",
+   "ice cream",
+   "jam",
+   "pastries",
+   "cheese",
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-fabricdes-pibouls/": {
+  "name": "La fabric'des Pibouls",
+  "hash": "7b2f6d32bb50",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "pork",
+   "charcuterie"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-de-villelongue/": {
+  "name": "La ferme de Villelongue",
+  "hash": "e04d672d1ba3",
+  "category": "Fruit & vegetables",
+  "products": [
+   "strawberries",
+   "vegetables",
+   "potatoes",
+   "melon"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-juncas/": {
+  "name": "Ferme de Juncas",
+  "hash": "d826a0bdf840",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-des-pouffets/": {
+  "name": "Ferme des Pouffets",
+  "hash": "7746b355b8f3",
+  "category": "Fruit & vegetables",
+  "products": [
+   "asparagus",
+   "strawberries",
+   "kiwis",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-sainte-eulalie/": {
+  "name": "GAEC Sainte Eulalie",
+  "hash": "9719ca527cb3",
+  "category": "Fruit & vegetables",
+  "products": [
+   "strawberries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-du-chene-boule/": {
+  "name": "EARL du Chêne Boule",
+  "hash": "b4b65e3979ec",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "fruit juice",
+   "fruit preserves",
+   "prunes"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-lavandes-de-florence/": {
+  "name": "Les lavandes de Florence",
+  "hash": "f063083be0f8",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-la-pendule/": {
+  "name": "Ferme de la pendule",
+  "hash": "3157b429fd04",
+  "category": "Farm shop",
+  "products": [
+   "chicken",
+   "duck",
+   "cereals",
+   "flour",
+   "potatoes",
+   "onions",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-sigal/": {
+  "name": "EARL Sigal",
+  "hash": "c1cd0a6dcaeb",
+  "category": "Fruit & vegetables",
+  "products": [
+   "potatoes"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-la-gravette/": {
+  "name": "Ferme de la Gravette",
+  "hash": "cf1564029d87",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "guinea fowl",
+   "duck",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/massip-helene/": {
+  "name": "Massip Hélène",
+  "hash": "5338ebb244b0",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-cabane-des-chamberts/": {
+  "name": "La cabane des Chamberts",
+  "hash": "badad50359a3",
+  "category": "Fruit & vegetables",
+  "products": [
+   "peaches",
+   "apricots",
+   "cherries",
+   "melon",
+   "vegetables",
+   "fruit juice",
+   "jam"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-chevres-damandine/": {
+  "name": "Les chèvres d'Amandine",
+  "hash": "bf3ac09807b8",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-jardins-dodette-82/": {
+  "name": "Les jardins d'Odette 82",
+  "hash": "2eab443c88ee",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-tabory/": {
+  "name": "Domaine de Tabory",
+  "hash": "c314ef48b398",
+  "category": "Farm shop",
+  "products": [
+   "vegetables",
+   "fruit",
+   "cheese",
+   "charcuterie",
+   "honey",
+   "beer",
+   "bread"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/stephane-boinard/": {
+  "name": "Stéphane BOINARD",
+  "hash": "f537c6f2fe7b",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit juice",
+   "cherries",
+   "plums",
+   "table grapes"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-rucher-des-moulins/": {
+  "name": "Le rucher des moulins",
+  "hash": "d157162a7488",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-mathieu-lamouroux/": {
+  "name": "EARL Mathieu Lamouroux",
+  "hash": "097008aa0c45",
+  "category": "Farm shop",
+  "products": [
+   "chicken",
+   "guinea fowl",
+   "honey",
+   "hazelnuts",
+   "oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/lalmendus/": {
+  "name": "L'Almendus",
+  "hash": "e5e70d357c9d",
+  "category": "Fruit & vegetables",
+  "products": [
+   "almonds",
+   "confectionery",
+   "oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-de-bajarre/": {
+  "name": "La ferme de Bajarre",
+  "hash": "378a917e2a18",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras",
+   "chicken"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/drive-de-nos-fermes-point-de-retrait-st-antonin-n-v/": {
+  "name": "Drive de nos Fermes - point de retrait St-Antonin-N-V",
+  "hash": "aa10526fe0b1",
+  "category": "Farm shop",
+  "products": [
+   "cheese",
+   "fruit",
+   "vegetables",
+   "meat",
+   "chicken",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/brasserie-belier/": {
+  "name": "Brasserie Belier",
+  "hash": "08aec01d3a9a",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer",
+   "lemonade"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-coeur-de-vache/": {
+  "name": "Ferme cœur de vache",
+  "hash": "b34b9a552eee",
+  "category": "Cheese & dairy",
+  "products": [
+   "cheese",
+   "yoghurt",
+   "ice cream"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-dingouis-geraldine-et-nicolas-ramon/": {
+  "name": "GAEC d'Ingouis, Géraldine et Nicolas Ramon",
+  "hash": "1452c302df2c",
+  "category": "Cheese & dairy",
+  "products": [
+   "milk"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-de-la-haxay/": {
+  "name": "EARL de la Haxay",
+  "hash": "f2572ae8f9b1",
+  "category": "Fruit & vegetables",
+  "products": [
+   "potatoes",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-du-majanet/": {
+  "name": "La ferme du Majanet",
+  "hash": "2d136cc33eb3",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey",
+   "spirulina"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-moulin-de-vignasse/": {
+  "name": "Le Moulin de Vignasse",
+  "hash": "aa6748ad760c",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-de-marie/": {
+  "name": "La ferme de Marie",
+  "hash": "c697808da065",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "eggs",
+   "chicken",
+   "veal"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/brasserie-baltringue/": {
+  "name": "Brasserie Baltringue",
+  "hash": "023ecb39b93d",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/colettine-biscuiterie/": {
+  "name": "Colettine Biscuiterie",
+  "hash": "1eca42ec3f4e",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "biscuits",
+   "pastries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-grandselve/": {
+  "name": "GAEC Grandselve",
+  "hash": "d6177fcbb330",
+  "category": "Fruit & vegetables",
+  "products": [
+   "melon",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/labricot-de-pompignan/": {
+  "name": "L'abricot de Pompignan",
+  "hash": "a59294a7bf77",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apricots",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-ferrero-bassegui/": {
+  "name": "Ferme Ferrero Bassegui",
+  "hash": "e01ab55f0613",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "pork",
+   "beef",
+   "veal"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-des-bretous/": {
+  "name": "Ferme des Bretous",
+  "hash": "278c33f9910c",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "asparagus",
+   "apricots",
+   "fruit juice",
+   "herbal tea",
+   "dried fruit",
+   "honey",
+   "eggs",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-jardin-des-shamans/": {
+  "name": "Le jardin des Shamans",
+  "hash": "34dbec8e9804",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "aromatic herbs",
+   "herbal tea",
+   "jam"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-fruits-de-lautan-bernadou-sebastien/": {
+  "name": "GAEC Fruits de l'autan - Bernadou Sébastien",
+  "hash": "a3c8c2122a31",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "table grapes",
+   "kiwis"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-des-feugasses/": {
+  "name": "La Ferme des Feugasses",
+  "hash": "c78267c7a294",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables",
+   "jam",
+   "syrup",
+   "herbal tea",
+   "lamb"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/lamour-de-la-fraise/": {
+  "name": "L'amour de la fraise",
+  "hash": "96e2105cf353",
+  "category": "Fruit & vegetables",
+  "products": [
+   "strawberries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-recettes-de-bernadette/": {
+  "name": "Les recettes de Bernadette",
+  "hash": "501e8854cb6f",
+  "category": "Fruit & vegetables",
+  "products": [
+   "jam",
+   "plums"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-cabane-microbrasserie/": {
+  "name": "La Cabane - Microbrasserie",
+  "hash": "cf65293f521b",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/joanne-dans-le-vin/": {
+  "name": "Joanne Dans Le Vin",
+  "hash": "896b9514c483",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/lacave-so/": {
+  "name": "LaCave.so",
+  "hash": "b81a01484a68",
+  "category": "Wine",
+  "products": [
+   "wine",
+   "beer",
+   "spirits"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/safran-de-penne/": {
+  "name": "Safran de Penne",
+  "hash": "26e0a3186f44",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "saffron",
+   "jam"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-descazeaux/": {
+  "name": "GAEC Descazeaux",
+  "hash": "f1327d7945af",
+  "category": "Fruit & vegetables",
+  "products": [
+   "walnuts",
+   "hazelnuts"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/costes-fruits-et-legumes/": {
+  "name": "Costes Fruits et Légumes",
+  "hash": "ef8acfa6bd1e",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-thomajou/": {
+  "name": "Ferme de Thomajou",
+  "hash": "de6093dc446a",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "cherries",
+   "plums",
+   "fruit juice",
+   "beef"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/arnaud-de-pomyers/": {
+  "name": "Arnaud de Pomyers",
+  "hash": "d7b78e4c05a5",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-miel-des-butineuses/": {
+  "name": "Le miel des butineuses",
+  "hash": "a68474c88909",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey",
+   "biscuits"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/laurence-et-dominique-malzac/": {
+  "name": "Laurence et Dominique Malzac",
+  "hash": "1cccfef37a48",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/cave-cooperative/": {
+  "name": "Cave Coopérative",
+  "hash": "569d94f5ca28",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Saint-Sardos AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-de-lauzeral/": {
+  "name": "La ferme de Lauzeral",
+  "hash": "db5d509d45b9",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-bio-duo/": {
+  "name": "La Ferme Bio Duo",
+  "hash": "0222ba909d1d",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit juice",
+   "jam",
+   "lamb",
+   "pork",
+   "vegetables",
+   "plums",
+   "peaches",
+   "figs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-chiabo/": {
+  "name": "GAEC Chiabo",
+  "hash": "579f05d5ed92",
+  "category": "Fruit & vegetables",
+  "products": [
+   "garlic",
+   "onions",
+   "shallots",
+   "hazelnuts"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-roger/": {
+  "name": "Ferme Roger",
+  "hash": "416f6feb8282",
+  "category": "Fruit & vegetables",
+  "products": [
+   "asparagus",
+   "hazelnuts",
+   "shallots",
+   "garlic"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-la-mencenque/": {
+  "name": "Ferme de la Mencenque",
+  "hash": "dcb79bf3d45a",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "pears",
+   "peaches"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-taillefer/": {
+  "name": "Domaine de Taillefer",
+  "hash": "9e68d4e17116",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/legumes-comme-chez-mon-pepe/": {
+  "name": "Légumes comme chez mon pépé",
+  "hash": "b16731168e6d",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-les-juillias/": {
+  "name": "EARL Les Juillias",
+  "hash": "349f4d151bbc",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-jardins-simon/": {
+  "name": "Les jardins Simon",
+  "hash": "0ffffcad9931",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "garlic",
+   "hazelnuts",
+   "potatoes"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-grimal/": {
+  "name": "Ferme Grimal",
+  "hash": "dd883d685941",
+  "category": "Cheese & dairy",
+  "products": [
+   "yoghurt",
+   "onions",
+   "asparagus"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-vergers-du-val-de-garonne/": {
+  "name": "Les Vergers du Val de Garonne",
+  "hash": "ffc7c5d9535d",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "kiwis",
+   "cherries",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/franck-cahors/": {
+  "name": "Franck Cahors",
+  "hash": "d9e5d090248c",
+  "category": "Fruit & vegetables",
+  "products": [
+   "garlic",
+   "shallots",
+   "onions",
+   "vegetables",
+   "table grapes"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/grain-de-mie-pains-au-levain-et-gourmandises/": {
+  "name": "Grain de Mie - Pains au levain et gourmandises",
+  "hash": "903e6c20ebea",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "bread",
+   "pastries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-brasserie-la-belle-orge/": {
+  "name": "Ferme brasserie la belle Orge",
+  "hash": "6fae8bb7dfe0",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer",
+   "cereals",
+   "pulses"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-earl-des-aygots/": {
+  "name": "Ferme \"EARL des Aygots\"",
+  "hash": "92994a2cab83",
+  "category": "Fruit & vegetables",
+  "products": [
+   "hazelnuts",
+   "oil",
+   "confectionery"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-du-carrelot/": {
+  "name": "EARL du Carrelot",
+  "hash": "45d974aae514",
+  "category": "Fruit & vegetables",
+  "products": [
+   "cherries",
+   "apricots",
+   "apples",
+   "pears",
+   "fruit juice",
+   "prunes"
+  ],
+  "speciality": "Pruneau d'Agen IGP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/benoit-bichet/": {
+  "name": "Benoît BICHET",
+  "hash": "92e1d998240c",
+  "category": "Fruit & vegetables",
+  "products": [
+   "chasselas grapes",
+   "table grapes",
+   "apricots",
+   "peaches"
+  ],
+  "speciality": "Chasselas de Moissac AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-volailles-de-mathis/": {
+  "name": "Les Volailles de Mathis",
+  "hash": "18f435bd2bf4",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "duck",
+   "foie gras"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/allegrini-yannick/": {
+  "name": "Allegrini Yannick",
+  "hash": "5e102adf42a9",
+  "category": "Fruit & vegetables",
+  "products": [
+   "garlic"
+  ],
+  "speciality": "Ail blanc de Lomagne IGP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-lou-ferradou/": {
+  "name": "Ferme \"Lou Ferradou\"",
+  "hash": "035902108aa6",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "guinea fowl",
+   "turkey",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/au-fil-du-fruit/": {
+  "name": "Au fil du fruit",
+  "hash": "da0b3da2e7b6",
+  "category": "Fruit & vegetables",
+  "products": [
+   "jam"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-ailes-du-quercy/": {
+  "name": "Les Ailes du Quercy",
+  "hash": "6d9c780210a3",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-famille-riviere/": {
+  "name": "Ferme famille Rivière",
+  "hash": "9909f25fe89b",
+  "category": "Fruit & vegetables",
+  "products": [
+   "chasselas grapes",
+   "table grapes",
+   "cherries",
+   "plums"
+  ],
+  "speciality": "Chasselas de Moissac AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-de-rebely/": {
+  "name": "La ferme de Rebely",
+  "hash": "965bb985f347",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "beef",
+   "veal",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/savons-du-sud-ouest/": {
+  "name": "Savons du Sud-Ouest",
+  "hash": "4815b9ec3a8f",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-de-maryce/": {
+  "name": "Gaec de MaryCé",
+  "hash": "4e6aa0f6d83d",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apricots",
+   "plums",
+   "prunes",
+   "kiwis",
+   "hazelnuts",
+   "walnuts",
+   "eggs",
+   "fruit juice",
+   "spirits"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/melons-de-peyre/": {
+  "name": "Melons de Peyre",
+  "hash": "c9bc2624ed9b",
+  "category": "Fruit & vegetables",
+  "products": [
+   "melon"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-chantal-clavel/": {
+  "name": "Ferme de Chantal Clavel",
+  "hash": "fa244db0e989",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "strawberries",
+   "apples",
+   "table grapes"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-cazalous/": {
+  "name": "Earl Cazalous",
+  "hash": "0341a16db8b4",
+  "category": "Fruit & vegetables",
+  "products": [
+   "potatoes",
+   "pulses",
+   "cereals"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-kevin-badoc/": {
+  "name": "Ferme de Kévin Badoc",
+  "hash": "106cf84bfe74",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "lamb"
+  ],
+  "speciality": "Agneau fermier du Quercy IGP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-parry/": {
+  "name": "Ferme de Parry",
+  "hash": "3d31f6055cba",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apples",
+   "kiwis",
+   "fruit juice",
+   "eggs",
+   "duck"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/fraises-de-larroque/": {
+  "name": "Fraises de Larroque",
+  "hash": "587d35daa555",
+  "category": "Fruit & vegetables",
+  "products": [
+   "strawberries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/laprunelle/": {
+  "name": "Laprunelle",
+  "hash": "4f92593634a2",
+  "category": "Fruit & vegetables",
+  "products": [
+   "plums",
+   "kiwis"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/sarl-laflorentie-fruits/": {
+  "name": "SARL Laflorentie fruits",
+  "hash": "6aaf3a03dd25",
+  "category": "Fruit & vegetables",
+  "products": [
+   "apricots",
+   "plums",
+   "table grapes",
+   "grape juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-jardins-de-13-vents/": {
+  "name": "Les Jardins de 13 vents",
+  "hash": "fd1c2e9e53c4",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "berries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/earl-la-chevrerie-de-saint-jean/": {
+  "name": "EARL La Chèvrerie de Saint-Jean",
+  "hash": "220e07e377d4",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/saveurs-et-coccinelles/": {
+  "name": "Saveurs et Coccinelles",
+  "hash": "b5ca8deb1b61",
+  "category": "Fruit & vegetables",
+  "products": [
+   "strawberries",
+   "cherries",
+   "apples",
+   "table grapes",
+   "plums",
+   "fruit juice",
+   "vinegar"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/rucher-du-colombie/": {
+  "name": "Rucher du Colombié",
+  "hash": "d694e248cf86",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/gaec-de-st-jean/": {
+  "name": "GAEC de St-Jean",
+  "hash": "1e5119d0a33d",
+  "category": "Fruit & vegetables",
+  "products": [
+   "peaches",
+   "plums"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/au-maleville/": {
+  "name": "Au Maleville",
+  "hash": "330af8626de7",
+  "category": "Fruit & vegetables",
+  "products": [
+   "grape juice",
+   "fruit juice",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/abracadabrasserie/": {
+  "name": "Abracada'Brasserie",
+  "hash": "872130f3fe4d",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/le-domaine-de-montels/": {
+  "name": "Le Domaine de Montels",
+  "hash": "4c16d5ebe185",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Coteaux et Terrasses de Montauban IGP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/loree-des-sens/": {
+  "name": "L'Orée des Sens",
+  "hash": "d6daff3d4501",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/brasserie-barbarossa/": {
+  "name": "Brasserie Barbarossa",
+  "hash": "1a4f5b9ab7c2",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/chateau-baudare/": {
+  "name": "Château Baudare",
+  "hash": "61df94dd2218",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Fronton AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/chateau-du-clau/": {
+  "name": "Château du Clau",
+  "hash": "b153e42279a4",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/brasserie-hopduk/": {
+  "name": "Brasserie HopDuk",
+  "hash": "4e6a988609ed",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/quercy-des-iles/": {
+  "name": "Quercy des Îles",
+  "hash": "d7378a9770f1",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "spirits"
+  ],
+  "speciality": null
+ }
+}
