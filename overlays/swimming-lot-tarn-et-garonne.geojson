@@ -1,0 +1,975 @@
+{
+ "type": "FeatureCollection",
+ "name": "Swimming spots – Lot, Tarn-et-Garonne",
+ "data_as_of": "2026-12-18",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.5995,
+     44.4637
+    ]
+   },
+   "properties": {
+    "name": "Grotte de l’Iffernet",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/grotte-de-liffernet/",
+    "description": "La Grotte de l’Iffernet offre un bain sauvage au cœur de falaises calcaires, accessible par une randonnée le long du Lot. Plongez dans ses eaux limpides pour une expérience inédite.",
+    "department": "Lot",
+    "types": [
+     "Grotte d'eau"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.6786,
+     44.5203
+    ]
+   },
+   "properties": {
+    "name": "Liauzu",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/liauzu/",
+    "description": "Situé à Orniac, le site du Liauzu offre un espace naturel de baignade sur la rivière Célé avec une plage fluviale, un déversoir pittoresque et une cascade en balcon.",
+    "department": "Lot",
+    "types": [
+     "Déversoir / Barrage",
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.6546,
+     44.504
+    ]
+   },
+   "properties": {
+    "name": "Plage du Moulin de Cabrerets",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/plage-du-moulin-de-cabrerets/",
+    "description": "Cette plage fluviale à Cabrerets offre un cadre idéal pour la baignade au pied du déversoir de la rivière Célé. Accès facile, parking attenant et proche de la grotte du Pech Merle.",
+    "department": "Lot",
+    "types": [
+     "Déversoir / Barrage",
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7827,
+     44.4642
+    ]
+   },
+   "properties": {
+    "name": "Calvignac & Larnagol",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/calvignac-larnagol/",
+    "description": "Entre Calvignac et Larnagol, baies boisées en bord de rivière pour une baignade non surveillée. Vue panoramique, plages de galets, ombre naturelle et cadre préservé à découvrir.",
+    "department": "Lot",
+    "types": [
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7567,
+     44.4623
+    ]
+   },
+   "properties": {
+    "name": "La Toulzanie",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/la-toulzanie/",
+    "description": "Spot sauvage au sud de Larnagol au déversoir du Lot. Baignade facile avec vue sur le château de Cénevières. Rive de galets, ombre naturelle, idéal pour détente et pique-nique.",
+    "department": "Lot",
+    "types": [
+     "Déversoir / Barrage",
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.6996,
+     44.4594
+    ]
+   },
+   "properties": {
+    "name": "Pissebouys",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/pissebouys/",
+    "description": "Rive tranquille dotée d’une écluse et d’un ponton d’amarrage, Pissebouys offre une vue sur Crégols. Accès facile via la piste, idéal pour une baignade paisible en pleine nature.",
+    "department": "Lot",
+    "types": [
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.682,
+     44.4704
+    ]
+   },
+   "properties": {
+    "name": "Plage de St-Cirq-Lapopie",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/plage-de-st-cirq-lapopie/",
+    "description": "La plage fluviale de St-Cirq-Lapopie offre un espace aménagé au bord du Lot, avec aire de pique-nique, toilettes et parking à proximité. Idéal pour familles et amateurs de baignade.",
+    "department": "Lot",
+    "types": [
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.6727,
+     44.4668
+    ]
+   },
+   "properties": {
+    "name": "Stade de Saint-Cirq-Lapopie",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/stade-de-saint-cirq-lapopie/",
+    "description": "Ce terrain de football en bord de Lot offre une vue imprenable sur le village perché. Profitez d’une petite cale, d’un restaurant avec jardin et d’une baignade rafraîchissante.",
+    "department": "Lot",
+    "types": [
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.6455,
+     44.4778
+    ]
+   },
+   "properties": {
+    "name": "Chemin de Halage de Bouziès",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/chemin-de-halage-de-bouzies/",
+    "description": "Un sentier creusé dans les falaises de Bouziès, offrant des plongeoirs naturels, un accès à l’eau par des escaliers de pierre et un panorama saisissant sur la rivière Lot.",
+    "department": "Lot",
+    "types": [
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7729,
+     44.5532
+    ]
+   },
+   "properties": {
+    "name": "Marcilhac",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/marcilhac/",
+    "description": "La plage fluviale de Marcilhac-sur-Célé offre un bassin peu profond idéal pour les familles. Aire de pique-nique, jeux, toilettes et buvette à proximité complètent ce lieu convivial.",
+    "department": "Lot",
+    "types": [
+     "Déversoir / Barrage",
+     "Piscine naturelle",
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.9068,
+     44.4969
+    ]
+   },
+   "properties": {
+    "name": "La Treille",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/la-treille/",
+    "description": "Rives calmes et légèrement étagées au-dessus du déversoir, spot familial prisé à Montbrun pour une baignade nature en rivière.",
+    "department": "Lot",
+    "types": [
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.5532,
+     44.485
+    ]
+   },
+   "properties": {
+    "name": "Vers",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/vers/",
+    "description": "Bassins peu profonds et cascades entre deux ponts, eaux cristallines du Vers rejoignant le Lot. Baignade familiale idéale à Saint Géry-Vers avec parking municipal proche et aire de pique-nique.",
+    "department": "Lot",
+    "types": [
+     "Cascade",
+     "Plage fluviale",
+     "Rivière",
+     "Vasque naturelle"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.4429,
+     44.4423
+    ]
+   },
+   "properties": {
+    "name": "Plage de Cahors",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/plage-de-cahors/",
+    "description": "Zone de plage fluviale branchée à Cahors, idéale pour se rafraîchir l’été. Jeux pour enfants, bar convivial et bassin sur la rivière. Accès facile et parking à proximité.",
+    "department": "Lot",
+    "types": [
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.1418,
+     44.4767
+    ]
+   },
+   "properties": {
+    "name": "Les Vignes",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/les-vignes/",
+    "description": "Plage fluviale aménagée sur un méandre paisible de la rivière Lot à Grézels. Espace détente, baignade sécurisée en eaux calmes, idéale pour familles et moments de convivialité.",
+    "department": "Lot",
+    "types": [
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.2222,
+     44.4993
+    ]
+   },
+   "properties": {
+    "name": "Castelfranc",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/castelfranc/",
+    "description": "Située à Castelfranc, cette plage fluviale ombragée offre une cascade pittoresque, un bassin aux eaux cristallines et un cadre naturel préservé. Surveillée l’après-midi en été, idéale pour familles.",
+    "department": "Lot",
+    "types": [
+     "Cascade",
+     "Plage fluviale",
+     "Rivière",
+     "Vasque naturelle"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.3268,
+     44.5488
+    ]
+   },
+   "properties": {
+    "name": "Lac Vert",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/lac-vert/",
+    "description": "Le Lac Vert à Catus offre 7 hectares d’eau claire, une plage de sable, des activités sportives et des espaces pique-nique. Idéal pour familles et pêcheurs en été.",
+    "department": "Lot",
+    "types": [
+     "Lac"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.2953,
+     44.4896
+    ]
+   },
+   "properties": {
+    "name": "Plage de Caïx",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/plage-de-caix/",
+    "description": "Sur un méandre du Lot, la plage de Caïx à Luzech invite à la détente en famille. Sable fin, location de canoës, pédalos, paddle, aire de pique-nique et surveillance l’été.",
+    "department": "Lot",
+    "types": [
+     "Base de loisirs",
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.3623,
+     44.4807
+    ]
+   },
+   "properties": {
+    "name": "Antinéa",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/antinea/",
+    "description": "Antinéa offre une plage fluviale aménagée et un ponton sur la rivière Lot. Profitez du camping, du bar, de la location de canoës et d’une vue panoramique sur le Château de Laroque.",
+    "department": "Lot",
+    "types": [
+     "Base de loisirs",
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.5583,
+     44.4847
+    ]
+   },
+   "properties": {
+    "name": "Béars",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/bears/",
+    "description": "Béars offre un cadre naturel calme pour la baignade à Arcambal. Depuis le pont routier, suivez les berges en face de Vers, puis nagez sous l’écluse de Planiol.",
+    "department": "Lot",
+    "types": [
+     "Déversoir / Barrage"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.719,
+     44.5182
+    ]
+   },
+   "properties": {
+    "name": "Sauliac-sur-Célé",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/sauliac-sur-cele/",
+    "description": "À 800 m en aval du village de Sauliac-sur-Célé et face au Château de Geniez, cette plage fluviale offre une aire de pique-nique, collations et baignade familiale en rivière.",
+    "department": "Lot",
+    "types": [
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.9149,
+     44.4868
+    ]
+   },
+   "properties": {
+    "name": "Saut de la Mounine",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/saut-de-la-mounine/",
+    "description": "Un cirque naturel spectaculaire sur le Lot, falaises boisées, eaux profondes et calmes. Un spot sauvage et authentique pour une baignade libre, à deux pas de Montbrun.",
+    "department": "Lot",
+    "types": [
+     "Gorge",
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.4117,
+     44.834
+    ]
+   },
+   "properties": {
+    "name": "Plan d’Eau Lamothe-Fénelon",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/plan-deau-lamothe-fenelon/",
+    "description": "Le Plan d’Eau de Lamothe-Fénelon est un lac de village idéal pour la baignade. Plage de sable, espaces enherbés, restaurant sur place et aire de pique-nique pour une journée conviviale.",
+    "department": "Lot",
+    "types": [
+     "Lac"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.3764,
+     44.7514
+    ]
+   },
+   "properties": {
+    "name": "Étang Écoute S’Il Pleut",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/etang-ecoute-sil-pleut/",
+    "description": "Situé à 4 km au nord de Gourdon, l’Étang Écoute S’Il Pleut invite à la baignade en eaux bleu clair. Parc aquatique gonflable, plage de sable et activités familiales garantissent des instants ludiques.",
+    "department": "Lot",
+    "types": [
+     "Base de loisirs",
+     "Étang",
+     "Lac"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.524,
+     44.857
+    ]
+   },
+   "properties": {
+    "name": "Falaises de Pinsac",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/falaises-de-pinsac/",
+    "description": "Les Falaises de Pinsac offrent un spectaculaire panorama sur la Dordogne et abritent des grottes fluviales. Accessible depuis Lacave via la D43, ce site sauvage invite à la découverte nature.",
+    "department": "Lot",
+    "types": [
+     "Gorge",
+     "Grotte d'eau"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.5532,
+     44.8466
+    ]
+   },
+   "properties": {
+    "name": "Château de Belcastel",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/chateau-de-belcastel/",
+    "description": "Découvrez ce bassin profond et paisible à Lacave, au confluent de l’Ouysse et de la Dordogne. Aire de pique-nique, grottes à proximité et descente en bouée pour les amateurs de sensations.",
+    "department": "Lot",
+    "types": [
+     "Piscine naturelle",
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.5635,
+     44.8083
+    ]
+   },
+   "properties": {
+    "name": "Moulin de Cougnaguet",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/moulin-de-cougnaguet/",
+    "description": "Au cœur du paysage calcaire près de Rocamadour, ce moulin fortifié offre des bassins naturels sur l’Ouysse. Accès escarpé, sauts en amont et vues sur les mini-gorges.",
+    "department": "Lot",
+    "types": [
+     "Gorge",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.5691,
+     44.7903
+    ]
+   },
+   "properties": {
+    "name": "Gouffre de St-Sauveur",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/gouffre-de-st-sauveur/",
+    "description": "Le Gouffre de St-Sauveur à Calès offre un bassin naturel aux eaux bleu azur, entouré de falaises et d’une forêt isolée. Un site préservé, idéal pour randonneurs et nageurs.",
+    "department": "Lot",
+    "types": [
+     "Gorge",
+     "Grotte d'eau",
+     "Vasque naturelle"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.6129,
+     44.8894
+    ]
+   },
+   "properties": {
+    "name": "Mas du Vieux Chêne",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/mas-du-vieux-chene/",
+    "description": "Découvrez Mas du Vieux Chêne à Montvalent, une halte idéale pour se baigner dans la Dordogne. Aire de pique-nique, plage fluviale, balançoires dans les arbres et cadre verdoyant.",
+    "department": "Lot",
+    "types": [
+     "Ile fluviale",
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.6405,
+     44.9065
+    ]
+   },
+   "properties": {
+    "name": "Copeyre",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/copeyre/",
+    "description": "La plage fluviale de Copeyre, située à Gluges près de Martel, offre un cadre pittoresque face au château. Galets brillants, grottes à explorer et eaux claires raviront les baigneurs.",
+    "department": "Lot",
+    "types": [
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.6223,
+     44.909
+    ]
+   },
+   "properties": {
+    "name": "Plage de Gluges",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/plage-de-gluges/",
+    "description": "La Plage de Gluges à Martel, sur les rives de la Dordogne, séduit par ses galets, ses falaises et ses eaux profondes. Surveillée l’été, elle accueille familles et amateurs.",
+    "department": "Lot",
+    "types": [
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.6919,
+     44.9338
+    ]
+   },
+   "properties": {
+    "name": "Plage de Vayrac",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/plage-de-vayrac/",
+    "description": "La Plage de Vayrac vous accueille sur une étendue herbeuse au bord d’un lac naturel. Accessible toute l’année, elle offre baignade non surveillée, pique-nique et farniente en pleine nature.",
+    "department": "Lot",
+    "types": [
+     "Lac",
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.8955,
+     44.605
+    ]
+   },
+   "properties": {
+    "name": "Moulin de Goudou",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/moulin-de-goudou/",
+    "description": "Une plage fluviale paisible et isolée nichée sous l’ancien moulin de Goudou à Corn. Accès simple via la D41, chemin bien indiqué. Parking en bas, cadre naturel préservé idéal pour se détendre.",
+    "department": "Lot",
+    "types": [
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.839,
+     44.5931
+    ]
+   },
+   "properties": {
+    "name": "Plage d’Espagnac-Sainte-Eulalie",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/plage-despagnac-sainte-eulalie/",
+    "description": "Cette plage fluviale, nichée sous le pont routier d’Espagnac-Sainte-Eulalie, offre un cadre bucolique au bord de la rivière Célé. Idéale pour familles et passionnés de nature, accessible depuis la D211.",
+    "department": "Lot",
+    "types": [
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7326,
+     44.9218
+    ]
+   },
+   "properties": {
+    "name": "La Saule",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/la-saule/",
+    "description": "La Saule, à proximité de Carennac, offre une berge sauvage non aménagée pour nager au cœur de la vallée de la Dordogne. Tables de pique-nique et parking sur place.",
+    "department": "Lot",
+    "types": [
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.8336,
+     44.5745
+    ]
+   },
+   "properties": {
+    "name": "Plage fluviale de Brengues",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/plage-fluviale-de-brengues/",
+    "description": "Cette plage fluviale de Brengues se niche sous un pont, offrant un bassin profond sur un déversoir rocheux. Ouverte à tous, elle garantit une expérience nature à seulement 6 km de Saint-Sulpice.",
+    "department": "Lot",
+    "types": [
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7937,
+     44.5692
+    ]
+   },
+   "properties": {
+    "name": "Saint‐Sulpice",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/saint%e2%80%90sulpice/",
+    "description": "Profitez d’une petite plage fluviale et d’un déversoir aménagé sous le pont de Saint-Sulpice. Accès facile, stationnement proche et calme assuré pour une baignade rafraîchissante en pleine nature.",
+    "department": "Lot",
+    "types": [
+     "Déversoir / Barrage",
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7723,
+     44.5617
+    ]
+   },
+   "properties": {
+    "name": "Émergence du Ressel",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/emergence-du-ressel/",
+    "description": "Un sentier et des marches mènent à une clairière sur la rivière Célé avec une balançoire. Nagez 50 m en amont pour découvrir une impressionnante grotte aquatique sous la surface.",
+    "department": "Lot",
+    "types": [
+     "Grotte d'eau",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.3705,
+     44.0739
+    ]
+   },
+   "properties": {
+    "name": "Plage d’Ardus",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/plage-dardus/",
+    "description": "La plage d’Ardus, située au sud de Lamothe-Capdeville, offre un sable fin au pied d’un imposant déversoir. Baignade surveillée en juillet-août, aire de pique-nique et parking.",
+    "department": "Tarn-et-Garonne",
+    "types": [
+     "Déversoir / Barrage",
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.8127,
+     44.1342
+    ]
+   },
+   "properties": {
+    "name": "Féneyrols",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/feneyrols/",
+    "description": "À Féneyrols, profitez d’une baignade au pied d’une église ancienne, le long de la rivière, et découvrez une source minérale étonnante. Un cadre paisible pour se ressourcer en pleine nature.",
+    "department": "Tarn-et-Garonne",
+    "types": [
+     "Rivière",
+     "Source chaude"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.8684,
+     44.2696
+    ]
+   },
+   "properties": {
+    "name": "Lac de Parisot",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/lac-de-parisot/",
+    "description": "Le lac de Parisot, situé à Parisot, offre une base de loisirs idéale en pleine nature. Baignade surveillée, Aquapark, location de paddles et pédalos, buvette et guinguette estivale.",
+    "department": "Tarn-et-Garonne",
+    "types": [
+     "Base de loisirs",
+     "Lac"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.9718,
+     44.1432
+    ]
+   },
+   "properties": {
+    "name": "St-Martin-Laguépie",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/st-martin-laguepie/",
+    "description": "Un espace de baignade publique sur le Viaur, idéal pour petits et grands. Ponton, structures gonflables en été, eau claire et surveillée, accès gratuit dans un cadre naturel préservé.",
+    "department": "Tarn-et-Garonne",
+    "types": [
+     "Déversoir / Barrage",
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7607,
+     44.1487
+    ]
+   },
+   "properties": {
+    "name": "Saint-Antonin-Noble-Val",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/saint-antonin-noble-val/",
+    "description": "Situé sur la rivière, ce site offre un déversoir amusant, un îlot accessible à la nage, une plage fluviale et une guinguette. Canoës disponibles pour explorer les eaux tranquilles.",
+    "department": "Tarn-et-Garonne",
+    "types": [
+     "Déversoir / Barrage",
+     "Ile fluviale",
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7185,
+     44.1527
+    ]
+   },
+   "properties": {
+    "name": "Cirque De Bône",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/cirque-de-bone/",
+    "description": "Le Cirque De Bône propose une plage fluviale unique sous des falaises impressionnantes. Pont naturel, vasque, cascade et parcours de cordes (07 60 35 53 14) offrent baignade et aventure.",
+    "department": "Tarn-et-Garonne",
+    "types": [
+     "Cascade",
+     "Gorge",
+     "Plage fluviale"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.725,
+     44.1481
+    ]
+   },
+   "properties": {
+    "name": "Manjocarn Café",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/manjocarn-cafe/",
+    "description": "Situé à Saint-Antonin-Noble-Val, le Manjocarn Café offre un rocher géant en rivière pour sauter, grimper et nager, accessible depuis sa terrasse ombragée.",
+    "department": "Tarn-et-Garonne",
+    "types": [
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7072,
+     44.1342
+    ]
+   },
+   "properties": {
+    "name": "Brousses",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/brousses/",
+    "description": "Située à Saint-Antonin-Noble-Val, la plage fluviale de Brousses offre roches, corniches pour sauter et une plage aménagée. Accès via la D115, profitez d’un cadre naturel privilégié pour plonger.",
+    "department": "Tarn-et-Garonne",
+    "types": [
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7219,
+     44.1192
+    ]
+   },
+   "properties": {
+    "name": "Plage Aval Moulin",
+    "overlay": "swimming",
+    "source_url": "https://www.spot-de-baignade.fr/plage-aval-moulin/",
+    "description": "Sur la rivière de Cazals, la Plage Aval Moulin séduira les familles avec son vieux moulin, un déversoir ludique pour descendre en bouée, sans oublier la location de canoës et La Guinguette.",
+    "department": "Tarn-et-Garonne",
+    "types": [
+     "Plage fluviale",
+     "Rivière"
+    ]
+   }
+  }
+ ]
+}

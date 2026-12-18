@@ -5,8 +5,11 @@ Research holiday destinations and what there is to do nearby, as Google Maps ove
 
 ## Layout
 
-- `scrapers/` — one script per source. Python stdlib only, each writes KML to stdout.
-- `overlays/` — generated KML files, one per category + region.
+- `scrapers/` — one script per source. Python stdlib only, each writes a GeoJSON overlay to stdout.
+  `scrapers/overlay.py` holds the shared overlay format and turns a GeoJSON overlay into KML.
+- `overlays/` — generated overlays, one per category + region: `.geojson` (the data, with a
+  `data_as_of` date) and `.kml` (generated from it, for Google My Maps).
+- `tests/` — the overlay-build test, run on saved source pages in `tests/fixtures/`.
 
 ## Using an overlay in Google Maps
 
@@ -19,13 +22,25 @@ Research holiday destinations and what there is to do nearby, as Google Maps ove
 
 | File | Source | Contents |
 |------|--------|----------|
-| `overlays/swimming-lot-tarn-et-garonne.kml` | [spot-de-baignade.fr](https://www.spot-de-baignade.fr/) | 46 swimming spots (Lot 37, Tarn-et-Garonne 9) |
+| `overlays/swimming-lot-tarn-et-garonne.geojson` / `.kml` | [spot-de-baignade.fr](https://www.spot-de-baignade.fr/) | 46 swimming spots (Lot 37, Tarn-et-Garonne 9) |
 
 Regenerate:
 
 ```
-python scrapers/spot_de_baignade.py lot tarn-et-garonne > overlays/swimming-lot-tarn-et-garonne.kml
+python scrapers/spot_de_baignade.py lot tarn-et-garonne > overlays/swimming-lot-tarn-et-garonne.geojson
+python scrapers/overlay.py overlays/swimming-lot-tarn-et-garonne.geojson department > overlays/swimming-lot-tarn-et-garonne.kml
 ```
+
+The second argument of `overlay.py` is the feature property that becomes the KML folder (My Maps layer).
 
 Any department slug from the site works (e.g. `dordogne`, `aveyron`). Spots whose page has
 no valid coordinates are skipped with a warning; fix known source typos in `OVERRIDES`.
+
+## Tests
+
+```
+python tests/test_overlay_build.py
+```
+
+Stdlib only, no network: the build runs on saved source pages (`tests/fixtures/`, a JSON map of URL to
+response body) and the test checks the GeoJSON and KML it produces.
