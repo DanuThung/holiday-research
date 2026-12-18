@@ -1,0 +1,76 @@
+{
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-thermes/": {
+  "hash": "49f366285137",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Brulhois AOP"
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/brasserie-ocale/": {
+  "hash": "7fde0a898ba5",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-pezetis/": {
+  "hash": "0b8188028782",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "duck confit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-la-gariere/": {
+  "hash": "91edb485d1e3",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "pulses",
+   "cereals",
+   "vegetable preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-peyret/": {
+  "hash": "bb33d2ab3300",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-tabory/": {
+  "hash": "c314ef48b398",
+  "category": "Farm shop",
+  "products": [
+   "vegetables",
+   "fruit",
+   "cheese",
+   "charcuterie",
+   "honey",
+   "beer",
+   "bread"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/les-rosiers-de-richard/": {
+  "hash": "855873ff072d",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-tarnetgaronne.fr/producteur/la-chevre-de-mathilde/": {
+  "hash": "000000000000",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "yoghurt"
+  ],
+  "speciality": null
+ }
+}

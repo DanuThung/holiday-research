@@ -31,9 +31,17 @@ def kml(geo, folder):
         for f in items:
             p = f["properties"]
             lng, lat = f["geometry"]["coordinates"]
-            desc = p["description"] + "<br><br>"
+            desc = p["description"].replace("\n", "<br>") + "<br><br>"
             if p.get("types"):
                 desc += f'Type: {", ".join(p["types"])}<br>'
+            if p.get("category"):
+                desc += f'Category: {p["category"]}<br>'
+            if p.get("products"):
+                desc += f'Products: {", ".join(p["products"])}<br>'
+            if p.get("dietary_fit"):
+                desc += f'Dietary fit: {p["dietary_fit"]}<br>'
+            if p.get("speciality"):
+                desc += f'Speciality: {p["speciality"]}<br>'
             desc += f'<a href="{p["source_url"]}">{p["source_url"]}</a>'
             out.append(f'<Placemark><name>{escape(p["name"])}</name>'
                        f"<description><![CDATA[{desc}]]></description>"
