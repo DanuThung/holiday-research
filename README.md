@@ -13,6 +13,10 @@ Research holiday destinations and what there is to do nearby, as Google Maps ove
 
 ## Web map
 
+Live map: <https://danuthung.github.io/holiday-research/> (no login; on a phone, use
+*Add to Home Screen*). GitHub Pages serves the repo root of `main`, so every push to `main`
+updates the live map within a few minutes.
+
 `index.html` is a static Leaflet + OpenStreetMap page that shows every overlay listed in its `OVERLAY_FILES`.
 It fetches the GeoJSON, so serve the repo root instead of opening the file directly:
 
