@@ -73,8 +73,8 @@ layers, leaves them out and lists them on stderr). Ask Claude to classify those,
 Category `unclassified` marks a place Claude looked at whose description names no products; it stays reported.
 Category `excluded` drops a non-food place. Markets get category `Market`; their days, hours and season come from the
 listing's opening times (null, shown as unknown, when it gives none). The Lot lists dated weeks ahead, so a
-weekly market listed for a year or more counts as "all year", and a first or last date that is only the edge of
-that listing window is shown as unknown. Products must come from `PRODUCTS` in `scrapers/gastro.py`;
+market listed for a year or more (weekly or every other week) counts as "all year", and a first or last date
+that is only the edge of that listing window is shown as unknown. Products must come from `PRODUCTS` in `scrapers/gastro.py`;
 dietary fit is derived from them.
 
 ## Tests

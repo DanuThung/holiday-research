@@ -518,7 +518,7 @@
     "overlay": "gastro",
     "source_url": "https://www.tourisme-tarnetgaronne.fr/producteur/jean-christophe-vidal/",
     "description": "Producteur de fruits et légumes, prunes d'Ente (pruneaux), miels, céréales et fibre de chanvre isolation.\n\nVente directe à la ferme sur rendez-vous. Pommes, jus de pommes, miels ( mille-fleurs, forêt, lavandes, acacia, châtaigner, tournesol…) et pruneaux. Oignons, courges, betteraves et pommes de terre. Fibre de chanvre isolation. Sur réservation céréales.",
-    "category": "Fruit & vegetables",
+    "category": "Farm shop",
     "products": [
      "apples",
      "prunes",
@@ -2158,7 +2158,7 @@
     "overlay": "gastro",
     "source_url": "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-de-guillau/",
     "description": "Domaine viticole familial à Montalzat : vins rouges, rosés et blancs, pruneaux d’Agen et céréales. Vente à la propriété et en ligne. Terroir et savoir-faire familial reflétés dans chaque produit. Visites guidées sur réservations. Dégustations gratuites.\n\nLe Domaine de Guillau est un domaine viticole familial situé à Montalzat, au cœur des Coteaux du Quercy. Nous produisons des vins rouges, rosés et blancs, vinifiés sur place, reflétant notre terroir et le savoir-faire transmis de génération en génération. Attachés à la polyculture, nous cultivons également des prunes séchées pour produire des pruneaux d’Agen, ainsi que des céréales, offrant un paysage agricole riche et diversifié. Les produits du domaine sont disponibles à la vente à la propriété et sur notre boutique en ligne. Des visites guidées sont proposées pour découvrir nos vignobles, notre savoir-faire et la richesse de notre terroir.\n\nVins rouges et rosés, nés sur des terroirs argilo-calcaires du Quercy et issus de l'assemblage du cabernet franc associé au côt, au merlot et au tannat.\n\nBienvenue à la ferme, Label Vignobles et Découvertes, HVE",
-    "category": "Wine",
+    "category": "Farm shop",
     "products": [
      "wine",
      "prunes",
@@ -3028,7 +3028,7 @@
     "overlay": "gastro",
     "source_url": "https://www.tourisme-tarnetgaronne.fr/producteur/le-petit-maraicher-bio/",
     "description": "Vente de fruits et légumes de saison certifiés Agriculture Biologique.\n\nVente de plants de saison certifiés Agriculture Biologique. Vous trouverez dans notre boutique de la bière artisanale bio Ratz : blanche, blonde ou ambrée, en 33 ou 75 cl !\n\nCharte \"Produits en Pays Midi-Quercy\". Les producteurs de la charte s'engagent à pratiquer une agriculture respectueuse de l'environnement, des animaux et des consommateurs et à commercialiser une partie de leur production en circuits courts locaux.",
-    "category": "Fruit & vegetables",
+    "category": "Farm shop",
     "products": [
      "fruit",
      "vegetables",
@@ -3664,7 +3664,7 @@
     "overlay": "gastro",
     "source_url": "https://www.tourisme-tarnetgaronne.fr/producteur/label-ferme/",
     "description": "Label Terre c'est une micro-ferme qui promeut une agriculture biologique, saine et locale. Vous y trouverez tous les légumes de vos envies, des fraises, pêches, melons, pastèques. Un peu de miel de fleur et d'acacia et des œufs.\n\nVente à la ferme tous les mardis de 16h à 19h !",
-    "category": "Fruit & vegetables",
+    "category": "Farm shop",
     "products": [
      "vegetables",
      "strawberries",
@@ -3790,7 +3790,7 @@
     "overlay": "gastro",
     "source_url": "https://www.tourisme-tarnetgaronne.fr/producteur/domaine-des-ganapes/",
     "description": "Vins, fruits, légumes, confitures, jus, miel, coffrets…\n\nDans le sud-ouest, au cœur du Quercy, le domaine des Ganapes est un domaine viticole et arboricole indépendant. Créé il y a plus d’un siècle par la famille Seguy, il est maintenant entre les mains de la nouvelle génération. Mélanie et Guillaume élaborent des vins en alliant tradition et modernité ! Vous souhaitez organiser une activité de groupe ? Une visite du chai peut s’effectuer sur rendez-vous ! Retrouvez les aussi sur les marchés locaux : Caussade : Lundi Montauban : Mercredi & Samedi Saint-Antonin-Noble-Val : Dimanche",
-    "category": "Wine",
+    "category": "Farm shop",
     "products": [
      "wine",
      "fruit",
@@ -5276,7 +5276,7 @@
     "overlay": "gastro",
     "source_url": "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-des-bretous/",
     "description": "Pommes résistantes tavelure et conventionnelles, asperges vertes, abricots, jus de fruits, tisanes, pommes déshydratées, miel, œufs fermiers, cucurbitacées et paniers cadeaux.\n\nVente de pommes et jus de pommes, pommes déshydratées, gelées, douceurs, asperges vertes, abricots et légumes d’été direct producteur à la ferme. Horaires de la ferme : mercredi 10h/12h-15h/18h samedi 10h/12h Les autres jours sur rendez-vous !",
-    "category": "Fruit & vegetables",
+    "category": "Farm shop",
     "products": [
      "apples",
      "asparagus",
@@ -5354,7 +5354,7 @@
     "overlay": "gastro",
     "source_url": "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-des-feugasses/",
     "description": "Produits fermiers cultivés et récoltés à la main. Fruits et légumes de saison, confitures, sirops, tisanes. Élevage de brebis et vente d’agneaux plein air.\n\nLa Ferme des Feugasses est une exploitation familiale située à Saint-Sardos, où les produits sont cultivés, récoltés et transformés avec soin. Au fil des saisons, la ferme propose des fruits et légumes frais, ainsi qu'une gamme de produits artisanaux : confitures, sirops, tisanes et autres préparations gourmandes. L'exploitation élève également des brebis en plein air, avec une vente d'agneaux selon la saison. Une adresse authentique pour découvrir des produits fermiers locaux, issus d'une agriculture à taille humaine et respectueuse de la nature",
-    "category": "Fruit & vegetables",
+    "category": "Farm shop",
     "products": [
      "fruit",
      "vegetables",
@@ -6358,7 +6358,7 @@
     "overlay": "gastro",
     "source_url": "https://www.tourisme-tarnetgaronne.fr/producteur/ferme-de-parry/",
     "description": "Accueil à la ferme en saison.\n\nPommes, kiwis, Jus de pommes artisanal et pétillant. Oeufs de la ferme et produits dérivés du canard. Sur place également : repas à la ferme occasionnels pour groupes (anniversaires, repas d’entreprise…).\n\nMerci d'appeler avant de passer.",
-    "category": "Fruit & vegetables",
+    "category": "Farm shop",
     "products": [
      "apples",
      "kiwis",
@@ -12771,7 +12771,7 @@
      "Friday"
     ],
     "hours": "08:00–12:00",
-    "season": "18 December"
+    "season": "unknown – 18 December"
    }
   },
   {
@@ -12796,7 +12796,7 @@
      "Friday"
     ],
     "hours": "08:00–12:00",
-    "season": "18 December – 29 October"
+    "season": "unknown – 29 October"
    }
   },
   {
@@ -13033,7 +13033,7 @@
      "Saturday"
     ],
     "hours": "09:00–12:00",
-    "season": "19 December"
+    "season": "unknown – 19 December"
    }
   },
   {
@@ -13058,7 +13058,7 @@
      "Saturday"
     ],
     "hours": "08:00–13:00",
-    "season": "19 December – 26 December"
+    "season": "unknown – 26 December"
    }
   },
   {
@@ -13083,7 +13083,7 @@
      "Saturday"
     ],
     "hours": "08:00–12:00",
-    "season": "19 December – 26 December"
+    "season": "unknown – 26 December"
    }
   },
   {
@@ -13757,7 +13757,7 @@
      "Tuesday"
     ],
     "hours": "16:30–18:30",
-    "season": "22 December – 29 December"
+    "season": "unknown – 29 December"
    }
   },
   {

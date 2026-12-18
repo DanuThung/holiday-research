@@ -226,7 +226,7 @@ EDGE = datetime.timedelta(days=7)
 
 def lot_markets(get):
     """Market records from the Lot tourism agenda. Its opening periods are dated, within a listing window of about
-    a year from today: a weekly market listed for 364 days or more runs all year; otherwise a first or last date
+    a year from today: a market listed for 364 days or more runs all year; otherwise a first or last date
     within a week of the window's edge says only where the listing stops, so that season bound is unknown."""
     listing = f"{LOT}/agenda/marches/"
     pages = [get(listing)]
@@ -254,15 +254,15 @@ def lot_markets(get):
                     f'{s["startTime"][:5]}–{s["endTime"][:5]}' for s in d["schedules"])
         schedule = {d: ", ".join(sorted(h)) or None for d, h in hours.items()}
         dates = [datetime.date.fromisoformat(p[k]) for p in periods for k in ("_startDate", "_endDate")]
-        spans.append((min(dates, default=None), max(dates, default=None), bool(weekly)))
+        spans.append((min(dates, default=None), max(dates, default=None)))
         records.append(record(url, ld["name"], geo["longitude"], geo["latitude"], "\n\n".join(filter(None, map(
             clean, re.findall(r"<p>(.*?)</p>", re.search(r'<div class="description">(.*?)</div>', page, re.S)[1],
                               re.S)))), market=schedule))
     # ponytail: the window is read off the listing itself (earliest/latest date of any market).
-    window_start = min((s for s, _, _ in spans if s), default=None)
-    window_end = max((e for _, e, _ in spans if e), default=None)
-    for r, (start, end, weekly) in zip(records, spans):
-        if not (weekly and start and end - start >= datetime.timedelta(days=364)):
+    window_start = min((s for s, _ in spans if s), default=None)
+    window_end = max((e for _, e in spans if e), default=None)
+    for r, (start, end) in zip(records, spans):
+        if not (start and end - start >= datetime.timedelta(days=364)):
             start = start if start and start >= window_start + EDGE else None
             end = end if end and end <= window_end - EDGE else None
         r["market"] = market(r["market"], start, end)
