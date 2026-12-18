@@ -24,6 +24,10 @@
   button { font: inherit; background: #fff; border: 2px solid rgba(0,0,0,.2); border-radius: 4px; padding: 6px 10px; cursor: pointer; }
   #locate { position: absolute; z-index: 1000; right: 10px; bottom: 30px; }
   #filters-toggle, #close-panel, #close-details { display: none; }
+  #filters h2 { margin-top: 14px; }
+  .cat-icon span, .swatch { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
+                           border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.4); font-size: 13px; line-height: 1; }
+  .swatch { width: 20px; height: 20px; font-size: 11px; vertical-align: middle; margin-right: 4px; }
 
   /* Phone: full-screen map, panel behind a button, details in a bottom sheet. */
   @media (max-width: 767px) {
@@ -49,13 +53,33 @@
   <button id="close-panel" type="button" aria-label="Close filters">✕</button>
   <h1>Overlays</h1>
   <div id="overlays"></div>
+  <div id="filters"></div>
 </aside>
 <section id="details" aria-live="polite">
   <p class="hint">Tap a marker for details.</p>
 </section>
 <script>
 // Add an overlay here once its GeoJSON exists in overlays/ (static hosting can't list the folder).
-const OVERLAY_FILES = ["overlays/swimming-lot-tarn-et-garonne.geojson"];
+const OVERLAY_FILES = ["overlays/swimming-lot-tarn-et-garonne.geojson", "overlays/gastro-tarn-et-garonne.geojson"];
+
+// Gastro category -> marker colour and icon.
+const CATEGORIES = {
+  "Wine": ["#8e244d", "🍷"],
+  "Beer, cider & spirits": ["#c77700", "🍺"],
+  "Cheese & dairy": ["#d4a600", "🧀"],
+  "Meat, poultry & fish": ["#b03a2e", "🍗"],
+  "Duck & foie gras": ["#5d4037", "🦆"],
+  "Fruit & vegetables": ["#2e7d32", "🍎"],
+  "Truffles, saffron & fine pantry": ["#6a1b9a", "🍯"],
+  "Bread, flour & sweets": ["#8d6e63", "🥖"],
+  "Farm shop": ["#00838f", "🧺"],
+  "Market": ["#1565c0", "🏪"],
+  "unclassified": ["#757575", "?"],
+};
+const FITS = { vegan: "Vegan options", vegetarian: "Vegetarian options", meat_fish: "Meat & fish only",
+               null: "No dietary fit (drinks only)" };
+const hidden = new Set();  // "cat:<category>" and "fit:<dietary fit>" switched off in the filters
+const loaded = [];         // {geo, layer} per overlay
 
 const map = L.map("map").setView([44.4, 1.5], 9);
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -73,7 +97,12 @@ function showDetails(feature) {
   details.innerHTML = `
     <button id="close-details" type="button" aria-label="Close details">✕</button>
     <h2>${esc(p.name)}</h2>
-    <p>${esc(p.description)}</p>
+    ${p.category ? `<p><span class="swatch" style="background:${CATEGORIES[p.category][0]}">${CATEGORIES[p.category][1]}</span>
+      ${esc(p.category)}</p>
+      ${p.products.length ? `<p>Products: ${esc(p.products.join(", "))}</p>` : ""}
+      <p>Dietary fit: ${esc(FITS[p.dietary_fit])}</p>
+      ${p.speciality ? `<p>Speciality: ${esc(p.speciality)}</p>` : ""}` : ""}
+    <p style="white-space: pre-line">${esc(p.description)}</p>
     ${p.types ? `<p>Type: ${esc(p.types.join(", "))}</p>` : ""}
     <a href="${esc(p.source_url)}" target="_blank" rel="noopener">Source page</a>
     <a href="https://www.google.com/maps/search/?api=1&query=${lat},${lng}" target="_blank" rel="noopener">Open in Google Maps</a>`;
@@ -84,8 +113,17 @@ function showDetails(feature) {
 async function loadOverlay(file) {
   const geo = await (await fetch(file)).json();
   const layer = L.geoJSON(geo, {
+    filter: f => !f.properties.category ||
+      !(hidden.has("cat:" + f.properties.category) || hidden.has("fit:" + f.properties.dietary_fit)),
+    pointToLayer: (f, latlng) => {
+      const cat = CATEGORIES[f.properties.category];
+      if (!cat) return L.marker(latlng, { title: f.properties.name });
+      return L.marker(latlng, { title: f.properties.name, alt: f.properties.category, icon: L.divIcon({
+        className: "cat-icon", iconSize: [28, 28], html: `<span style="background:${cat[0]}">${cat[1]}</span>` }) });
+    },
     onEachFeature: (f, marker) => marker.on("click", () => showDetails(f)),
   }).addTo(map);
+  loaded.push({ geo, layer });
   const row = document.createElement("div");
   row.innerHTML = `<label><input type="checkbox" checked> ${esc(geo.name)} (${geo.features.length})</label>
     <div class="as-of">Data as of ${esc(geo.data_as_of)}</div>`;
@@ -94,7 +132,35 @@ async function loadOverlay(file) {
   return layer;
 }
 
+function refilter() {
+  for (const { geo, layer } of loaded) { layer.clearLayers(); layer.addData(geo); }
+}
+
+// Category and dietary-fit checkboxes, for the values present in the loaded overlays.
+function buildFilters() {
+  const gastro = loaded.flatMap(o => o.geo.features).map(f => f.properties).filter(p => p.category);
+  if (!gastro.length) return;
+  const count = (key, value) => gastro.filter(p => String(p[key]) === value).length;
+  const group = (title, key, entries) => {
+    const rows = entries.filter(([value]) => count(key, value)).map(([value, label]) =>
+      `<label><input type="checkbox" checked data-filter="${key === "category" ? "cat" : "fit"}:${esc(value)}">
+       ${label} (${count(key, value)})</label>`).join("");
+    return `<h2>${title}</h2>${rows}`;
+  };
+  const filters = document.getElementById("filters");
+  filters.innerHTML =
+    group("Gastro categories", "category", Object.entries(CATEGORIES).map(([c, [color, icon]]) =>
+      [c, `<span class="swatch" style="background:${color}">${icon}</span>${esc(c)}`])) +
+    group("Dietary fit", "dietary_fit", Object.entries(FITS).map(([v, label]) => [v, esc(label)]));
+  filters.onchange = e => {
+    const key = e.target.dataset.filter;
+    e.target.checked ? hidden.delete(key) : hidden.add(key);
+    refilter();
+  };
+}
+
 Promise.all(OVERLAY_FILES.map(loadOverlay)).then(layers => {
+  buildFilters();
   const bounds = L.featureGroup(layers).getBounds();
   if (bounds.isValid()) map.fitBounds(bounds, { padding: [20, 20] });
 });
