@@ -38,7 +38,7 @@ Then open <http://localhost:8000/>. Add a new overlay's `.geojson` to `OVERLAY_F
 | File | Source | Contents |
 |------|--------|----------|
 | `overlays/swimming-lot-tarn-et-garonne.geojson` / `.kml` | [spot-de-baignade.fr](https://www.spot-de-baignade.fr/) | 46 swimming spots (Lot 37, Tarn-et-Garonne 9) |
-| `overlays/gastro-lot-tarn-et-garonne.geojson` / `.kml` | [Tourisme Occitanie, les producteurs](https://www.tourisme-occitanie.com/loisirs/local-et-gourmand/agritourisme-en-occitanie/les-producteurs/); [Tarn-et-Garonne Tourisme, nos producteurs](https://www.tourisme-tarnetgaronne.fr/deguster/nos-producteurs/) and [nos marchés](https://www.tourisme-tarnetgaronne.fr/deguster/nos-marches/); [Lot Tourisme, marchés](https://www.tourisme-lot.com/agenda/marches/) | PRODUCERS, 92 markets (Lot 62, Tarn-et-Garonne 30), one KML layer per category |
+| `overlays/gastro-lot-tarn-et-garonne.geojson` / `.kml` | [Tourisme Occitanie, les producteurs](https://www.tourisme-occitanie.com/loisirs/local-et-gourmand/agritourisme-en-occitanie/les-producteurs/); [Tarn-et-Garonne Tourisme, nos producteurs](https://www.tourisme-tarnetgaronne.fr/deguster/nos-producteurs/) and [nos marchés](https://www.tourisme-tarnetgaronne.fr/deguster/nos-marches/); [Lot Tourisme, marchés](https://www.tourisme-lot.com/agenda/marches/) | 498 producers (Lot 166, Tarn-et-Garonne 332; 217 Occitanie fiches merged into Tarn-et-Garonne listing entries), 92 markets (Lot 62, Tarn-et-Garonne 30), one KML layer per category |
 
 Regenerate:
 

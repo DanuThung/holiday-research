@@ -4058,5 +4058,2331 @@
   "category": "excluded",
   "products": [],
   "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-fermiers-de-rocamadour-alvignac_TFODEGMID046FS0001E/": {
+  "name": "Les Fermiers de Rocamadour",
+  "hash": "040da2e38d53",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "cheese"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-des-campagnes-rocamadour_TFODEGMID046FS0001M/": {
+  "name": "La Ferme des Campagnes",
+  "hash": "d2336e212008",
+  "category": "Farm shop",
+  "products": [
+   "foie gras",
+   "duck confit",
+   "duck",
+   "wine",
+   "walnuts",
+   "walnut oil",
+   "flour"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/earl-de-laulivier-prudhomat_TFODEGMIP046V505NQN/": {
+  "name": "EARL de Laulivier",
+  "hash": "1ec51ebe427b",
+  "category": "Farm shop",
+  "products": [
+   "spirits",
+   "liqueur",
+   "prunes",
+   "walnuts",
+   "wine"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-barbarou-martel_TFODEGMIP046V50S0JU/": {
+  "name": "Ferme de Barbarou",
+  "hash": "42e74d27b50f",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-laspeyrieres-montcuq_TFODEGMIP046V50SLAR/": {
+  "name": "Ferme de Laspeyrières",
+  "hash": "66da3222bf23",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "yoghurt"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-du-jardin-du-lac-de-lartigue-montdoumerc_TFODEGMIP046V51JLPK/": {
+  "name": "Ferme du Jardin du Lac de Lartigue",
+  "hash": "aebf984af844",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-du-mas-del-bos-cressensac_TFODEGMIP046V520SYJ/": {
+  "name": "Ferme du Mas del Bos",
+  "hash": "3b3ffc4b9a9a",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "lamb"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-rucher-de-pech-larive-bouzies_TFODEGMIP046V500J77/": {
+  "name": "Le Rucher de Pech Larive",
+  "hash": "40d46971bac2",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "berries",
+   "jam",
+   "syrup",
+   "honey",
+   "confectionery"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-verines-freres-belfort-du-quercy_TFODEGMIP046V50QSL5/": {
+  "name": "Gaec Verines Frères",
+  "hash": "dcf538a05d86",
+  "category": "Fruit & vegetables",
+  "products": [
+   "prunes"
+  ],
+  "speciality": "Pruneau d'Agen IGP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-qu-es-aquo-saint-daunes_TFODEGMIP046V50RUDD/": {
+  "name": "Ferme Qu’es aquo",
+  "hash": "17c2b243508b",
+  "category": "Fruit & vegetables",
+  "products": [
+   "plums",
+   "prunes",
+   "chasselas grapes",
+   "berries",
+   "walnuts"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-vanadal-escamps_TFODEGMIP046V51NL0Z/": {
+  "name": "Ferme de Vanadal",
+  "hash": "e32fc524ce17",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "herbal tea",
+   "lemonade",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-clement-borie-saint-cere_TFODEGMIP046V520SYR/": {
+  "name": "Ferme de Clément Borie",
+  "hash": "ed61d55b461e",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "seedlings"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-de-louisotte-betaille_TFODEGMIP046V523QAZ/": {
+  "name": "La Ferme de Louisotte",
+  "hash": "0368e3f6c51b",
+  "category": "Fruit & vegetables",
+  "products": [
+   "chestnuts",
+   "berries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-mas-de-l-essentiel-villeseque_TFODEGMIP046V52D4X0/": {
+  "name": "Le Mas de l’essentiel",
+  "hash": "ac842502d881",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "lavender"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-du-mas-de-thomas-saint-sulpice_TFODEGMIP046V503ZB1/": {
+  "name": "La Ferme du Mas de Thomas",
+  "hash": "f2c683a9e745",
+  "category": "Farm shop",
+  "products": [
+   "goat cheese",
+   "honey",
+   "pastries",
+   "confectionery",
+   "jam",
+   "charcuterie",
+   "walnut oil"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-larcher-labastide-murat_TFODEGMIP046V505M5T/": {
+  "name": "Ferme de Larcher",
+  "hash": "f95261abf034",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras",
+   "beef"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-cache-cache-ferme-du-touron-goujounac_TFODEGMIP046V505NQ5/": {
+  "name": "GAEC Cache-Cache, Ferme du Touron.",
+  "hash": "82c912c9e6bb",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras",
+   "beef"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/pastis-du-quercy-limogne-en-quercy_TFODEGMIP046V505CAP/": {
+  "name": "Pastis du Quercy",
+  "hash": "48f3b454c144",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "pastries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-vergers-de-montcuq-montcuq_TFODEGMIP046V50RQ8O/": {
+  "name": "Les Vergers de Montcuq",
+  "hash": "612df9c4ff6c",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "fruit juice",
+   "jam",
+   "oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-de-latreille-castelnau-montratier_TFODEGMIP046V50RTR2/": {
+  "name": "Gaec de Latreille",
+  "hash": "b620dd2a72d1",
+  "category": "Fruit & vegetables",
+  "products": [
+   "melon",
+   "strawberries",
+   "peaches",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-de-pecanot-varaire_TFODEGMIP046V50TN7E/": {
+  "name": "GAEC de Pécanot",
+  "hash": "ea461d8481a5",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "pork",
+   "beef",
+   "saffron"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/micro-brasserie-ecole-zymotik-cahors_TFODEGMIP046V51D2AX/": {
+  "name": "Micro Brasserie Ecole Zymotik",
+  "hash": "b30509e2cdf8",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-lagarriguette-montlauzun_TFODEGMIP046V51I5DC/": {
+  "name": "Ferme Lagarriguette",
+  "hash": "29c667621d3e",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "lamb"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/jumenterie-du-pech-blanc-galega-theminettes_TFODEGMIP046V51OWKY/": {
+  "name": "Jumenterie du Pech Blanc – GALEGA",
+  "hash": "fcd66ec31675",
+  "category": "Cheese & dairy",
+  "products": [
+   "milk",
+   "ice cream"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/drive-fermier-des-producteurs-du-quercy-blanc-castelnau-montratier_TFODEGMIP046V51TXC0/": {
+  "name": "Drive Fermier des Producteurs du Quercy Blanc",
+  "hash": "e3eb6f9dd75a",
+  "category": "unclassified",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/bergers-des-lavandes-quissac_TFODEGMIP046V51X8SK/": {
+  "name": "Bergers des Lavandes",
+  "hash": "c18629867401",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "lavender",
+   "aromatic herbs",
+   "confectionery",
+   "syrup"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/safran-de-ladignac-durbans_TFODEGMIP046V52D6IJ/": {
+  "name": "Safran de Ladignac",
+  "hash": "6e09f873712c",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "saffron",
+   "syrup",
+   "condiments",
+   "vinegar",
+   "jam"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/conserves-cassan-saint-cere_TFODEGMIP046V50H2XS/": {
+  "name": "Conserves Cassan",
+  "hash": "ef7de5cce3f2",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras",
+   "mushrooms"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-tartayrou-le-bastit_TFODEGMIP046V50V2JZ/": {
+  "name": "Ferme de Tartayrou",
+  "hash": "2ec0737c8151",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "guinea fowl",
+   "lamb"
+  ],
+  "speciality": "Agneau fermier du Quercy IGP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/lait-freres-castelnau-montratier_TFODEGMIP046V51HFBG/": {
+  "name": "Lait Frères",
+  "hash": "617ded700d79",
+  "category": "Cheese & dairy",
+  "products": [
+   "milk",
+   "yoghurt",
+   "cream desserts"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-de-la-rauze-le-bourg_TFODEGMIP046V51MU0P/": {
+  "name": "La Ferme de la Rauze",
+  "hash": "5120603f1c6f",
+  "category": "Farm shop",
+  "products": [
+   "bread",
+   "flour",
+   "pork",
+   "charcuterie",
+   "beef",
+   "veal",
+   "cheese",
+   "oil",
+   "fruit juice",
+   "fruit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/biere-kos-mas-du-verdier-cajarc_TFODEGMIP046V5201S8/": {
+  "name": "Bière KOS – Mas du Verdier",
+  "hash": "74de15ec4a47",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-la-croix-de-fenelon-masclat_TFODEGMIP046V522BFM/": {
+  "name": "Ferme la Croix de Fénelon",
+  "hash": "f95cc20c42d2",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "seedlings",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-des-demois-ailes-strenquels_TFODEGMIP046V522PFH/": {
+  "name": "Gaec des Demois’ailes",
+  "hash": "cd73da49a37f",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "eggs",
+   "lamb"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-les-blanches-du-causse-carlucet_TFODEGMIP046V52OFE5/": {
+  "name": "Ferme « Les blanches du Causse »",
+  "hash": "0b1a91d2537b",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-des-forges-souillac_TFODEGMIP046V5055QM/": {
+  "name": "Ferme des Forges",
+  "hash": "fc40e111abe5",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-lacoste-rocamadour_TFODEGMIP046V508DU8/": {
+  "name": "Ferme Lacoste",
+  "hash": "3ddca7b8e7a4",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-betises-de-gab--lou-glanes_TFODEGMIP046V520SY4/": {
+  "name": "Les Bêtises de Gab & Lou",
+  "hash": "479c0021377f",
+  "category": "Farm shop",
+  "products": [
+   "walnuts",
+   "walnut oil",
+   "honey",
+   "chestnuts",
+   "flour",
+   "wine"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-du-vivant-saint-cernin_TFODEGMIP046V52M8VF/": {
+  "name": "La Ferme du Vivant",
+  "hash": "d6f3b8b7b360",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-roubegeolles-vayrac_TFODEGMIP046V509J5H/": {
+  "name": "Ferme de Roubegeolles",
+  "hash": "3a8a7b9286f4",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-vergers-du-leoure-belfort-du-quercy_TFODEGMIP046V51OXU1/": {
+  "name": "Les Vergers du Léouré",
+  "hash": "0f752126b406",
+  "category": "Fruit & vegetables",
+  "products": [
+   "walnuts",
+   "walnut oil",
+   "apples",
+   "fruit juice",
+   "vinegar"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-graines-de-clayrac-bio_TFODEGMIP046V51ZTEP/": {
+  "name": "Les Graines de Clayrac",
+  "hash": "efc22d235e5c",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "bread",
+   "flour",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-la-borie-d-imbert-rocamadour_TFODEGMIP046V5007TH/": {
+  "name": "Ferme La Borie d’Imbert",
+  "hash": "98c765004457",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "charcuterie",
+   "pork"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-du-mas-de-raounel-vaylats_TFODEGMIP046V50564X/": {
+  "name": "Ferme du Mas de Raounel",
+  "hash": "7369aa0631a8",
+  "category": "unclassified",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-le-garrit-mayrac_TFODEGMIP046V522B9Z/": {
+  "name": "Ferme le Garrit",
+  "hash": "10bb45fc135b",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "seedlings"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-du-stade-souillac_TFODEGMIP046V522BK6/": {
+  "name": "Gaec du Stade",
+  "hash": "241b1d3fbb89",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-aurochs-du-causse-saignes_TFODEGMIP046V522OZS/": {
+  "name": "Les Aurochs du Causse",
+  "hash": "c3df7254d329",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "beef",
+   "charcuterie",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/safran-d-occitanie-montlauzun_TFODEGMIP046V5267IU/": {
+  "name": "Safran d’Occitanie",
+  "hash": "b17dfd8e41dd",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "saffron",
+   "herbal tea",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gerard-alazard-luzech_TFODEGMIP046V529N46/": {
+  "name": "Gérard Alazard",
+  "hash": "378785375b12",
+  "category": "Fruit & vegetables",
+  "products": [
+   "walnuts",
+   "walnut oil"
+  ],
+  "speciality": "Noix du Périgord AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-rybinski-villeseque_TFODEGMIP046V529N4U/": {
+  "name": "Ferme Rybinski",
+  "hash": "6bc6f491a965",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "charcuterie",
+   "meat",
+   "poultry"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-bardouly-le-bourg_TFODEGMIP046V52APVZ/": {
+  "name": "Ferme de Bardouly",
+  "hash": "ed1cc15c4b8e",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "lamb"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-nez-sauvages-lacapelle-cabanac_TFODEGMIP046V52BJEN/": {
+  "name": "Les Nez Sauvages",
+  "hash": "a73b75e4c6d0",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "lavender",
+   "herbal tea",
+   "syrup",
+   "jam",
+   "grape juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-safranerie-du-quercy-laburgade_TFODEGMIP046V504055/": {
+  "name": "La Safranerie du Quercy",
+  "hash": "a15493da3d9e",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "saffron"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-moulin-de-guiral-saint-martin-le-redon_TFODEGMIP046V50GVP6/": {
+  "name": "Le Moulin de Guiral",
+  "hash": "7832e4e7320b",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "fish"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-tandounet-lalbenque_TFODEGMIP046V50J7F6/": {
+  "name": "Ferme de Tandounet",
+  "hash": "71b66ebfde9b",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras",
+   "melon"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/earl-le-moulin-grand-gintrac_TFODEGMIP046V50VT3U/": {
+  "name": "EARL Le Moulin Grand",
+  "hash": "9ef1ad6e99c3",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-le-saulou-fleuri-baladou_TFODEGMIP046V5227FU/": {
+  "name": "GAEC le Saulou Fleuri",
+  "hash": "a26c0d897dfc",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables",
+   "asparagus",
+   "seedlings"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-bieres-de-julien-martel_TFODEGMIP046V522T4F/": {
+  "name": "Les bières de Julien",
+  "hash": "9bf9d867f98d",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-noyers-de-chloe-beduer_TFODEGMIP046V526P4W/": {
+  "name": "Les Noyers de Chloé",
+  "hash": "1d1b3d5320f5",
+  "category": "Fruit & vegetables",
+  "products": [
+   "walnuts",
+   "walnut oil",
+   "flour"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-cochons-de-coco-montgesty_TFODEGMIP046V5296KB/": {
+  "name": "Les Cochons de Coco",
+  "hash": "9d0e480b0cba",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "pork",
+   "charcuterie"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/brasserie-artisanale-ratz-fontanes_TFODEGMID046FS0000P/": {
+  "name": "Brasserie Artisanale Ratz",
+  "hash": "8588fc3fd8c9",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-forge-gourmande-lachapelle-auzac_TFODEGMIP046V509GQT/": {
+  "name": "La Forge Gourmande",
+  "hash": "89714d8d9780",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "foie gras",
+   "duck",
+   "lamb",
+   "pork",
+   "beef",
+   "charcuterie"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/elevage-du-rigou-saint-projet_TFODEGMIP046V50TS2L/": {
+  "name": "Elevage du Rigou",
+  "hash": "11228a5c0f46",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/bee-in-lot-payrignac_TFODEGMIP046V527N62/": {
+  "name": "Bee in Lot",
+  "hash": "c6515fac00ca",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-ferme-landes-montvalent_TFODEGMID046FS0001T/": {
+  "name": "Gaec Ferme Landes",
+  "hash": "5983a6b10b3c",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "yoghurt"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-des-sentiers-du-diamant-noir-saint-laurent-les-tours_TFODEGMIP046V50EKEZ/": {
+  "name": "Ferme des Sentiers du Diamant Noir",
+  "hash": "4a8ea7bf0366",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "truffles"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-cabrioles-de-balajou-figeac_TFODEGMIP046V51NPJI/": {
+  "name": "Les Cabrioles de Balajou",
+  "hash": "c80f4cc34f39",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-de-virginie-saint-michel-de-bannieres_TFODEGMIP046V520SYD/": {
+  "name": "La Ferme de Virginie",
+  "hash": "abd59a893641",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "duck confit",
+   "walnut oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-de-mirande-betaille_TFODEGMIP046V522AGF/": {
+  "name": "La Ferme de Mirande",
+  "hash": "aca4fd2638c6",
+  "category": "Fruit & vegetables",
+  "products": [
+   "walnuts",
+   "asparagus"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/mas-de-cantagrel-saint-cirq-lapopie_TFODEGMIP046V52CLXR/": {
+  "name": "Mas de Cantagrel",
+  "hash": "3ba8fde7a15a",
+  "category": "Fruit & vegetables",
+  "products": [
+   "seedlings",
+   "aromatic herbs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-la-croix-du-pech-thegra_TFODEGMID046FS0001U/": {
+  "name": "GAEC La Croix du Pech",
+  "hash": "128ae94c914a",
+  "category": "Fruit & vegetables",
+  "products": [
+   "walnuts",
+   "walnut oil",
+   "confectionery"
+  ],
+  "speciality": "Noix du Périgord AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-pieds-dans-l-herbe-theminettes_TFODEGMIP046V5055P9/": {
+  "name": "Les Pieds dans l’Herbe",
+  "hash": "86de9528c41e",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/chez-tremoulet-assier_TFODEGMIP046V508EQV/": {
+  "name": "Chez Trémoulet",
+  "hash": "6ebc8e86f5d4",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-marie-pierre-et-yves-robert-foie-gras-robert-catus_TFODEGMIP046V5092QS/": {
+  "name": "Ferme de Marie-Pierre et Yves Robert – Foie Gras Robert",
+  "hash": "b60c678e7ff3",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "goose"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-de-l-horizon-jerome-maury-et-julien-descargues-molieres_TFODEGMIP046V52D3JE/": {
+  "name": "GAEC de l’Horizon – Jérôme MAURY et Julien DESCARGUES",
+  "hash": "550c5586577e",
+  "category": "Farm shop",
+  "products": [
+   "vegetable preserves",
+   "flour",
+   "spirits",
+   "aperitif",
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-caussanel-livernon_TFODEGMIP046V505M87/": {
+  "name": "Ferme Caussanel",
+  "hash": "b0d5f4d128c8",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "lamb",
+   "charcuterie",
+   "meat preserves",
+   "foie gras"
+  ],
+  "speciality": "Agneau fermier du Quercy IGP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-quercynoise-boutique-de-rocamadour-rocamadour_TFODEGMIP046V51KK8B/": {
+  "name": "La Quercynoise – Boutique de Rocamadour",
+  "hash": "8e9e4b963e05",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "duck confit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-delpy-carennac_TFODEGMIP046V520SXW/": {
+  "name": "Ferme DELPY",
+  "hash": "fb38feb1290a",
+  "category": "Fruit & vegetables",
+  "products": [
+   "asparagus",
+   "walnut oil",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-salgues-belmont-sainte-foi_TFODEGMIP046V520SZC/": {
+  "name": "GAEC Salgues",
+  "hash": "994fa32c3997",
+  "category": "Fruit & vegetables",
+  "products": [
+   "melon",
+   "vegetables",
+   "garlic",
+   "shallots",
+   "onions"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-de-thamon-padirac_TFODEGMIP046V522BHV/": {
+  "name": "La Ferme de Thamon",
+  "hash": "f29603343ec1",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-des-alix-rocamadour_TFODEGMIP046V519VIA/": {
+  "name": "Ferme des Alix",
+  "hash": "1d22c2a1ca26",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "lavender",
+   "honey",
+   "chocolate",
+   "syrup",
+   "ice cream"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/brasserie-du-matou-lacapelle-marival_TFODEGMIP046V51KT5S/": {
+  "name": "Brasserie du Matou",
+  "hash": "704b28f5c976",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-du-pilou-teyssieu_TFODEGMIP046V522P44/": {
+  "name": "Ferme du Pilou",
+  "hash": "2f68690d04b0",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "pork",
+   "veal",
+   "charcuterie",
+   "potatoes",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-delices-de-la-theze-saint-martin-le-redon_TFODEGMIP046V52G1PC/": {
+  "name": "Les Délices de la Thèze",
+  "hash": "0d0cc930da48",
+  "category": "Cheese & dairy",
+  "products": [
+   "ice cream",
+   "yoghurt"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/maison-louis-roque-souillac_TFODEGMID046FS0000R/": {
+  "name": "Maison Louis Roque",
+  "hash": "7314a1d1aaab",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "spirits",
+   "liqueur"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-campagnoise-creysse_TFODEGMID046FS0001H/": {
+  "name": "La Campagnoise",
+  "hash": "8187c488b99c",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "goose",
+   "foie gras",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-en-paille-gramat_TFODEGMIP046V50FX5D/": {
+  "name": "La Ferme en Paille",
+  "hash": "6faf57dfc653",
+  "category": "Farm shop",
+  "products": [
+   "cheese",
+   "meat",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-du-bouch-caniac-du-causse_TFODEGMIP046V50JURB/": {
+  "name": "Ferme du Bouch",
+  "hash": "0cb9a1493822",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "lamb",
+   "poultry",
+   "duck",
+   "foie gras"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/mas-des-etoiles-prayssac_TFODEGMIP046V519KRW/": {
+  "name": "Mas des Etoiles",
+  "hash": "eafa04e6750c",
+  "category": "Wine",
+  "products": [
+   "wine"
+  ],
+  "speciality": "Cahors AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-spiruline-d-olt-saint-martin-labouval_TFODEGMIP046V51K8D2/": {
+  "name": "La Spiruline d’Olt",
+  "hash": "fa967f6f1b5e",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "spirulina"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-passade-maraichage-les-arques_TFODEGMIP046V520SZ2/": {
+  "name": "La Passade Maraîchage",
+  "hash": "9e0cfdb13300",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-vergers-du-valon-saint-michel-de-bannieres_TFODEGMIP046V522OAY/": {
+  "name": "Les Vergers du Valon",
+  "hash": "f301e45a3013",
+  "category": "Fruit & vegetables",
+  "products": [
+   "walnuts",
+   "walnut oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-quercynoise-gramat_TFODEGMID046FS0001O/": {
+  "name": "La Quercynoise",
+  "hash": "d992039eba4a",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "duck confit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-des-gariottes-saint-martin-labouval_TFODEGMIP046V505C9N/": {
+  "name": "Ferme des Gariottes",
+  "hash": "93b17c14e28d",
+  "category": "Cheese & dairy",
+  "products": [
+   "sheep cheese",
+   "yoghurt"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-grezal-martel_TFODEGMIP046V50FKXA/": {
+  "name": "Ferme de Grézal",
+  "hash": "f2c6de65f702",
+  "category": "Cheese & dairy",
+  "products": [
+   "cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/truffes-noires-de-montcuq-montcuq_TFODEGMIP046V51A8F1/": {
+  "name": "Truffes Noires de Montcuq",
+  "hash": "e9335bd74988",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "truffles"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-laroque-montvalent_TFODEGMIP046V5226HL/": {
+  "name": "Ferme de Laroque",
+  "hash": "d8b423e8fdf5",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras",
+   "duck confit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-notre-dame-des-couleurs-belfort-du-quercy_TFODEGMIP046V52EYKT/": {
+  "name": "GAEC Notre Dame des Couleurs",
+  "hash": "03a8d49cddea",
+  "category": "Cheese & dairy",
+  "products": [
+   "milk"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/brasserie-solide-comme-le-roc-rocamadour_TFODEGMIP046V52LDBZ/": {
+  "name": "Brasserie Solide comme le Roc",
+  "hash": "4b083c56f75b",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/earl-les-alpines-loubressac_TFODEGMIP046V5055JN/": {
+  "name": "EARL Les Alpines",
+  "hash": "296552c52c48",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "walnut oil"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-des-champs-bons-lachapelle-auzac_TFODEGMIP046V5055NT/": {
+  "name": "GAEC des Champs Bons",
+  "hash": "f1ff5b1a4287",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "yoghurt"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-de-l-autre-chevre-prudhomat_TFODEGMIP046V50FKYZ/": {
+  "name": "GAEC de L’Autre Chèvre",
+  "hash": "6b4b31f69d67",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-siffray-catus_TFODEGMIP046V50FWZH/": {
+  "name": "Ferme de Siffray",
+  "hash": "d8ad8b714314",
+  "category": "unclassified",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-lou-secadou-espeyroux_TFODEGMIP046V50O1GI/": {
+  "name": "La Ferme Lou Secadou",
+  "hash": "f60d7ddf3b6a",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "pork",
+   "charcuterie",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/safran-d-oc-castelnau-montratier_TFODEGMIP046V51MRUU/": {
+  "name": "Safran d’Oc",
+  "hash": "2dce9d3fab6b",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "saffron"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-du-dariben-lachapelle-auzac_TFODEGMIP046V521W31/": {
+  "name": "Ferme du Dariben",
+  "hash": "6e29697cdfab",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "herbal tea",
+   "aromatic herbs",
+   "jam",
+   "syrup",
+   "vinegar",
+   "liqueur"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-bois-d-amalthee-les-quatre-routes-du-lot_TFODEGMID046FS0001G/": {
+  "name": "Le Bois d’Amalthée",
+  "hash": "46f7695f2af7",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/moulin-a-huile-de-noix-martel_TFODEGMID046FS0001L/": {
+  "name": "Moulin à huile de noix",
+  "hash": "8bb70b9080c1",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "walnuts",
+   "walnut oil",
+   "oil",
+   "confectionery",
+   "wine",
+   "aperitif"
+  ],
+  "speciality": "Site du goût"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-la-hulotte-cajarc_TFODEGMIP046V508DUS/": {
+  "name": "Ferme La Hulotte",
+  "hash": "64c358ee0c60",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-gouts-et-les-couleurs-rocamadour_TFODEGMIP046V50S1CF/": {
+  "name": "Les Goûts et Les Couleurs",
+  "hash": "9500a44d3d1d",
+  "category": "Cheese & dairy",
+  "products": [
+   "ice cream"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-versailles-saint-cyprien_TFODEGMIP046V50SL1R/": {
+  "name": "Ferme de Versailles",
+  "hash": "7bf5e8f9f907",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "duck confit",
+   "melon"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/abeilles-et-nature-miel-et-biscuits-caniac-du-causse_TFODEGMIP046V51C7W2/": {
+  "name": "Abeilles et Nature – Miel et biscuits",
+  "hash": "8e21e01d734f",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey",
+   "biscuits",
+   "confectionery"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/safran-la-nadalle-duravel_TFODEGMIP046V524GJY/": {
+  "name": "Safran La Nadalle",
+  "hash": "ef4b1ec5b863",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "saffron"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-lagarouste-ginouillac_TFODEGMIP046V50RVX8/": {
+  "name": "Ferme de Lagarouste",
+  "hash": "1064e191ec3d",
+  "category": "Cheese & dairy",
+  "products": [
+   "cheese",
+   "milk"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/fromagerie-du-val-riant-sabadel-latronquiere_TFODEGMIP046V50S0BE/": {
+  "name": "Fromagerie du Val Riant",
+  "hash": "ca8423b2bbbf",
+  "category": "Cheese & dairy",
+  "products": [
+   "cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-peyreches-castelnau-montratier_TFODEGMIP046V50SLHM/": {
+  "name": "Ferme de Peyreches",
+  "hash": "0097b0b65617",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck confit",
+   "duck",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-letou-saint-cirq-lapopie_TFODEGMIP046V5143NE/": {
+  "name": "Ferme de Létou",
+  "hash": "ff8793b8928d",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/distillerie-crusol-le-vigan_TFODEGMIP046V524NFW/": {
+  "name": "Distillerie CRUSÒL",
+  "hash": "eab0979412c1",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "spirits"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-de-borie-miers_TFODEGMID046FS0001V/": {
+  "name": "La Ferme de Borie",
+  "hash": "f37fddc2d579",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "poultry",
+   "beef",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-la-truffe-cuzance_TFODEGMIP046V5097XG/": {
+  "name": "Ferme de la Truffe",
+  "hash": "146cc9a99ce9",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "truffles"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-larroque-saint-cyprien_TFODEGMIP046V50RAGC/": {
+  "name": "Gaec Larroque",
+  "hash": "b7ba4353011c",
+  "category": "Fruit & vegetables",
+  "products": [
+   "melon",
+   "table grapes"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-benech-montcuq_TFODEGMIP046V50RU4W/": {
+  "name": "Ferme de Benech",
+  "hash": "80753a9475f2",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck confit",
+   "duck",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-veillee-gourmande-montdoumerc_TFODEGMIP046V50TMWS/": {
+  "name": "La Veillée Gourmande",
+  "hash": "534b9c7255c4",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/association-alambics-aromes-et-bien-etre-carennac_TFODEGMIP046V51HY4R/": {
+  "name": "Association Alambics, Arômes et Bien-être",
+  "hash": "36c03766ad9d",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-gouffre-du-blagour-lachapelle-auzac_TFODEGMIP046V51TRRK/": {
+  "name": "Le Gouffre du Blagour",
+  "hash": "cf91bed4cc31",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "fish"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-jardins-du-mas-de-greil-saint-gery_TFODEGMIP046V51XPY4/": {
+  "name": "Les jardins du Mas de Greil",
+  "hash": "019f4332bb5e",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "edible flowers",
+   "aromatic herbs",
+   "lavender",
+   "saffron",
+   "snails"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-descargues-bannes_TFODEGMIP046V5226XD/": {
+  "name": "Ferme Descargues",
+  "hash": "39b3f30701b6",
+  "category": "Cheese & dairy",
+  "products": [
+   "milk",
+   "yoghurt"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-mandra-saint-cirgues_TFODEGMIP046V52DEJJ/": {
+  "name": "La Mandra",
+  "hash": "241bc0317fb7",
+  "category": "unclassified",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-comptoir-des-bouriettes-martel_TFODEGMIP046V50GKR2/": {
+  "name": "Le Comptoir des Bouriettes",
+  "hash": "ebd035eb8950",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck confit",
+   "goose",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-des-cazalous-puyjourdes_TFODEGMIP046V50JUJE/": {
+  "name": "Ferme des Cazalous",
+  "hash": "6221f2dc50b5",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "foie gras"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/a-l-odeur-du-pain-saint-paul-de-vern_TFODEGMIP046V50RH44/": {
+  "name": "A l’Odeur du Pain",
+  "hash": "2ae8a728d645",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "bread",
+   "pastries",
+   "biscuits"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/jean-marc-carles-saint-daunes_TFODEGMIP046V50RTZU/": {
+  "name": "Jean-Marc Carles",
+  "hash": "8f0aeda39c21",
+  "category": "Fruit & vegetables",
+  "products": [
+   "melon",
+   "potatoes"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/fromagerie-etoile-du-quercy-loubressac_TFODEGMIP046V51HY48/": {
+  "name": "Fromagerie Etoile du Quercy",
+  "hash": "6de1b3534d83",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "sheep cheese"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-jardin-secret-de-muriel-rocamadour_TFODEGMIP046V51TMJX/": {
+  "name": "Le Jardin Secret de Muriel",
+  "hash": "35be5a0a4b7e",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "herbal tea",
+   "condiments"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/il-etait-une-fois-la-lavand-hier-martel_TFODEGMIP046V51XTX5/": {
+  "name": "Il était une fois la Lavand’Hier",
+  "hash": "4d32b1640ff4",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "lavender",
+   "syrup",
+   "confectionery",
+   "pastries",
+   "ice cream"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/rucher-du-causse-laborde-livernon_TFODEGMIP046V52AMZB/": {
+  "name": "Rucher du Causse Laborde",
+  "hash": "663c2fe144d2",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/earl-les-quatre-saisons-brengues_TFODEGMIP046V52AN4W/": {
+  "name": "E.A.R.L. Les quatre saisons",
+  "hash": "7d5ae27d35ea",
+  "category": "unclassified",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/quercy-noise-montlauzun_TFODEGMIP046V52FPTJ/": {
+  "name": "Quercy’Noise",
+  "hash": "8515b93005d3",
+  "category": "Fruit & vegetables",
+  "products": [
+   "hazelnuts",
+   "walnuts",
+   "oil",
+   "flour"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/damien-lafragette-prendeignes_TFODEGMIP046V52LPGZ/": {
+  "name": "Damien Lafragette",
+  "hash": "164620a8ce82",
+  "category": "Fruit & vegetables",
+  "products": [
+   "berries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/daniel-vigouroux-puy-l-eveque_TFODEGMIP046V50RSNA/": {
+  "name": "Daniel Vigouroux",
+  "hash": "90666ce5f1b6",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "seedlings"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-plaine-maraichere-payrignac_TFODEGMIP046V50RT4X/": {
+  "name": "La Plaine Maraîchère",
+  "hash": "75df82a910fd",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-roquefau-castelnau-montratier_TFODEGMIP046V50ZP1R/": {
+  "name": "Ferme de Roquefau",
+  "hash": "d49a9c46fc0b",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "potatoes",
+   "melon"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/brasserie-les-acolytes-luzech_TFODEGMIP046V51KLQ1/": {
+  "name": "Brasserie les Acolytes",
+  "hash": "8300e47e55fb",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/truffes-passion-limogne-en-quercy_TFODEGMIP046V5215QF/": {
+  "name": "Truffes Passion",
+  "hash": "dc68da6cad6c",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "truffles"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-du-bourdicou-duravel_TFODEGMIP046V526RU1/": {
+  "name": "Ferme du Bourdicou",
+  "hash": "55fff6b2701e",
+  "category": "unclassified",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-potager-de-nicolas-issendolus_TFODEGMIP046V5272II/": {
+  "name": "Le Potager de Nicolas",
+  "hash": "64874a474612",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/dournes-espinaco-capdenac_TFODEGMIP046V529LIB/": {
+  "name": "Dournes Espinaco",
+  "hash": "a1df502a1951",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-les-2-pianos-montcabrier_TFODEGMIP046V529N1W/": {
+  "name": "Ferme Les 2 Pianos",
+  "hash": "a18d17030116",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer",
+   "condiments",
+   "jam"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-bonarme-saint-daunes_TFODEGMIP046V52CEKZ/": {
+  "name": "Ferme de Bonarme",
+  "hash": "a2b230eef8aa",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "flour",
+   "dried pasta",
+   "pulses"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-caprines-de-fons-fons_TFODEGMIP046V52CI5X/": {
+  "name": "Les Caprines de Fons",
+  "hash": "4a4390ee896b",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "yoghurt"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-fermes-de-boutieres-creysse_TFODEGMIP046V504FB0/": {
+  "name": "Les Fermes de Boutières",
+  "hash": "db188267f1f5",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck confit",
+   "duck",
+   "walnuts",
+   "walnut oil"
+  ],
+  "speciality": "Noix du Périgord AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-grezelade-lanzac_TFODEGMIP046V50FKWU/": {
+  "name": "Ferme de Grézelade",
+  "hash": "181867d59b8a",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-gourmandines-sousceyrac_TFODEGMIP046V50TRKY/": {
+  "name": "Les Gourmandines",
+  "hash": "84eb57dcb0f5",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "poultry"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-raillette-alvignac_TFODEGMIP046V51A13I/": {
+  "name": "Ferme de Raillette",
+  "hash": "8cb8d36173de",
+  "category": "Farm shop",
+  "products": [
+   "walnuts",
+   "walnut oil",
+   "aperitif",
+   "wine",
+   "sheep cheese",
+   "yoghurt"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/potager-l-arbre-a-carottes-mayrac_TFODEGMIP046V522B7V/": {
+  "name": "Potager l’Arbre à Carottes",
+  "hash": "4a0e653c1bf5",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "seedlings"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-vigne-haute-reilhac_TFODEGMIP046V5055OI/": {
+  "name": "Ferme de Vigne Haute",
+  "hash": "6367969ef857",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "sheep cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/safraniere-la-borie-blanche-le-vigan_TFODEGMIP046V51IFKW/": {
+  "name": "Safranière La Borie Blanche",
+  "hash": "d4b5fa63d58d",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "saffron",
+   "jam",
+   "syrup",
+   "condiments"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/brasserie-malt-o-vadrouille-concores_TFODEGMIP046V51UCRA/": {
+  "name": "Brasserie Malt’O’Vadrouille",
+  "hash": "1adc55526ef4",
+  "category": "Beer, cider & spirits",
+  "products": [
+   "beer"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-nicole-cremoux-baladou_TFODEGMIP046V52265L/": {
+  "name": "Ferme Nicole Crémoux",
+  "hash": "61934ff6ae24",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck confit",
+   "duck",
+   "walnuts",
+   "walnut oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-vallee-heureuse-ladirat_TFODEGMIP046V522AZ6/": {
+  "name": "La Vallée Heureuse",
+  "hash": "79a14a6fc45c",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables",
+   "seedlings"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-de-morgane-montfaucon_TFODEGMIP046V52E0ZN/": {
+  "name": "La Ferme de Morgane",
+  "hash": "637e3ee6db79",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "cream desserts",
+   "yoghurt"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-du-hameau-francis-et-emmanuelle-delpy-baladou_TFODEGMIP046V50TROV/": {
+  "name": "Gaec du Hameau – Francis et Emmanuelle Delpy",
+  "hash": "c36965cc8036",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "lamb",
+   "pastries",
+   "biscuits"
+  ],
+  "speciality": "Agneau fermier du Quercy IGP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-tersac-cressensac_TFODEGMIP046V515DNY/": {
+  "name": "Ferme de Tersac",
+  "hash": "075bc6d7f9dc",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "cheese",
+   "yoghurt"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-producteurs-en-herbes-goujounac_TFODEGMIP046V52LJX4/": {
+  "name": "Les Producteurs en Herbes",
+  "hash": "27fe8585907a",
+  "category": "excluded",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-p-tite-ferme-jacquin-payrac_TFODEGMIP046V505LU0/": {
+  "name": "La P’tite ferme Jacquin",
+  "hash": "cbfdec74a79e",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck",
+   "charcuterie"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-lahore-payrac_TFODEGMIP046V50FUKH/": {
+  "name": "Ferme Lahore",
+  "hash": "6f29abc6bd2f",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": "Rocamadour AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-la-borie-du-moulin-lalbenque_TFODEGMIP046V51H1UA/": {
+  "name": "Ferme de la Borie du Moulin",
+  "hash": "7b5e3cbb155b",
+  "category": "unclassified",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-du-bourg-mayrac_TFODEGMIP046V52380Y/": {
+  "name": "Gaec du Bourg",
+  "hash": "a5a90d127048",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "pork",
+   "charcuterie",
+   "meat preserves",
+   "chicken"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/maison-valitera-moissac_TFOSITRA2_DEG_5820309/": {
+  "name": "Maison Valitera",
+  "hash": "6d8880294424",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "spices"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-bovins-de-christophe-catusse-mirabel_TFOSITRA2_DEG_5821136/": {
+  "name": "Les bovins de Christophe Catusse",
+  "hash": "02376c721475",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "veal",
+   "beef"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-de-lautardio-saint-vincent-d-autejac_TFOSITRA2_DEG_5821297/": {
+  "name": "La Ferme de Lautardio",
+  "hash": "22ee56a91014",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-le-jardin-de-fedes-mas-grenier_TFOSITRA2_DEG_6067928/": {
+  "name": "GAEC le Jardin de Fèdes",
+  "hash": "650f6365cf01",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "potatoes",
+   "strawberries",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/salers-et-compagnie-bourret_TFOSITRA2_DEG_6068283/": {
+  "name": "Salers et compagnie",
+  "hash": "7a26477ce929",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "beef"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-escargots-du-quercy-saint-paul-d-espis_TFOSITRA2_DEG_7359299/": {
+  "name": "Les escargots du Quercy",
+  "hash": "b48881389fc9",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "snails"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/serge-delboulbes-saint-nicolas-de-la-grave_TFOSITRA2_DEG_5821093/": {
+  "name": "Serge Delboulbes",
+  "hash": "d35bdaac68d2",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "poultry",
+   "duck",
+   "eggs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-jardin-de-cantou-lafrancaise_TFOSITRA2_DEG_5823439/": {
+  "name": "Le Jardin de Cantou",
+  "hash": "51949861f5a5",
+  "category": "Fruit & vegetables",
+  "products": [
+   "table grapes",
+   "asparagus",
+   "plums",
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-de-la-fede-bouillac_TFOSITRA2_DEG_6068263/": {
+  "name": "GAEC de la Fede",
+  "hash": "dd53a25b06fe",
+  "category": "Cheese & dairy",
+  "products": [
+   "milk"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-chevrerie-des-chenes-monclar-de-quercy_TFOSITRA2_DEG_5961460/": {
+  "name": "La Chèvrerie des chênes",
+  "hash": "f0cd1ac92e05",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "yoghurt"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/nathalie-cabos-mirabel_TFOSITRA2_DEG_5821316/": {
+  "name": "Nathalie Cabos",
+  "hash": "6487934f2d49",
+  "category": "Fruit & vegetables",
+  "products": [
+   "cherries",
+   "plums",
+   "prunes",
+   "vegetables",
+   "aromatic herbs",
+   "jam"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-galant-bouillac_TFOSITRA2_DEG_6066770/": {
+  "name": "Ferme Galant",
+  "hash": "8baf3d5cfe65",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "garlic"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-verrouille-earl-bruniquel_TFOSITRA2_DEG_5824203/": {
+  "name": "La Verrouille – EARL",
+  "hash": "770df6e09255",
+  "category": "Fruit & vegetables",
+  "products": [
+   "prunes"
+  ],
+  "speciality": "Pruneau d'Agen IGP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-la-croix-d-imbert-cubaynes-bioule_TFOSITRA2_DEG_5824292/": {
+  "name": "Ferme de la croix d’Imbert – Cubaynes",
+  "hash": "d541d7836c99",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken",
+   "guinea fowl"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/jimmy-lepez-lavaurette_TFOSITRA2_DEG_6222804/": {
+  "name": "Jimmy Lepez",
+  "hash": "bdeaa3668046",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "veal"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/chevrerie-des-coteaux-durfort-lacapelette_TFOSITRA2_DEG_7020002/": {
+  "name": "Chèvrerie des côteaux",
+  "hash": "95c492645018",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/earl-de-saint-porquier-chez-julien-depetris-cordes-tolosannes_TFOSITRA2_DEG_5820656/": {
+  "name": "EARL de Saint-Porquier, chez Julien Depetris",
+  "hash": "65d656f2c67b",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "flour",
+   "oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-vergers-delvolve-moissac_TFOSITRA2_DEG_5820574/": {
+  "name": "Les vergers Delvolve",
+  "hash": "47007d17a1e9",
+  "category": "Fruit & vegetables",
+  "products": [
+   "strawberries",
+   "cherries",
+   "peaches",
+   "apples",
+   "kiwis"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-la-cabri-o-lait-montbartier_TFOSITRA2_DEG_6068268/": {
+  "name": "Ferme de la Cabri’o lait",
+  "hash": "d19cff67e38a",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "yoghurt"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/earl-jem-lamagistere_TFOSITRA2_DEG_7341717/": {
+  "name": "EARL JEM",
+  "hash": "b0cb20ee58af",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "strawberries",
+   "hazelnuts"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-du-bois-de-couleau-l-honor-de-cos_TFOSITRA2_DEG_5982356/": {
+  "name": "Ferme du Bois de Couleau",
+  "hash": "59dfa9c846c7",
+  "category": "Duck & foie gras",
+  "products": [
+   "duck",
+   "goose",
+   "foie gras",
+   "cherries",
+   "apricots",
+   "apples",
+   "plums",
+   "kiwis"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-comptoir-fruits-et-legumes-golfech_TFOSITRA2_DEG_7359285/": {
+  "name": "Le Comptoir fruits et légumes",
+  "hash": "e6957e67c495",
+  "category": "Fruit & vegetables",
+  "products": [
+   "asparagus",
+   "peaches",
+   "apples",
+   "kiwis"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/chez-annie-debacque-monclar-de-quercy_TFOSITRA2_DEG_6876397/": {
+  "name": "Chez Annie Debacque",
+  "hash": "c85c11fe87f5",
+  "category": "Fruit & vegetables",
+  "products": [
+   "seedlings",
+   "aromatic herbs"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-coteaux-d-almon-realville_TFOSITRA2_DEG_5821362/": {
+  "name": "Les Coteaux D’almon",
+  "hash": "42b50c3c7735",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "potatoes",
+   "asparagus",
+   "apples",
+   "melon"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-du-moulin-a-vent-saint-nicolas-de-la-grave_TFOSITRA2_DEG_5820732/": {
+  "name": "La Ferme du Moulin à vent",
+  "hash": "92fb5dfe9ded",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "pork",
+   "charcuterie"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-des-teulieres-septfonds_TFOSITRA2_DEG_5821190/": {
+  "name": "GAEC des Teulières",
+  "hash": "e4546475132f",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "veal",
+   "meat preserves"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-ensenil-saint-sardos_TFOSITRA2_DEG_6068313/": {
+  "name": "Ferme Ensenil",
+  "hash": "27aec892169a",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "chicken"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-abeilles-d-elo-beaupuy_TFOSITRA2_DEG_6066738/": {
+  "name": "Les Abeilles d’Elo",
+  "hash": "fec472144876",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey",
+   "bee products"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-des-jauberts-angeville_TFOSITRA2_DEG_5820776/": {
+  "name": "La ferme des Jauberts",
+  "hash": "c156a80184ec",
+  "category": "Duck & foie gras",
+  "products": [
+   "foie gras",
+   "duck confit",
+   "duck"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/drive-de-nos-fermes-point-de-retrait-molieres-molieres_TFOSITRA2_DEG_7220377/": {
+  "name": "Drive de nos Fermes – point de retrait Molières",
+  "hash": "94f2d4ee92e3",
+  "category": "Farm shop",
+  "products": [
+   "fruit",
+   "vegetables",
+   "meat",
+   "cheese",
+   "bread",
+   "pastries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-rucher-de-jacky-montech_TFOSITRA2_DEG_6068214/": {
+  "name": "Le Rucher de Jacky",
+  "hash": "beac6e6084ea",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey",
+   "pastries",
+   "confectionery",
+   "bee products"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/envies-de-brebis-aucamville_TFOSITRA2_DEG_6068258/": {
+  "name": "Envies de Brebis",
+  "hash": "f097600f45e6",
+  "category": "Cheese & dairy",
+  "products": [
+   "sheep cheese",
+   "yoghurt"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-rucher-de-malegate-bouillac_TFOSITRA2_DEG_6068230/": {
+  "name": "Le rucher de Malegate",
+  "hash": "b393365880e4",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-clavel-martine-damiani-moissac_TFOSITRA2_DEG_5820317/": {
+  "name": "Le Clavel – Martine Damiani",
+  "hash": "886c01ba911e",
+  "category": "Fruit & vegetables",
+  "products": [
+   "chasselas grapes",
+   "grape juice",
+   "fruit juice",
+   "jam"
+  ],
+  "speciality": "Chasselas de Moissac AOP"
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-de-bioulesque-saint-sardos_TFOSITRA2_DEG_6068178/": {
+  "name": "GAEC de Bioulesque",
+  "hash": "0a25b16825d5",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-legumes-du-coin-castelsarrasin_TFOSITRA2_DEG_5820401/": {
+  "name": "Les légumes du coin",
+  "hash": "0c47ed9a2c11",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "onions",
+   "garlic",
+   "shallots",
+   "apples",
+   "kiwis"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-rucher-de-la-gayre-varennes_TFOSITRA2_DEG_6632240/": {
+  "name": "Le rucher de La Gayre",
+  "hash": "a8fbf12b0f90",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey",
+   "bee products",
+   "confectionery"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-des-trois-saisons-durfort-lacapelette_TFOSITRA2_DEG_7019670/": {
+  "name": "GAEC des trois saisons",
+  "hash": "18c2c575a231",
+  "category": "Fruit & vegetables",
+  "products": [
+   "table grapes",
+   "apples",
+   "plums",
+   "cherries",
+   "peaches",
+   "apricots"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gfa-mathe-et-isidore-eric-morin-bourret_TFOSITRA2_DEG_6066765/": {
+  "name": "GFA Mathe et isidore Eric Morin",
+  "hash": "58eb416f47f6",
+  "category": "Farm shop",
+  "products": [
+   "table grapes",
+   "grape juice",
+   "almonds",
+   "potatoes",
+   "flour",
+   "oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/clos-jouan-lagarde-genebrieres_TFOSITRA2_DEG_5824197/": {
+  "name": "Clos Jouan Lagarde",
+  "hash": "79bea6885ab1",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "snails"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/roger-carrie-miel-montricoux_TFOSITRA2_DEG_5824371/": {
+  "name": "Roger Carrié – Miel",
+  "hash": "47675c64d89f",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "honey"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/david-rouquette-varennes_TFOSITRA2_DEG_6632244/": {
+  "name": "David Rouquette",
+  "hash": "91072a0bbc5a",
+  "category": "Meat, poultry & fish",
+  "products": [
+   "veal"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/jardin-element-terre-lafrancaise_TFOSITRA2_DEG_6749875/": {
+  "name": "Jardin Élément Terre",
+  "hash": "344935e840d3",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-safran-de-denise-soulier-caussade_TFOSITRA2_DEG_5821289/": {
+  "name": "Le Safran de Denise Soulier",
+  "hash": "71e660547725",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "saffron"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-potagiste-bouillac_TFOSITRA2_DEG_6066751/": {
+  "name": "Le potagiste",
+  "hash": "240eff08e037",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-du-bout-de-saint-hubert-durfort-lacapelette_TFOSITRA2_DEG_5820555/": {
+  "name": "Ferme du Bout de Saint Hubert",
+  "hash": "37103ddc8fa5",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "vegetables",
+   "cereals",
+   "aromatic herbs",
+   "syrup",
+   "sorbet",
+   "jam",
+   "fruit juice"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/les-vergers-de-delphine-lizac_TFOSITRA2_DEG_5820696/": {
+  "name": "Les vergers de Delphine",
+  "hash": "0f0f51284bac",
+  "category": "Fruit & vegetables",
+  "products": [
+   "strawberries",
+   "cherries",
+   "peaches",
+   "apricots",
+   "apples",
+   "pears",
+   "plums",
+   "kiwis"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-lydie-et-fabrice-la-salvetat-belmontet_TFOSITRA2_DEG_5960260/": {
+  "name": "Ferme de Lydie et Fabrice",
+  "hash": "40373169f356",
+  "category": "Fruit & vegetables",
+  "products": [
+   "fruit",
+   "aromatic herbs",
+   "fruit juice",
+   "vinegar"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-gayssanes-mas-grenier_TFOSITRA2_DEG_6067940/": {
+  "name": "Ferme Gayssanes",
+  "hash": "e800e90fba9d",
+  "category": "Fruit & vegetables",
+  "products": [
+   "potatoes",
+   "apples"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/l-epi-de-beaupuy-beaupuy_TFOSITRA2_DEG_6068197/": {
+  "name": "L’épi de Beaupuy",
+  "hash": "94bbbf0e5cf5",
+  "category": "Bread, flour & sweets",
+  "products": [
+   "bread",
+   "flour",
+   "oil"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-de-patouquet-mirabel_TFOSITRA2_DEG_5821092/": {
+  "name": "La ferme de Patouquet",
+  "hash": "8423d457c52d",
+  "category": "Cheese & dairy",
+  "products": [
+   "goat cheese",
+   "yoghurt",
+   "ice cream",
+   "cherries"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/gaec-de-l-elanion-comberouger_TFOSITRA2_DEG_5823846/": {
+  "name": "GAEC de L’Elanion",
+  "hash": "77ffca0fdb51",
+  "category": "Cheese & dairy",
+  "products": [
+   "cheese",
+   "yoghurt"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/la-ferme-de-remedy-mas-grenier_TFOSITRA2_DEG_6632144/": {
+  "name": "La ferme de Remedy",
+  "hash": "4454c4863469",
+  "category": "Fruit & vegetables",
+  "products": [
+   "vegetables",
+   "strawberries"
+  ],
+  "speciality": null
  }
 }
