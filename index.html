@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holiday map – Lot, Tarn-et-Garonne</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<style>
+  html, body { height: 100%; margin: 0; font: 15px/1.4 system-ui, sans-serif; }
+  body { display: grid; grid-template: "panel map" auto "details map" 1fr / 320px 1fr; }
+  #map { grid-area: map; }
+  #panel { grid-area: panel; padding: 12px 16px; border-bottom: 1px solid #ddd; }
+  #details { grid-area: details; padding: 12px 16px; overflow-y: auto; }
+  #panel, #details { border-right: 1px solid #ddd; }
+  h1 { font-size: 1.1em; margin: 0 0 8px; }
+  h2 { font-size: 1.05em; margin: 0 0 6px; }
+  label { display: block; margin: 6px 0; }
+  .as-of { color: #666; font-size: .85em; margin-left: 24px; }
+  .hint { color: #666; }
+  #details a { display: block; margin-top: 8px; }
+  button { font: inherit; background: #fff; border: 2px solid rgba(0,0,0,.2); border-radius: 4px; padding: 6px 10px; cursor: pointer; }
+  #locate { position: absolute; z-index: 1000; right: 10px; bottom: 30px; }
+  #filters-toggle, #close-panel, #close-details { display: none; }
+
+  /* Phone: full-screen map, panel behind a button, details in a bottom sheet. */
+  @media (max-width: 767px) {
+    body { display: block; }
+    #map { position: fixed; inset: 0; }
+    #filters-toggle { display: block; position: absolute; z-index: 1000; right: 10px; top: 10px; }
+    #panel { display: none; position: fixed; z-index: 1001; inset: 0 0 auto 0; max-height: 70%; overflow-y: auto;
+             background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.3); border: 0; }
+    #panel.open { display: block; }
+    #details { display: none; position: fixed; z-index: 1001; inset: auto 0 0 0; max-height: 50%;
+               background: #fff; border-radius: 12px 12px 0 0; box-shadow: 0 -2px 10px rgba(0,0,0,.3); border: 0; }
+    #details.open { display: block; }
+    #details .hint { display: none; }
+    #close-panel, #close-details { display: block; float: right; }
+  }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<button id="filters-toggle" type="button">Filters</button>
+<button id="locate" type="button">Locate me</button>
+<aside id="panel">
+  <button id="close-panel" type="button" aria-label="Close filters">✕</button>
+  <h1>Overlays</h1>
+  <div id="overlays"></div>
+</aside>
+<section id="details" aria-live="polite">
+  <p class="hint">Tap a marker for details.</p>
+</section>
+<script>
+// Add an overlay here once its GeoJSON exists in overlays/ (static hosting can't list the folder).
+const OVERLAY_FILES = ["overlays/swimming-lot-tarn-et-garonne.geojson"];
+
+const map = L.map("map").setView([44.4, 1.5], 9);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+}).addTo(map);
+
+const panel = document.getElementById("panel");
+const details = document.getElementById("details");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+
+function showDetails(feature) {
+  const p = feature.properties;
+  const [lng, lat] = feature.geometry.coordinates;
+  details.innerHTML = `
+    <button id="close-details" type="button" aria-label="Close details">✕</button>
+    <h2>${esc(p.name)}</h2>
+    <p>${esc(p.description)}</p>
+    ${p.types ? `<p>Type: ${esc(p.types.join(", "))}</p>` : ""}
+    <a href="${esc(p.source_url)}" target="_blank" rel="noopener">Source page</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=${lat},${lng}" target="_blank" rel="noopener">Open in Google Maps</a>`;
+  details.classList.add("open");
+  document.getElementById("close-details").onclick = () => details.classList.remove("open");
+}
+
+async function loadOverlay(file) {
+  const geo = await (await fetch(file)).json();
+  const layer = L.geoJSON(geo, {
+    onEachFeature: (f, marker) => marker.on("click", () => showDetails(f)),
+  }).addTo(map);
+  const row = document.createElement("div");
+  row.innerHTML = `<label><input type="checkbox" checked> ${esc(geo.name)} (${geo.features.length})</label>
+    <div class="as-of">Data as of ${esc(geo.data_as_of)}</div>`;
+  row.querySelector("input").onchange = e => e.target.checked ? layer.addTo(map) : layer.remove();
+  document.getElementById("overlays").append(row);
+  return layer;
+}
+
+Promise.all(OVERLAY_FILES.map(loadOverlay)).then(layers => {
+  const bounds = L.featureGroup(layers).getBounds();
+  if (bounds.isValid()) map.fitBounds(bounds, { padding: [20, 20] });
+});
+
+document.getElementById("filters-toggle").onclick = () => panel.classList.toggle("open");
+document.getElementById("close-panel").onclick = () => panel.classList.remove("open");
+
+let here;
+document.getElementById("locate").onclick = () => map.locate({ setView: true, maxZoom: 13 });
+map.on("locationfound", e => {
+  here?.remove();
+  here = L.circleMarker(e.latlng, { radius: 8, color: "#1a73e8", fillOpacity: .8 }).addTo(map);
+});
+map.on("locationerror", e => alert("Could not get your location: " + e.message));
+</script>
+</body>
+</html>

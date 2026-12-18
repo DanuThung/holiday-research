@@ -11,6 +11,17 @@ Research holiday destinations and what there is to do nearby, as Google Maps ove
   `data_as_of` date) and `.kml` (generated from it, for Google My Maps).
 - `tests/` — the overlay-build test, run on saved source pages in `tests/fixtures/`.
 
+## Web map
+
+`index.html` is a static Leaflet + OpenStreetMap page that shows every overlay listed in its `OVERLAY_FILES`.
+It fetches the GeoJSON, so serve the repo root instead of opening the file directly:
+
+```
+python -m http.server
+```
+
+Then open <http://localhost:8000/>. Add a new overlay's `.geojson` to `OVERLAY_FILES` in `index.html`.
+
 ## Using an overlay in Google Maps
 
 1. Open [Google My Maps](https://www.google.com/mymaps) and create a new map.
