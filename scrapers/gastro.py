@@ -1,24 +1,29 @@
 """Build the gastro overlay (see overlay.py and GLOSSARY.md) from tourism listings plus committed classifications.
 
-Pipeline: each source yields place records {source_url, name, lng, lat, description, hints}; each record is
+Pipeline: each source yields place records {source_url, name, lng, lat, description, hints}; records of the same
+place (same normalised name, within MERGE_METRES) are merged, keeping the first; each record is then
 looked up in the classifications file, which Claude fills in a Claude Code session (no API script):
 
     {"<source_url>": {"name": "<for humans>", "hash": "<place_hash>", "category": "<one of CATEGORIES or 'excluded'>",
                       "products": ["<keys of PRODUCTS>"], "speciality": "<text>" or null}}
 
 `hash` covers the description and hints, so only new or changed places need (re)classifying. Places with no
-matching entry get category "unclassified" and are listed on stderr; they are never dropped.
+matching entry, or classified "unclassified" (no usable product description), get category "unclassified" and are
+listed on stderr; they are never dropped.
 Dietary fit is derived from the products here, never classified by hand.
 
-Usage: python scrapers/gastro.py > overlays/gastro-tarn-et-garonne.geojson
-       python scrapers/overlay.py overlays/gastro-tarn-et-garonne.geojson category > overlays/gastro-tarn-et-garonne.kml
+Usage: python scrapers/gastro.py > overlays/gastro-lot-tarn-et-garonne.geojson
+       python scrapers/overlay.py overlays/gastro-lot-tarn-et-garonne.geojson category > overlays/gastro-lot-tarn-et-garonne.kml
 """
 import datetime
 import hashlib
 import html
 import json
+import math
 import re
 import sys
+import unicodedata
+import urllib.parse
 from pathlib import Path
 
 import overlay
@@ -110,8 +115,70 @@ def tarn_et_garonne(get):
     return records
 
 
-# #5 adds the Occitanie source and merges duplicates here; #6 adds markets.
-SOURCES = [tarn_et_garonne]
+OC = "https://www.tourisme-occitanie.com"
+DEPARTMENTS = ["46", "82"]
+
+
+def occitanie(get):
+    """Producer records from the Occitanie regional listing ("dégustation" fiches) for DEPARTMENTS; no hints."""
+    records = []
+    for dept in DEPARTMENTS:
+        listing = get(f"{OC}/loisirs/local-et-gourmand/agritourisme-en-occitanie/les-producteurs/"
+                      f"?id1%5Bdepartement%5D=D{dept}")
+        paths = re.findall(r'"url":"(\\/fr\\/fiche\\/degustation\\/[^"]+)"', listing)
+        for url in dict.fromkeys(OC + urllib.parse.quote(json.loads(f'"{p}"')) for p in paths):
+            try:
+                page = get(url)
+            except OSError as e:  # e.g. one fiche whose URL has a zero-width space redirects in a loop
+                print(f"WARN {e}: {url}", file=sys.stderr)
+                continue
+            coords = re.search(r"google\.com/maps/dir//(-?[\d.]+),(-?[\d.]+)", page)
+            if not coords:
+                print(f"WARN no coordinates: {url}", file=sys.stderr)
+                continue
+            about = page[page.find("<!--chapo-->"):page.find("<!--labels-->")]
+            records.append({
+                "source_url": url,
+                "name": clean(re.search(r'<h1 class="title-font">(.*?)(?:<span|</h1>)', page, re.S).group(1)),
+                "lng": float(coords.group(2)),
+                "lat": float(coords.group(1)),
+                "description": "\n\n".join(filter(None, (clean(p) for p in re.findall(r"<p>(.*?)</p>", about, re.S)))),
+                "hints": [],
+            })
+        print(f"occitanie {dept}: {len(records)} producers so far", file=sys.stderr)
+    return records
+
+
+# Tarn-et-Garonne first: when a place is in both, its record (with product-type hints) is the one kept.
+# #6 adds markets.
+SOURCES = [tarn_et_garonne, occitanie]
+
+MERGE_METRES = 300
+
+
+def name_key(name):
+    """Name for matching duplicates: no accents, case, punctuation or leading article."""
+    name = re.sub(r"^(?:les|le|la)\s+|^l['’]", "", name.strip().lower())
+    return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode())
+
+
+def metres(a, b):
+    """Distance between two records; equirectangular, fine at a few hundred metres."""
+    dx = math.radians(a["lng"] - b["lng"]) * math.cos(math.radians((a["lat"] + b["lat"]) / 2))
+    return 6371000 * math.hypot(dx, math.radians(a["lat"] - b["lat"]))
+
+
+def merge_duplicates(records):
+    kept, by_name = [], {}
+    for r in records:
+        same = by_name.setdefault(name_key(r["name"]), [])
+        twin = next((k for k in same if metres(k, r) <= MERGE_METRES), None)
+        if twin:
+            print(f"merged: {r['source_url']} into {twin['source_url']}", file=sys.stderr)
+            continue
+        same.append(r)
+        kept.append(r)
+    return kept
 
 
 def build(get=fetch, classifications=None, as_of=None):
@@ -119,10 +186,10 @@ def build(get=fetch, classifications=None, as_of=None):
     if classifications is None:
         classifications = json.loads(CLASSIFICATIONS.read_text(encoding="utf-8"))
     features, unclassified = [], []
-    for record in (r for source in SOURCES for r in source(get)):
+    for record in merge_duplicates([r for source in SOURCES for r in source(get)]):
         c = classifications.get(record["source_url"])
-        if c and c["hash"] != place_hash(record):
-            c = None  # description changed since it was classified
+        if c and (c["hash"] != place_hash(record) or c["category"] == "unclassified"):
+            c = None  # description changed since it was classified, or too vague to classify
         if c and c["category"] == "excluded":
             continue
         if c is None:
@@ -144,7 +211,7 @@ def build(get=fetch, classifications=None, as_of=None):
     for r in unclassified:
         print(f"unclassified: {r['source_url']} {r['name']} hash={place_hash(r)}", file=sys.stderr)
     print(f"gastro: {len(features)} places, {len(unclassified)} unclassified", file=sys.stderr)
-    return overlay.collection("Gastro places – Tarn-et-Garonne", features,
+    return overlay.collection("Gastro places – Lot and Tarn-et-Garonne", features,
                               as_of or datetime.date.today().isoformat())
 
 

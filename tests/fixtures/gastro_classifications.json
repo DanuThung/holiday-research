@@ -72,5 +72,28 @@
    "yoghurt"
   ],
   "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/ferme-de-la-truffe-cuzance_TFODEGMIP046V5097XG/": {
+  "hash": "146cc9a99ce9",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "truffles"
+  ],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/earl-les-quatre-saisons-brengues_TFODEGMIP046V52AN4W/": {
+  "hash": "7d5ae27d35ea",
+  "category": "unclassified",
+  "products": [],
+  "speciality": null
+ },
+ "https://www.tourisme-occitanie.com/fr/fiche/degustation/le-clos-ferrie-montauban_TFOSITRA2_DEG_5816654/": {
+  "hash": "ec772c97d4f3",
+  "category": "Truffles, saffron & fine pantry",
+  "products": [
+   "saffron",
+   "honey"
+  ],
+  "speciality": null
  }
 }

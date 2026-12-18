@@ -4,7 +4,9 @@ Stdlib only, no framework. Run: python tests/test_overlay_build.py
 Fixtures map URL -> saved response body. Spot pages are trimmed to their Google Maps link,
 and the Brousses page is blanked to stand in for a spot without coordinates.
 Tarn-et-Garonne producer pages are trimmed to their JSON-LD, description and "Produits" list;
-Domaine de Montels has its coordinates removed. gastro_classifications.json is a small classifications file.
+Domaine de Montels has its coordinates removed. Occitanie listings are trimmed to their result list and fiches
+to their name, description and directions link; the Ferme de Peyret fiche is moved ~33 km north to stand in for
+a same-named place far away. gastro_classifications.json is a small classifications file.
 """
 import contextlib
 import io
@@ -20,6 +22,7 @@ import gastro  # noqa: E402
 import spot_de_baignade  # noqa: E402
 
 KML = "{http://www.opengis.net/kml/2.2}"
+OC = "https://www.tourisme-occitanie.com"
 
 
 def fixture(name):
@@ -64,8 +67,12 @@ def test_swimming_overlay():
     assert '<a href="https://www.spot-de-baignade.fr/feneyrols/">' in desc
 
 
+def gastro_pages():
+    return {**fixture("tarn_et_garonne.json"), **fixture("occitanie.json")}
+
+
 def test_gastro_overlay():
-    pages = fixture("tarn_et_garonne.json")
+    pages = gastro_pages()
     log = io.StringIO()
     with contextlib.redirect_stderr(log):
         geo = gastro.build(get=pages.__getitem__, classifications=fixture("gastro_classifications.json"),
@@ -78,7 +85,7 @@ def test_gastro_overlay():
     # Both listing pages are read; no coordinates -> skipped, non-food -> excluded.
     assert "Domaine de Montels" not in by_name
     assert "Les Rosiers de Richard" not in by_name
-    assert len(by_name) == 8
+    assert len(geo["features"]) == 12
 
     f = by_name["La Ferme Pezetis"]
     assert f["geometry"] == {"type": "Point", "coordinates": [0.952155, 43.971885]}
@@ -93,17 +100,23 @@ def test_gastro_overlay():
 
     # Category and dietary fit per place; fit derived from products (any plant-only food -> vegan,
     # else any meat- and fish-free food -> vegetarian, else meat_fish; drinks only -> none).
-    fits = {n: (f["properties"]["category"], f["properties"]["dietary_fit"]) for n, f in by_name.items()}
-    assert fits == {
-        "Domaine de Thermes": ("Wine", None),
-        "Brasserie Oc'Ale": ("Beer, cider & spirits", None),
-        "La Ferme Pezetis": ("Duck & foie gras", "meat_fish"),
-        "Ferme de la Garière": ("Fruit & vegetables", "vegan"),
-        "Ferme de Peyret": ("Cheese & dairy", "vegetarian"),
-        "Domaine de Tabory": ("Farm shop", "vegan"),
-        "Ferme des Jumeaux": ("unclassified", None),
-        "La Chèvre de Mathilde": ("unclassified", None),
-    }
+    fits = sorted((f["properties"]["name"], f["properties"]["category"], f["properties"]["dietary_fit"])
+                  for f in geo["features"])
+    assert fits == sorted([
+        ("Domaine de Thermes", "Wine", None),
+        ("Brasserie Oc'Ale", "Beer, cider & spirits", None),
+        ("La Ferme Pezetis", "Duck & foie gras", "meat_fish"),
+        ("Ferme de la Garière", "Fruit & vegetables", "vegan"),
+        ("Ferme de Peyret", "Cheese & dairy", "vegetarian"),
+        ("Domaine de Tabory", "Farm shop", "vegan"),
+        ("Ferme des Jumeaux", "unclassified", None),
+        ("La Chèvre de Mathilde", "unclassified", None),
+        # Occitanie fiches: Lot and Tarn-et-Garonne.
+        ("Ferme de la Truffe", "Truffles, saffron & fine pantry", "vegan"),
+        ("E.A.R.L. Les quatre saisons", "unclassified", None),
+        ("Le Clos Ferrié", "Truffles, saffron & fine pantry", "vegan"),
+        ("Ferme de Peyret", "unclassified", None),
+    ])
     assert by_name["Domaine de Thermes"]["properties"]["speciality"] == "Brulhois AOP"
 
     # Unclassified: no classification, or the description changed since (stale hash). Reported, never dropped.
@@ -111,11 +124,33 @@ def test_gastro_overlay():
     assert "unclassified: https://www.tourisme-tarnetgaronne.fr/producteur/la-chevre-de-mathilde/" in log
     assert "domaine-de-tabory" not in log
 
+    # Lot producer from the Occitanie listing; coordinates from the fiche's directions link.
+    f = by_name["Ferme de la Truffe"]
+    assert f["geometry"] == {"type": "Point", "coordinates": [1.539083, 44.945026]}
+    p = f["properties"]
+    assert p["source_url"] == f"{OC}/fr/fiche/degustation/ferme-de-la-truffe-cuzance_TFODEGMIP046V5097XG/"
+    assert p["description"].startswith("La ferme de la truffe vous accueille toute l’année")
+    assert p["products"] == ["truffles"]
+    assert "Ferme des Alix" not in by_name  # listed as heritage, not a dégustation fiche
+
+    # Fiche with no usable product description: classified as unclassified, still reported.
+    assert f"unclassified: {OC}/fr/fiche/degustation/earl-les-quatre-saisons-brengues_" in log
+
+    # Same name nearby (Pezetis, a few metres apart) -> one place, the Tarn-et-Garonne one with its hints.
+    pezetis = [f for f in geo["features"] if f["properties"]["name"] == "La Ferme Pezetis"]
+    assert [f["properties"]["source_url"] for f in pezetis] == [
+        "https://www.tourisme-tarnetgaronne.fr/producteur/la-ferme-pezetis/"]
+    assert f"merged: {OC}/fr/fiche/degustation/la-ferme-pezetis-lavit_" in log
+    # Same name far apart (Peyret, ~33 km) -> two places.
+    peyret = [f for f in geo["features"] if f["properties"]["name"] == "Ferme de Peyret"]
+    assert len(peyret) == 2
+
     # KML: one folder (My Maps layer) per category; pin lists category, products, dietary fit.
     root = ET.fromstring(overlay.kml(geo, folder="category"))
     folders = {x.findtext(f"{KML}name"): x for x in root.findall(f"{KML}Document/{KML}Folder")}
     assert sorted(folders) == sorted(["Wine", "Beer, cider & spirits", "Duck & foie gras", "Fruit & vegetables",
-                                      "Cheese & dairy", "Farm shop", "unclassified"])
+                                      "Cheese & dairy", "Farm shop", "Truffles, saffron & fine pantry",
+                                      "unclassified"])
     pin = folders["Duck & foie gras"].find(f"{KML}Placemark")
     desc = pin.findtext(f"{KML}description")
     assert "Products: foie gras, duck, duck confit" in desc
@@ -124,14 +159,14 @@ def test_gastro_overlay():
 
 def test_classification_is_reused():
     # Rerun with no source changes: every classified place matches its hash, nothing to reclassify.
-    pages = fixture("tarn_et_garonne.json")
+    pages = gastro_pages()
     classes = fixture("gastro_classifications.json")
     first = gastro.build(get=pages.__getitem__, classifications=classes, as_of="2026-12-18")
     log = io.StringIO()
     with contextlib.redirect_stderr(log):
         again = gastro.build(get=pages.__getitem__, classifications=classes, as_of="2026-12-18")
     assert again == first
-    assert log.getvalue().count("unclassified:") == 2
+    assert log.getvalue().count("unclassified:") == 4
 
 
 if __name__ == "__main__":
