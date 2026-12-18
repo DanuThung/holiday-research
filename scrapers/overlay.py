@@ -40,6 +40,9 @@ def kml(geo, folder):
                 desc += f'Products: {", ".join(p["products"])}<br>'
             if p.get("dietary_fit"):
                 desc += f'Dietary fit: {p["dietary_fit"]}<br>'
+            if "days" in p:  # market: unknown values shown as such
+                desc += (f'Days: {", ".join(p["days"] or ["unknown"])}<br>'
+                         f'Hours: {p["hours"] or "unknown"}<br>Season: {p["season"] or "unknown"}<br>')
             if p.get("speciality"):
                 desc += f'Speciality: {p["speciality"]}<br>'
             desc += f'<a href="{p["source_url"]}">{p["source_url"]}</a>'
