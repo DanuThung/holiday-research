@@ -38,7 +38,7 @@ Then open <http://localhost:8000/>. Add a new overlay's `.geojson` to `OVERLAY_F
 | File | Source | Contents |
 |------|--------|----------|
 | `overlays/swimming-lot-tarn-et-garonne.geojson` / `.kml` | [spot-de-baignade.fr](https://www.spot-de-baignade.fr/) | 46 swimming spots (Lot 37, Tarn-et-Garonne 9) |
-| `overlays/gastro-tarn-et-garonne.geojson` / `.kml` | [Tarn-et-Garonne Tourisme, nos producteurs](https://www.tourisme-tarnetgaronne.fr/deguster/nos-producteurs/) | 281 producers, one KML layer per category |
+| `overlays/gastro-lot-tarn-et-garonne.geojson` / `.kml` | [Tarn-et-Garonne Tourisme, nos producteurs](https://www.tourisme-tarnetgaronne.fr/deguster/nos-producteurs/) | 281 producers, one KML layer per category |
 
 Regenerate:
 
@@ -55,14 +55,20 @@ no valid coordinates are skipped with a warning; fix known source typos in `OVER
 ### Gastro overlay
 
 ```
-python scrapers/gastro.py > overlays/gastro-tarn-et-garonne.geojson
-python scrapers/overlay.py overlays/gastro-tarn-et-garonne.geojson category > overlays/gastro-tarn-et-garonne.kml
+python scrapers/gastro.py > overlays/gastro-lot-tarn-et-garonne.geojson
+python scrapers/overlay.py overlays/gastro-lot-tarn-et-garonne.geojson category > overlays/gastro-lot-tarn-et-garonne.kml
 ```
+
+Sources: the Occitanie listing's "dégustation" fiches for each department in `DEPARTMENTS` (46, 82) and the
+Tarn-et-Garonne listing. A place in both (same name after normalising, within 300 m) is merged into one, keeping
+the Tarn-et-Garonne record; the build logs each as `merged:`. Fetching waits 0.5 s between pages and sends an
+identifying user agent.
 
 Each place's category, products and speciality come from `data/gastro-classifications.json`, keyed by source URL.
 Claude fills it in a Claude Code session from the description and the listing's product types; there is no API
 script. An entry only counts while its `hash` matches the page, so the build lists new or changed places on
 stderr as `unclassified:` (they stay on the map as "unclassified"). Ask Claude to classify those, then rerun.
+Category `unclassified` marks a place Claude looked at whose description names no products; it stays reported.
 Category `excluded` drops a non-food place. Products must come from `PRODUCTS` in `scrapers/gastro.py`;
 dietary fit is derived from them.
 
